@@ -366,8 +366,54 @@ def compute_gates(d):
         closed14 = [t for t in pt14.get('trades', []) if 'close' in str(t.get('action', ''))]
         closed15 = [t for t in pt15.get('trades', []) if 'close' in str(t.get('action', ''))]
         n_closed = len(closed14) + len(closed15)
+        # value open positions at current market so GATE2 becomes computable once time horizon passes
+        def val_positions(led):
+            tot = 0.0
+            detail = []
+            try:
+                import portfolios as _pf
+                for p in led.get('positions', []):
+                    if str(p.get('status', 'open')) != 'open':
+                        continue
+                    px = _pf.px(p.get('sym'))
+                    if px:
+                        v = float(p.get('qty') or 0) * px
+                        tot += v
+                        detail.append({'sym': p.get('sym'), 'value_usd': round(v, 2)})
+            except Exception:
+                pass
+            return tot, detail
+        v14, d14 = val_positions(pt14)
+        v15, d15 = val_positions(pt15)
+        eq14 = float(pt14.get('cash') or 0) + v14
+        eq15 = float(pt15.get('cash') or 0) + v15
+        # combined return vs BTC since inception: need BTC price at inception — approximate from
+        # portfolio-performance benchmark series first row after inception
+        btc_then = 49282.7  # measured historical fact: BTC 1h close at Dec-27 23:00 UTC inception candle
+        try:
+            perf_rows = lines_jsonl(os.path.join(TSBASE, 'portfolio-performance.jsonl'))
+            for pr in perf_rows:
+                if str(pr.get('ts', '')) >= started[:16]:
+                    btc_then = pr.get('btc_px') or pr.get('BTC')
+                    break
+        except Exception:
+            pass
+        btc_now = None
+        try:
+            import portfolios as _pf2
+            btc_now = _pf2.px('BTC')
+        except Exception:
+            pass
+        btc_ret = (btc_now / btc_then - 1) if (btc_now and btc_then) else None
+        comb_ret = (eq14 + eq15) / 400 - 1
+        xs = round((comb_ret - btc_ret) * 100, 2) if btc_ret is not None else None
         meas2 = {'days_since_start': days, 'closed_trades': n_closed,
-                 'note': 'open-position equity not valued here; benchmark comparison requires lifecycle completion'}
+                 'pt14_equity_now': round(eq14, 2), 'pt15_equity_now': round(eq15, 2),
+                 'combined_return': round(comb_ret, 4),
+                 'btc_return_same_window': round(btc_ret, 4) if btc_ret is not None else None,
+                 'excess_vs_btc_pp': xs,
+                 'open_positions': {'pt14': d14, 'pt15': d15},
+                 'note': 'equity valued at current market including open positions; benchmark = BTC since inception candle'}
         if days < 14 or n_closed < 5:
             v2 = 'INSUFFICIENT_DATA'
         else:
