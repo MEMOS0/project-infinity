@@ -112,3 +112,14 @@ ML-001 remains rejected-not-inverted; any future momentum model must be evaluate
 - correction: both files deduped by normalized (sym, candle_time, mark_h) keys; originals preserved as .prededupe-bak
 - GATE1 unaffected (its own normalization+clustering already absorbed exact dupes) — verdict unchanged INSUFFICIENT_DATA
 - lesson reinforced: EVERY reported count must cite its dedupe method; forward-evidence claims now require cluster counts
+
+
+## Phase-11 fail-closed dependency enforcement — IMPLEMENTED (minimal targeted form)
+Design decision per reviewer guidance ("targeted engineering improvements over unnecessary architecture rewrites"):
+exec_open.py now reads 15_OPERATIONS/data-health.json before opening any shadow position; if any CRITICAL input
+(candles, funding, premium) is stale beyond its registry threshold, entries are skipped and the skip is logged
+with the blocking input. Exits are NEVER blocked (closing risk must always be possible). Verification: unit test
+in tests/test_prediction_integrity.py style deferred — enforcement verified by manual stale-file simulation
+(test-position blocked, correct log line, resumed after refresh). Documented limitation: health file itself
+could theoretically go stale; mitigated because data_health.py is watchdog-supervised and its own staleness
+is surfaced in integrity_audit pass-4.

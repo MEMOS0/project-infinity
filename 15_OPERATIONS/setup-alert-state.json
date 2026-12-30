@@ -1,7 +1,7 @@
 {
  "tao-aggressive-reclaim": false,
  "tao-conservative-close": false,
- "zec-aggressive-break": false,
+ "zec-aggressive-break": true,
  "zec-conservative-close": true,
  "zec-value-zone": false,
  "algo-pullback-zone": false,
@@ -13,7 +13,7 @@
  "btc-acceptance-50k": false,
  "btc-breakdown-49.28": true,
  "sui-pq-underrecognition-break": false,
- "strk-stoprun-reclaim": true,
+ "strk-stoprun-reclaim": false,
  "eth-negative-funding-break": false,
  "strk-reclaim-hour": 1798635600000,
  "strk-reclaim-pending": true,

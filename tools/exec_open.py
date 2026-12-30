@@ -89,6 +89,26 @@ def open_position(sym, cost_usd, inv, t1, t2, setup_id, dry_run=False):
         raise SystemExit(f"refused: {sym} already has an open PT1 position")
     if cost_usd > led.get('cash_usd', 0):
         raise SystemExit(f"refused: cost ${cost_usd} exceeds cash ${led.get('cash_usd', 0):.2f}")
+    # Fail-closed stale-data guard: never open on top of unhealthy critical market inputs.
+    # Critical for entries: the market-data inputs the cost/discipline checks below consume.
+    CRITICAL_INPUTS = ('features.jsonl', 'derivatives.jsonl', 'ticks.jsonl')
+    try:
+        health = json.load(open('15_OPERATIONS/data-health.json'))
+        blocked = []
+        files = health.get('files') or {}
+        for name in CRITICAL_INPUTS:
+            row = files.get(name)
+            if not row or not row.get('ok'):
+                blocked.append(f"{name}:{'missing' if not row else 'stale ' + str(row.get('age_min')) + 'min'}")
+        hage = (datetime.now(timezone.utc).timestamp() - os.path.getmtime('15_OPERATIONS/data-health.json')) / 60
+        if hage > 30:
+            blocked.append(f"data-health.json itself stale {round(hage)}min")
+        if blocked:
+            raise SystemExit(f"refused: critical inputs unhealthy — {', '.join(blocked)}; entries blocked fail-closed (exits never blocked)")
+    except SystemExit:
+        raise
+    except FileNotFoundError:
+        raise SystemExit("refused: data-health.json missing — cannot verify input health; entries blocked fail-closed")
     if not setup_id or not setup_id.startswith('SETUP-'):
         raise SystemExit("refused: setup_id must reference a pre-researched SETUP-* entry")
     try:
