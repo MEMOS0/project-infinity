@@ -79,3 +79,11 @@ regime-conditional behavior must be evaluated forward-only. Effective independen
 - correction: normalized dedupe keys; cluster-adjusted independence (same-asset prints within 24h = one regime observation); verdict keyed on effective independent clusters
 - result: raw 10 prints to 5 independent clusters, adjusted positive rate 0.60 - INSUFFICIENT_DATA, honest 0/4 BLOCKED
 - meta-lesson: overlap/independence inflation is a recurring failure mode - every new count must be interrogated for observational independence BEFORE it feeds any gate or claim
+
+
+## ML-001 final verdict — failure confirmed on aligned data, worse than artifact version
+Quarantined-misaligned: mean corr -0.076, spread -0.548pp. Aligned-5m-v2 revalidation: mean corr -0.150, spread -1.604pp.
+The inversion is genuine — the dirty measurement was charitable. Two independent measurement passes agree in sign.
+Model remains NOT inverted per anti-overfitting doctrine; shadow-first validation prevented real-money damage —
+this is the architecture working as designed. ML-002 lessons: regime-conditional evaluation mandatory, momentum
+features anti-predict in mean-reversion tape.
