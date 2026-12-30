@@ -55,17 +55,17 @@ def short_returns(sym, ts):
     try:
         from candle_cache import hist
         ch = hist(sym, '5m', pages=3, max_age_sec=3600)
-        cs = [ch[k] for k in sorted(ch)]
+        cs = [(k / 1000.0, ch[k]) for k in sorted(ch)]  # (ts_seconds, candle) — hist values don't embed ts
     except Exception:
-        cs = candles(sym, '5m', 100)
+        cs = [(c['ts'] / 1000.0, c) for c in candles(sym, '5m', 100)]
     if not cs:
         return None
     def close_at_or_before(target_s, tol_s=600):
-        cands = [c for c in cs if (c['ts'] / 1000 + 300) <= target_s]
+        cands = [(t, c) for (t, c) in cs if (t + 300) <= target_s]
         if not cands:
             return None
-        c = cands[-1]
-        if target_s - (c['ts'] / 1000 + 300) > tol_s:
+        t, c = cands[-1]
+        if target_s - (t + 300) > tol_s:
             return None
         return c['c']
     entry = close_at_or_before(ts)
@@ -75,7 +75,7 @@ def short_returns(sym, ts):
     e4 = close_at_or_before(ts + 4 * 3600)
     if e1 is None or e4 is None:
         return None
-    win = [c for c in cs if ts < (c['ts'] / 1000 + 300) <= ts + 4 * 3600]
+    win = [c for (t, c) in cs if ts < (t + 300) <= ts + 4 * 3600]
     if len(win) < 40:
         return None
     return {

@@ -1,11 +1,9 @@
 {
- "ts": "2026-12-30T14:11:30.140210+00:00",
+ "ts": "2026-12-30T14:16:42.736319+00:00",
  "missing": [
-  "learning_metrics.py",
   "dec29_catalyst_capture.py"
  ],
  "restarted": [
-  "learning_metrics.py",
   "dec29_catalyst_capture.py"
  ],
  "stale_restarted": [
