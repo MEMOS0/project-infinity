@@ -1,7 +1,7 @@
 {
  "id": "PT12",
  "name": "chronic-extreme-funding-shadow",
- "cash": 159.1711216742671,
+ "cash": 149.1711216742671,
  "positions": [
   {
    "sym": "PEPE",
@@ -78,6 +78,20 @@
    "entry_forecast_funding_bp8": -1.094026452062,
    "entry_premium_bp": -3.7306472673010003,
    "entry_oi_usd": 13314617.33087
+  },
+  {
+   "sym": "TAO",
+   "qty": 0.06359062539803848,
+   "entry": 157.02,
+   "cost": 10.0,
+   "opened": 1798646493.5190046,
+   "status": "open",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798646400000,
+   "funding_norm_bp8": -18.092141281849997,
+   "entry_forecast_funding_bp8": -18.035844157478,
+   "entry_premium_bp": -11.535852039423,
+   "entry_oi_usd": 11752690.5065
   }
  ],
  "started": "2026-12-27T19:00Z",

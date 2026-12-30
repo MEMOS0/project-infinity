@@ -98,7 +98,11 @@ while True:
                     price=portfolios.px(sym);cost=10.0;qty=cost*(1-COST)/price
                     pf12['positions'].append({'sym':sym,'qty':qty,'entry':price,'cost':cost,'opened':time.time(),'status':'open','rules_version':'pt12-chronic-extreme-funding-v0.1','funding_ts':cur['ts'],'funding_norm_bp8':cur['norm_bp8'],'entry_forecast_funding_bp8':latest_deriv(sym).get('funding_bp_per8h'),'entry_premium_bp':latest_deriv(sym).get('premium_bp'),'entry_oi_usd':latest_deriv(sym).get('oi_usd')})
                     pf12['cash']-=cost;open_count12+=1
-            except Exception:pass
+            except Exception as sym_err:
+                try:
+                    append({'ts':datetime.datetime.now(datetime.timezone.utc).isoformat(),'sym':sym,'loop_error':str(sym_err)[:200]})
+                except Exception:
+                    pass
         savept(pf,PT);savept(pf12,PT12)
     except Exception as e:
         append({'ts':datetime.datetime.now(datetime.timezone.utc).isoformat(),'error':str(e)})
