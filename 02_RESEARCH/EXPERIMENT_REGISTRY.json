@@ -1,6 +1,6 @@
 {
   "registry_version": "expreg-v1",
-  "generated_utc": "2026-12-30T14:40:00Z",
+  "generated_utc": "2026-12-30T13:55:00Z",
   "policy": "Every hypothesis test is registered with preregistration timestamp, family, primary metric and final status. Repeated modification of a hypothesis is never represented as independent confirmation. Discovery experiments are kept separate from locked confirmatory experiments. n=30 is a minimum examination threshold, never automatic proof.",
   "experiments": [
     {
@@ -17,7 +17,7 @@
       "stopping_criteria": "family batch correction",
       "data_dependencies": ["funding-freshness.jsonl", "candles"],
       "final_status": "REFUTED-at-normal-size — 0/18 pass correct BH step-up q=0.10; probe-only status retained",
-      "re_evaluated_utc": "2026-12-30T14:40Z under corrected step-up — conclusion unchanged"
+      "re_evaluated_utc": "2026-12-30T13:55Z under corrected step-up — conclusion unchanged"
     },
     {
       "id": "EXP-VIOLENCE-REVERSAL",

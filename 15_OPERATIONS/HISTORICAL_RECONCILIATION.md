@@ -1,5 +1,5 @@
 # HISTORICAL RECONCILIATION — partial-close entry-fee accounting (Phase 5)
-Generated 2026-12-30 ~14:30 UTC. Classification: **CONFIRMED — FIXED AND VERIFIED**.
+Generated 2026-12-30 ~13:50 UTC. Classification: **CONFIRMED — FIXED AND VERIFIED**.
 
 ## The bug (reproduced)
 `exec_close.py` computed `entry_cost_alloc = original_entry_fee × frac` where `frac` is the
