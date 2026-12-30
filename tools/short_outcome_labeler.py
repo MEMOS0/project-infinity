@@ -48,6 +48,46 @@ def done_keys():
 
 
 def short_returns(sym, ts):
+    # aligned pricing v2 (integrity phase-7 fix): entry and window ends use the close of the
+    # last COMPLETED 5m candle at or before the target instant. Previously hourly candles were
+    # keyed by OPEN time and paired with closes up to an hour misaligned with feature_ts —
+    # entry prices were not the price at prediction time and windows were not the intended length.
+    try:
+        from candle_cache import hist
+        ch = hist(sym, '5m', pages=3, max_age_sec=3600)
+        cs = [ch[k] for k in sorted(ch)]
+    except Exception:
+        cs = candles(sym, '5m', 100)
+    if not cs:
+        return None
+    def close_at_or_before(target_s, tol_s=600):
+        cands = [c for c in cs if (c['ts'] / 1000 + 300) <= target_s]
+        if not cands:
+            return None
+        c = cands[-1]
+        if target_s - (c['ts'] / 1000 + 300) > tol_s:
+            return None
+        return c['c']
+    entry = close_at_or_before(ts)
+    if entry is None:
+        return None
+    e1 = close_at_or_before(ts + 3600)
+    e4 = close_at_or_before(ts + 4 * 3600)
+    if e1 is None or e4 is None:
+        return None
+    win = [c for c in cs if ts < (c['ts'] / 1000 + 300) <= ts + 4 * 3600]
+    if len(win) < 40:
+        return None
+    return {
+        'fwd_1h': e1 / entry - 1,
+        'fwd_4h': e4 / entry - 1,
+        'max_up_4h': max(x['h'] for x in win) / entry - 1,
+        'max_down_4h': min(x['l'] for x in win) / entry - 1,
+        'aligned_entry': entry,
+        'label_version': 'aligned-5m-v2',
+    }
+
+def short_returns_LEGACY_BROKEN(sym, ts):
     cs = [c for c in candles(sym, '1H', 30) if c.get('confirm', 1) == 1]
     before = [c for c in cs if c['ts'] / 1000 <= ts]
     after = [c for c in cs if c['ts'] / 1000 > ts]

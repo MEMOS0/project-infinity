@@ -55,7 +55,8 @@ def cycle():
   ft=r['feature_ts'];vals=[]
   for sym,sc in r['scores'].items():
    lab=labels.get((ft,sym))
-   if not lab or not lab.get('btc_fwd') or lab['btc_fwd'].get('fwd_4h') is None:continue
+   if not lab or lab.get('label_version')!='aligned-5m-v2':continue
+   if not lab.get('btc_fwd') or lab['btc_fwd'].get('fwd_4h') is None:continue
    vals.append((sym,sc['pred_xs_rel_pp'],(lab['fwd_4h']-lab['btc_fwd']['fwd_4h'])*100))
   if len(vals)<6:continue
   mean=statistics.mean(v[2] for v in vals);vals=[(s,p,y-mean) for s,p,y in vals]

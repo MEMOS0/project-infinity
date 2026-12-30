@@ -1,0 +1,55 @@
+# VERIFIED BUGS AND FIXES — integrity upgrade master record
+Updated continuously. Classifications: CONFIRMED / PARTIALLY CONFIRMED / NOT REPRODUCIBLE / DISPROVEN / FIXED AND VERIFIED / UNRESOLVED.
+
+## B1 — prediction status heterogeneity silently dropping resolved records — **FIXED AND VERIFIED**
+- severity: high (scoring integrity)
+- original behavior: `learning_metrics` counted only status hit/miss; scored-hit×2, scored-miss×2, resolved+verdict×1 excluded silently; P-034 had no status field at all
+- reproduction: count statuses in predictions.jsonl — 7 distinct conventions across 35 rows
+- root cause: no canonical schema; ad-hoc writes over time
+- correction: tools/prediction_schema.py normalization view-layer; reconciliation accounting (35 = 13 open + 22 resolved); quarantine for ambiguous
+- regression test: tests/test_prediction_integrity.py (7 tests) — PASS
+- remaining: legacy records immutable; new writes should use canonical fields directly
+
+## B2 — temporal leakage in BSS reference pools — **FIXED AND VERIFIED**
+- severity: critical (false evidence of skill)
+- original behavior: `restime()` looked up nonexistent fields (resolved_at/scored_at), fell back to creation time for nearly all records; base-rate pools admitted outcomes not yet known at prediction creation
+- root cause: field-name mismatch plus creation-time substitution
+- correction: pool membership requires market resolution time strictly before creation; expiry as conservative upper bound only; learned time never substitutes; fallback usage counted
+- verification: BSS changed +0.0848 → +0.012 on identical data — the apparent skill was leakage artifact
+- regression test: future-data perturbation test PASS
+- remaining: 18/22 references fall back to constant-0.5 because 32/35 legacy records lack family labels — BSS currently near-uninformative until forward sample matures
+
+## B3 — hardcoded readiness gates + timeline prediction — **FIXED AND VERIFIED**
+- original: literal strings "NOT MET … timeline estimate 2-4 weeks"
+- correction: compute_gates() — per-gate definition/measurement/effective-n/verdict PASS/FAIL/INSUFFICIENT_DATA; overall always BLOCKED; policy: passing research gates never enables real money; timeline prediction removed
+- verified live: GATE1 n=9 INSUFFICIENT, GATE2 2.62d INSUFFICIENT, GATE3 n=10 INSUFFICIENT, GATE4 n=22 INSUFFICIENT, 0/4 BLOCKED
+
+## B4 — regime producer/consumer mismatch — **FIXED AND VERIFIED**
+- original: regime_detector.py writes regime-state.jsonl; consumers read regime-labels.jsonl orphaned since Dec-27 23:39 (62h stale at detection)
+- correction: consumers repointed to live feed; data_health threshold updated; registry documents canonical feed
+- related: mfe-shadow-events 74h "staleness" was CORRECT event-driven behavior (PT1 flat — no trigger possible) — reviewer's staleness framing PARTIALLY CONFIRMED: the mismatch was real, but some stale feeds are event-driven by design; registry now classifies type per dataset
+
+## B5 — partial-close entry-fee over-allocation — **FIXED AND VERIFIED**
+- severity: medium (accounting drift, small dollar impact)
+- original: alloc = original_fee × frac-of-remaining → 50%+full close charged 1.5× fee
+- production evidence: TAO 0.0748875+0.0748875, STRK 0.01498+0.01498 — total overcharge $0.0899
+- correction: remaining-cost-basis; invariant sum(alloc)+remaining=original; regression tests PASS
+- ledger NOT rewritten; discrepancy documented in HISTORICAL_RECONCILIATION.md
+
+## B6 — BH rejection logic was per-row, not step-up — **FIXED AND VERIFIED**
+- original: passes_q = p ≤ rank-threshold individually — can produce non-monotone rejection sets; not the BH procedure
+- correction: largest rank k with p_(k) ≤ (k/m)q; reject all ranks ≤ k
+- verification: adjusted p-values match scipy false_discovery_control exactly; regression test with earlier-rank-fails/later-rank-passes case PASS
+- funding family re-evaluated: 0/18 pass — conclusion unchanged (failures preserved)
+
+## B7 — ML/intuition validation: overlapping labels + misaligned timestamps — **FIXED AND VERIFIED (core), FOLLOWUP PENDING**
+- severity: critical for ML evidence (sample inflation ~16x)
+- confirmed: feature cadence 15min with 4h labels → consecutive validation rows overlap 93.75%; 230 rows ≈ ~15 independent — matches reviewer exactly
+- confirmed: labeler paired hourly candle OPEN timestamps with closes — entry price not the price at prediction time; window ends misaligned up to 1h
+- correction: labeler rewritten to aligned-5m-v2 (close of last completed 5m candle at/before target instant, tolerance 10min); validator gated to aligned labels only; legacy labels + validation rows QUARANTINED (files preserved as *.QUARANTINED-*) not deleted
+- PENDING: walk-forward evaluation harness, block-bootstrap uncertainty, effective-n reporting in validator output, baseline comparisons (constant/random-seeded/base-rate/momentum/reversal/ridge) on identical eligible rows — phase-7 followup
+- doctrine note: ML-001 live inversion stands as evidence; per instructions the negatively performing model is NOT inverted post-hoc and no new version created to escape the result
+
+## Reviewer items PARTIALLY CONFIRMED / reframed
+- "230 ML-001 validation rows": exact count at review time verified as inflation artifact; rows quarantined pending aligned re-computation
+- stale-feed list: mfe-shadow/sentiment staleness largely correct event-driven behavior; regime-labels mismatch was the genuine defect; opportunity_scan producer genuinely dead (low criticality, documented)
