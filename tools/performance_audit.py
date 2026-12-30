@@ -42,6 +42,23 @@ def pt1_value():
     return total
 
 
+def experimental_ledger_value(pid):
+    try:
+        led = json.load(open(f'09_PORTFOLIOS/Paper_Trading/{pid}-ledger.json'))
+    except Exception:
+        return None
+    total = led.get('cash_usd', led.get('cash', 0))
+    for p in led.get('positions', []):
+        if p.get('status') in (None, 'open'):
+            entry = p.get('entry')
+            size = p.get('size')
+            if entry and size:
+                cur = portfolios.px(p['sym'])
+                if cur:
+                    total += size * cur / entry
+    return total
+
+
 def cycle():
     portfolios.init_all()
     row = {'ts': datetime.now(timezone.utc).isoformat(), 'PT1': pt1_value()}
@@ -49,6 +66,10 @@ def cycle():
         pf = portfolios.load(pid)
         if pf:
             row[pid] = portfolios.eval_value(pf)
+    for pid in ('PT14', 'PT15'):
+        v = experimental_ledger_value(pid)
+        if v is not None:
+            row[pid] = v
     row['active_minus_btc'] = row['PT1'] - row.get('PT2', row['PT1'])
     with open(OUT, 'a') as f:
         f.write(json.dumps(row) + '\n')
