@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-30T17:01:24.697806+00:00",
+ "ts": "2026-12-30T17:17:00.992795+00:00",
  "missing": [
   "dec29_catalyst_capture.py"
  ],
- "restarted": [
-  "dec29_catalyst_capture.py"
- ],
+ "restarted": [],
  "stale_restarted": [
   "mfe_shadow.py",
   "funding_freshness_shadow.py",
   "intents_spike_shadow.py"
  ],
- "crash_loop_suspended": [],
+ "crash_loop_suspended": [
+  "dec29_catalyst_capture.py"
+ ],
  "script_count": 101
 }
