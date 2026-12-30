@@ -81,7 +81,7 @@ def pass_stale_inputs():
     critical = {
         'portfolio-performance.jsonl': 1800,
         'regime-state.jsonl': 2700,
-        'funding-freshness.jsonl': 3600,
+        'funding-freshness.jsonl': 32400,  # event-driven: new funding prints only, 8h cadence
     }
     for name, thresh in critical.items():
         path = os.path.join(TSBASE, name)

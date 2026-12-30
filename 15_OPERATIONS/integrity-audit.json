@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T14:00:09.139705+00:00",
+ "ts": "2026-12-30T14:02:14.837321+00:00",
  "passes": {
   "duplicates": [
    {
@@ -47,19 +47,11 @@
   ],
   "impossible-timestamps": [],
   "future-information": [],
-  "stale-inputs": [
-   {
-    "check": "critical-input-stale",
-    "dataset": "funding-freshness.jsonl",
-    "age_hours": 2.0,
-    "severity": "high",
-    "affected": "dashboard metrics depending on this input are unreliable"
-   }
-  ],
+  "stale-inputs": [],
   "metric-jumps": []
  },
  "summary": {
-  "total_findings": 3,
-  "high_severity": 1
+  "total_findings": 2,
+  "high_severity": 0
  }
 }

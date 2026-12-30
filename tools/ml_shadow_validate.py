@@ -64,7 +64,7 @@ def cycle():
   xs=[x[1] for x in vals];ys=[x[2] for x in vals]
   try:corr=statistics.correlation(xs,ys)
   except:corr=None
-  rec={'ts':datetime.now(timezone.utc).isoformat(),'feature_ts':ft,'n':len(vals),'corr':corr,'top2_bottom2_pp':ls,'top':[x[0] for x in sp[-2:]],'bottom':[x[0] for x in sp[:2]],'mean_btcadj_pp':mean,'target':'consistent-labeler-btcadj-xs-demeaned-4h'}
+  rec={'ts':datetime.now(timezone.utc).isoformat(),'feature_ts':ft,'n':len(vals),'corr':corr,'top2_bottom2_pp':ls,'top':[x[0] for x in sp[-2:]],'bottom':[x[0] for x in sp[:2]],'mean_btcadj_pp':mean,'target':'aligned-5m-v2-btcadj-xs-demeaned-4h','overlap_note':'validation rows at 15min cadence overlap ~93.75% in 4h windows; effective independent rows = total/16; do not treat row counts as sample sizes'}
   with open(OUT,'a') as f:f.write(json.dumps(rec)+'\n')
   print('ml001 validated',ft,round(ls,2),flush=True)
 if __name__=='__main__':
