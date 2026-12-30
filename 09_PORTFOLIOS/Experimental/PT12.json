@@ -1,7 +1,7 @@
 {
  "id": "PT12",
  "name": "chronic-extreme-funding-shadow",
- "cash": 178.29799429834264,
+ "cash": 168.29799429834264,
  "positions": [
   {
    "sym": "PEPE",
@@ -98,6 +98,20 @@
    "entry_forecast_funding_bp8": -18.035844157478,
    "entry_premium_bp": -11.535852039423,
    "entry_oi_usd": 11752690.5065
+  },
+  {
+   "sym": "VVV",
+   "qty": 0.2815848843767626,
+   "entry": 35.46,
+   "cost": 10.0,
+   "opened": 1798661005.150223,
+   "status": "open",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798660800000,
+   "funding_norm_bp8": -1.082357772878,
+   "entry_forecast_funding_bp8": -1.08889644558,
+   "entry_premium_bp": -4.516590486849,
+   "entry_oi_usd": 11334588.219
   }
  ],
  "started": "2026-12-27T19:00Z",

@@ -4,3 +4,5 @@
 {"ts": "2026-12-29T08:36:30Z", "pt": "PT14", "sym": "NEAR", "entry": 2.091, "exit": 2.129, "exit_time": "2026-12-28T20:01:10.593393+00:00", "mark_h": 12, "mark_price": 2.228, "post_exit_pct": 4.65, "total_from_entry_pct": 6.55}
 {"ts": "2026-12-29T20:26:27Z", "pt": "PT14", "sym": "DOT", "entry": 0.5153, "exit": 0.5117, "exit_time": "2026-12-28T20:01:10.593393+00:00", "mark_h": 24, "mark_price": 0.516, "post_exit_pct": 0.84, "total_from_entry_pct": 0.14}
 {"ts": "2026-12-29T20:26:27Z", "pt": "PT14", "sym": "NEAR", "entry": 2.091, "exit": 2.129, "exit_time": "2026-12-28T20:01:10.593393+00:00", "mark_h": 24, "mark_price": 2.255, "post_exit_pct": 5.92, "total_from_entry_pct": 7.84}
+{"ts": "2026-12-30T20:11:05Z", "pt": "PT14", "sym": "DOT", "entry": 0.5153, "exit": 0.5117, "exit_time": "2026-12-28T20:01:10.593393+00:00", "mark_h": 48, "mark_price": 0.5226, "post_exit_pct": 2.13, "total_from_entry_pct": 1.42}
+{"ts": "2026-12-30T20:11:05Z", "pt": "PT14", "sym": "NEAR", "entry": 2.091, "exit": 2.129, "exit_time": "2026-12-28T20:01:10.593393+00:00", "mark_h": 48, "mark_price": 2.508, "post_exit_pct": 17.8, "total_from_entry_pct": 19.94}

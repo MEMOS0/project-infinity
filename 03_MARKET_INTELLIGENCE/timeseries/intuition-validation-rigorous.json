@@ -1,7 +1,7 @@
 {
  "models": {
   "v02": {
-   "rows": 86,
+   "rows": 87,
    "fwd1h_rigorous": {
     "row_n": 62,
     "mean_row_corr": -0.001,
@@ -78,26 +78,13 @@
     ]
    },
    "fwd4h_rigorous": {
-    "row_n": 19,
-    "mean_row_corr": -0.12,
-    "median_row_corr": -0.039,
-    "positive_corr_rows": 7,
-    "mean_top2_bottom2_pp": -0.606,
-    "positive_ls_rows": 6,
+    "row_n": 20,
+    "mean_row_corr": -0.086,
+    "median_row_corr": -0.036,
+    "positive_corr_rows": 8,
+    "mean_top2_bottom2_pp": -0.463,
+    "positive_ls_rows": 7,
     "details": [
-     {
-      "ft": 1798567097,
-      "corr": 0.461,
-      "ls_pp": 1.58,
-      "top": [
-       "TAO",
-       "ZEC"
-      ],
-      "bottom": [
-       "SUI",
-       "SOL"
-      ]
-     },
      {
       "ft": 1798581523,
       "corr": -0.014,
@@ -149,12 +136,25 @@
        "STRK",
        "SUI"
       ]
+     },
+     {
+      "ft": 1798643834,
+      "corr": 0.547,
+      "ls_pp": 2.26,
+      "top": [
+       "ZEC",
+       "ETH"
+      ],
+      "bottom": [
+       "ALGO",
+       "STRK"
+      ]
      }
     ]
    }
   },
   "v03": {
-   "rows": 85,
+   "rows": 86,
    "fwd1h_rigorous": {
     "row_n": 61,
     "mean_row_corr": 0.004,
@@ -307,7 +307,7 @@
    }
   },
   "v04": {
-   "rows": 81,
+   "rows": 82,
    "fwd1h_rigorous": {
     "row_n": 60,
     "mean_row_corr": -0.034,
@@ -384,26 +384,13 @@
     ]
    },
    "fwd4h_rigorous": {
-    "row_n": 18,
-    "mean_row_corr": -0.089,
-    "median_row_corr": -0.067,
-    "positive_corr_rows": 5,
-    "mean_top2_bottom2_pp": -0.23,
-    "positive_ls_rows": 7,
+    "row_n": 19,
+    "mean_row_corr": -0.058,
+    "median_row_corr": -0.045,
+    "positive_corr_rows": 6,
+    "mean_top2_bottom2_pp": -0.009,
+    "positive_ls_rows": 8,
     "details": [
-     {
-      "ft": 1798564335,
-      "corr": 0.486,
-      "ls_pp": 2.9,
-      "top": [
-       "TAO",
-       "ZEC"
-      ],
-      "bottom": [
-       "ALGO",
-       "STRK"
-      ]
-     },
      {
       "ft": 1798578760,
       "corr": 0.032,
@@ -455,12 +442,25 @@
        "STRK",
        "SUI"
       ]
+     },
+     {
+      "ft": 1798643527,
+      "corr": 0.496,
+      "ls_pp": 3.98,
+      "top": [
+       "VVV",
+       "ZEC"
+      ],
+      "bottom": [
+       "STRK",
+       "SUI"
+      ]
      }
     ]
    }
   },
   "v05": {
-   "rows": 80,
+   "rows": 81,
    "fwd1h_rigorous": {
     "row_n": 59,
     "mean_row_corr": -0.015,
@@ -537,26 +537,13 @@
     ]
    },
    "fwd4h_rigorous": {
-    "row_n": 18,
-    "mean_row_corr": -0.062,
-    "median_row_corr": -0.043,
-    "positive_corr_rows": 7,
-    "mean_top2_bottom2_pp": -0.21,
-    "positive_ls_rows": 7,
+    "row_n": 19,
+    "mean_row_corr": -0.031,
+    "median_row_corr": -0.042,
+    "positive_corr_rows": 8,
+    "mean_top2_bottom2_pp": 0.011,
+    "positive_ls_rows": 8,
     "details": [
-     {
-      "ft": 1798567711,
-      "corr": 0.538,
-      "ls_pp": 2.54,
-      "top": [
-       "ETH",
-       "TAO"
-      ],
-      "bottom": [
-       "SUI",
-       "STRK"
-      ]
-     },
      {
       "ft": 1798582137,
       "corr": -0.296,
@@ -608,33 +595,33 @@
        "STRK",
        "SUI"
       ]
+     },
+     {
+      "ft": 1798643527,
+      "corr": 0.519,
+      "ls_pp": 3.98,
+      "top": [
+       "ZEC",
+       "VVV"
+      ],
+      "bottom": [
+       "STRK",
+       "SUI"
+      ]
      }
     ]
    }
   },
   "v06": {
-   "rows": 76,
+   "rows": 77,
    "fwd1h_rigorous": {
-    "row_n": 53,
+    "row_n": 54,
     "mean_row_corr": -0.171,
-    "median_row_corr": -0.168,
+    "median_row_corr": -0.17,
     "positive_corr_rows": 15,
-    "mean_top2_bottom2_pp": -0.408,
+    "mean_top2_bottom2_pp": -0.401,
     "positive_ls_rows": 16,
     "details": [
-     {
-      "ft": 1798628790,
-      "corr": -0.319,
-      "ls_pp": -0.34,
-      "top": [
-       "ETH",
-       "BTC"
-      ],
-      "bottom": [
-       "STRK",
-       "ALGO"
-      ]
-     },
      {
       "ft": 1798632472,
       "corr": -0.36,
@@ -685,6 +672,19 @@
       "bottom": [
        "STRK",
        "UNI"
+      ]
+     },
+     {
+      "ft": 1798653969,
+      "corr": -0.172,
+      "ls_pp": -0.04,
+      "top": [
+       "XRP",
+       "BTC"
+      ],
+      "bottom": [
+       "VVV",
+       "ZEC"
       ]
      }
     ]
