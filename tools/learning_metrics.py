@@ -203,7 +203,8 @@ def compute():
     graveyard = jload(os.path.join(BASE, '02_RESEARCH/hypothesis-graveyard.json'), {'entries': []})
     mt_rows = jload(os.path.join(BASE, '02_RESEARCH/multiple-testing-funding-bh.json'), [])
     mt_passes = sum(1 for x in mt_rows if x.get('passes_q')) if isinstance(mt_rows, list) else 0
-    regime_rows = lines_jsonl(os.path.join(TSBASE, 'regime-labels.jsonl'))
+    # repointed Dec-30: regime-labels.jsonl orphaned (no producer); canonical feed is regime-state.jsonl
+    regime_rows = lines_jsonl(os.path.join(TSBASE, 'regime-state.jsonl'))
     current_regime = regime_rows[-1] if regime_rows else {}
     regime_perf = jload(os.path.join(TSBASE, 'regime-performance.json'), {})
 
@@ -309,7 +310,7 @@ def compute():
                 'strict_bh_q10_passes': mt_passes,
                 'note': 'no normal-size promotion unless batch correction passes or forward validation adds independent evidence',
             },
-            'current_regime': current_regime.get('regime'),
+            'current_regime': {k: current_regime.get(k) for k in ('btc_trend', 'vol_state', 'dispersion_state', 'breadth_pos', 'btc_ret28d') if current_regime.get(k) is not None} or current_regime.get('regime'),
             'regime_performance': regime_perf.get('regimes', {}),
             'standard_path': '02_RESEARCH/validation-standards-v1.md',
         },

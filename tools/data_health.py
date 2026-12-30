@@ -36,7 +36,7 @@ THRESHOLDS_MIN = {
     'intuition-shadow-v05.jsonl': 75,
     'microstructure-shadow-v02.jsonl': 40,
     'priced-in-labels.jsonl': 75,
-    'regime-labels.jsonl': 40,
+    'regime-state.jsonl': 45,
     'regime-performance.json': 40,
     'mfe-shadow-events.jsonl': 4320,
     'microstructure-validation.json': 40,
