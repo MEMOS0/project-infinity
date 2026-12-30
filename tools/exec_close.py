@@ -35,7 +35,21 @@ def close(sym, frac=1.0, reason='', px=None):
             total_exit_cost = gross * cost_rate
             net = gross - total_exit_cost
             cost_basis = qty * p['entry']
-            entry_cost_alloc = float(p.get('fees_usd') or (orig_qty * p['entry'] * 0.0015)) * frac
+            # remaining-cost-basis accounting v2 (integrity phase-5 fix):
+            # allocate from the position's REMAINING entry-fee balance, proportional to the
+            # fraction of the remaining position closed. Invariant: sum(alloc) + remaining == original fee.
+            # Previously: alloc = full_original_fee * frac, so a 50% close followed by a full close
+            # charged 0.5x + 1.0x = 1.5x the entry fee (confirmed in production ledger, TAO Dec-27).
+            qty_before = float(p['qty'])
+            if p.get('entry_fee_remaining') is not None:
+                fee_basis = float(p['entry_fee_remaining'])
+            else:
+                est_orig = float(p.get('fees_usd') or (qty_before * float(p['entry']) * 0.0015))
+                prior_alloc = sum(float(t.get('entry_cost_alloc') or 0) for t in led.get('trades', []) if t.get('sym') == sym)
+                fee_basis = max(0.0, est_orig - prior_alloc)
+            share = (qty / qty_before) if qty_before else 1.0
+            entry_cost_alloc = fee_basis * share
+            p['entry_fee_remaining'] = max(0.0, fee_basis - entry_cost_alloc)
             pnl = net - cost_basis - entry_cost_alloc  # proportional entry costs
             led['cash_usd'] += net
             p['qty'] -= qty

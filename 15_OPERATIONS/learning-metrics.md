@@ -1,5 +1,5 @@
 # Learning Metrics Dashboard
-2026-12-30T13:51:07.141058+00:00
+2026-12-30T13:53:08.696282+00:00
 
 ## Prediction quality
 - Brier score: 0.2528 (usable but still small), scored n=22, open=13
@@ -32,7 +32,7 @@
 ## Validation architecture
 - Hypothesis graveyard entries: 30
 - Multiple-testing strict BH q10 passes: 0 / 18 funding family tests
-- Current regime: structural_bear_rebound:range_highvol_highliq_broadriskoff-btclead
+- Current regime: {'btc_trend': 'up', 'vol_state': 'normal', 'dispersion_state': 'alt-strong', 'breadth_pos': 94, 'btc_ret28d': -18.87}
 - Cash posture shadow: active; flatness is scored as an active decision at +1h/+4h/+24h
 
 ## Real-money readiness gates (computed, machine-readable — v1)

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T13:51:07.141058+00:00",
+ "ts": "2026-12-30T13:53:08.696282+00:00",
  "prediction_metrics": {
   "open_predictions": 13,
   "scored_predictions": 22,
@@ -346,7 +346,13 @@
    "strict_bh_q10_passes": 0,
    "note": "no normal-size promotion unless batch correction passes or forward validation adds independent evidence"
   },
-  "current_regime": "structural_bear_rebound:range_highvol_highliq_broadriskoff-btclead",
+  "current_regime": {
+   "btc_trend": "up",
+   "vol_state": "normal",
+   "dispersion_state": "alt-strong",
+   "breadth_pos": 94,
+   "btc_ret28d": -18.87
+  },
   "regime_performance": {
    "structural_bear_rebound:range_lowvol": {
     "n": 5,
@@ -402,7 +408,7 @@
     },
     "effective_n": 9,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-30T13:51:07.151776+00:00",
+    "evaluated_at": "2026-12-30T13:53:08.708285+00:00",
     "reason": "sample too small"
    },
    "GATE2_shadow_portfolios_beat_btc": {
@@ -414,7 +420,7 @@
     },
     "effective_n": 0,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-30T13:51:07.151776+00:00",
+    "evaluated_at": "2026-12-30T13:53:08.708285+00:00",
     "reason": "2.62 days elapsed (<14) or insufficient closed trades"
    },
    "GATE3_net_expectancy_positive": {
@@ -425,7 +431,7 @@
     },
     "effective_n": 10,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-30T13:51:07.151776+00:00",
+    "evaluated_at": "2026-12-30T13:53:08.708285+00:00",
     "reason": "n=10 (<20 required)"
    },
    "GATE4_prediction_skill": {
@@ -438,7 +444,7 @@
     },
     "effective_n": 22,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-30T13:51:07.151776+00:00",
+    "evaluated_at": "2026-12-30T13:53:08.708285+00:00",
     "reason": "n=22 (<30 required); current brier 0.2528, bss 0.012"
    }
   },
@@ -446,6 +452,6 @@
   "n_total": 4,
   "overall": "BLOCKED",
   "policy": "Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.",
-  "evaluated_at": "2026-12-30T13:51:07.151776+00:00"
+  "evaluated_at": "2026-12-30T13:53:08.708285+00:00"
  }
 }
