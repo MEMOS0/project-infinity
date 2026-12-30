@@ -89,5 +89,6 @@
  "DASH": false,
  "OP": false,
  "VIRTUAL": false,
- "YB": false
+ "YB": false,
+ "MAGIC": false
 }
