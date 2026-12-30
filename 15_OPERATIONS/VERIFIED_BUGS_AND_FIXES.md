@@ -103,3 +103,12 @@ consciously because daemon crash-loops are now caught by watchdog restart-loop d
 Independent-row mean corr: -0.089 (negative, consistent with train-time inversion), positive rows 0/7.
 Verdict: sign consistent across every measurement pass but effective n=7 — far below examination threshold.
 ML-001 remains rejected-not-inverted; any future momentum model must be evaluated on non-overlapping rows ONLY.
+
+
+## B10 — violence outcome duplicates inflated forward statistics — FIXED
+- integrity audit caught duplicate print/outcome rows; investigation: manual measurement-burst scripts appended rows
+  without key checks on top of daemon-written rows; same candle also logged with differing candle_ts precision
+- impact: h8 evidence reported as 8/13 positive (62%) was duplicate-inflated; honest dedupe: h8 n=10 pos 5 (50%), h12 n=4 pos 3
+- correction: both files deduped by normalized (sym, candle_time, mark_h) keys; originals preserved as .prededupe-bak
+- GATE1 unaffected (its own normalization+clustering already absorbed exact dupes) — verdict unchanged INSUFFICIENT_DATA
+- lesson reinforced: EVERY reported count must cite its dedupe method; forward-evidence claims now require cluster counts

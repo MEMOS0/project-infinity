@@ -1,0 +1,9 @@
+{
+ "prediction": "P-031",
+ "computed_utc": "2026-12-30T14:32Z",
+ "events_found": 12,
+ "avg_abs_move_pct": 0.995,
+ "median": 0.584,
+ "threshold_1p5x_pct": 1.492,
+ "note": "12/20 possible events found in 1h candles - alignment approximation; threshold 1.492% fwd2h abs move from 19:00 UTC close"
+}
