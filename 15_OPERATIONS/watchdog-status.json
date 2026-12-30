@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T14:16:42.736319+00:00",
+ "ts": "2026-12-30T14:20:19.914969+00:00",
  "missing": [
   "dec29_catalyst_capture.py"
  ],
@@ -11,5 +11,6 @@
   "mfe_shadow.py",
   "funding_freshness_shadow.py"
  ],
+ "crash_loop_suspended": [],
  "script_count": 101
 }

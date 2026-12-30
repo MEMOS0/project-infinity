@@ -68,7 +68,7 @@
  "CATI": true,
  "NIGHT": false,
  "XUSAR": false,
- "CTC": true,
+ "CTC": false,
  "WIF": false,
  "ATOM": false,
  "JTO": false,

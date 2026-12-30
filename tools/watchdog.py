@@ -106,18 +106,59 @@ def running_cmds():
         return []
 
 
+RESTART_STATE = os.path.join(BASE, 'watchdog-restart-state.json')
+
+
+def load_restart_state():
+    try:
+        return json.load(open(RESTART_STATE))
+    except Exception:
+        return {}
+
+
+def save_restart_state(st):
+    try:
+        json.dump(st, open(RESTART_STATE, 'w'))
+    except Exception:
+        pass
+
+
+def restart_allowed(script, st):
+    # restart-loop detection (phase-4 hardening): a script restarted 4+ times in 30min is
+    # crash-looping — blind restarts amplify damage. Suspend 1h, surface in status.
+    now = time.time()
+    hist = [t for t in st.get(script, []) if now - t < 1800]
+    if len(hist) >= 4:
+        if now - max(hist) < 3600:
+            return False
+        st[script] = []
+        return True
+    return True
+
+
+def note_restart(script, st):
+    st.setdefault(script, []).append(time.time())
+    st[script] = [t for t in st[script] if time.time() - t < 7200]
+
+
 def cycle():
+    rst = load_restart_state()
     cmds = running_cmds()
     missing = []
     restarted = []
+    suspended = []
     for script in SCRIPTS:
         needle = 'tools/' + script
         alt = 'tools\\' + script
         if not any(needle in c or alt in c or c.endswith('tools\\' + script) for c in cmds):
             missing.append(script)
+            if not restart_allowed(script, rst):
+                suspended.append(script)
+                continue
             try:
                 subprocess.Popen([sys.executable, os.path.join('tools', script)], cwd=ROOT, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
                 restarted.append(script)
+                note_restart(script, rst)
             except Exception:
                 pass
     stale_restarted = []
@@ -129,7 +170,8 @@ def cycle():
                 stale_restarted.append(script)
     except Exception:
         pass
-    row = {'ts': datetime.now(timezone.utc).isoformat(), 'missing': missing, 'restarted': restarted, 'stale_restarted': stale_restarted, 'script_count': len(SCRIPTS)}
+    row = {'ts': datetime.now(timezone.utc).isoformat(), 'missing': missing, 'restarted': restarted, 'stale_restarted': stale_restarted, 'crash_loop_suspended': suspended, 'script_count': len(SCRIPTS)}
+    save_restart_state(rst)
     json.dump(row, open(STATUS, 'w'), indent=1)
     print('watchdog', 'ok' if not missing else 'restarted '+str(restarted), flush=True)
 
