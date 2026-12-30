@@ -1,5 +1,5 @@
 # Learning Metrics Dashboard
-2026-12-30T13:48:23.522658+00:00
+2026-12-30T13:51:07.141058+00:00
 
 ## Prediction quality
 - Brier score: 0.2528 (usable but still small), scored n=22, open=13
@@ -35,9 +35,11 @@
 - Current regime: structural_bear_rebound:range_highvol_highliq_broadriskoff-btclead
 - Cash posture shadow: active; flatness is scored as an active decision at +1h/+4h/+24h
 
-## Real-money readiness gates (owner question Dec-29)
-- GATE1 forward-edge sample: target 10+ clean positive forward instances — violence-reversal currently n=2-3, NOT MET
-- GATE2 PT14/PT15 beat BTC net-of-cost 2-4 weeks: in progress, too early — NOT MET
-- GATE3 net expectancy positive: currently negative — NOT MET
-- GATE4 Brier < 0.25: see above — borderline NOT MET
-- Verdict: 0/4 gates met. Real money blocked until gates flip. Timeline estimate 2-4 weeks IF evidence coope
+## Real-money readiness gates (computed, machine-readable — v1)
+- GATE1_forward_edge_sample: INSUFFICIENT_DATA — sample too small (n=9)
+- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 2.62 days elapsed (<14) or insufficient closed trades (n=0)
+- GATE3_net_expectancy_positive: INSUFFICIENT_DATA — n=10 (<20 required) (n=10)
+- GATE4_prediction_skill: INSUFFICIENT_DATA — n=22 (<30 required); current brier 0.2528, bss 0.012 (n=22)
+- Verdict: 0/4 gates PASS. Overall: BLOCKED.
+- Policy: Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.
+- No timeline predictions: gates flip when evidence flips them, not on schedule.

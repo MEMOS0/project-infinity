@@ -314,7 +314,113 @@ def compute():
             'standard_path': '02_RESEARCH/validation-standards-v1.md',
         },
     }
+    out['real_money_readiness'] = compute_gates(out)
     return out
+
+
+def compute_gates(d):
+    """Machine-readable real-money readiness gates (v1). Each gate exposes definition,
+    measurement, effective n, evaluation time, and verdict PASS/FAIL/INSUFFICIENT_DATA.
+    Passing research gates NEVER enables real-money trading — final verdict is always
+    owner-decision. No timeline predictions."""
+    now = datetime.now(timezone.utc).isoformat()
+    evaluated = now
+    gates = {}
+
+    # GATE1: forward violence-reversal evidence — distinct prints measured at exact-time h8+
+    try:
+        rows = lines_jsonl(os.path.join(TSBASE, 'violence-print-outcomes.jsonl'))
+        byprint = {}
+        for r in rows:
+            key = (r.get('sym'), r.get('candle_time'))
+            mh = r.get('mark_h') or 0
+            if mh >= 8 and r.get('fwd_xs') is not None:
+                cur = byprint.get(key)
+                if cur is None or mh > cur[0]:
+                    byprint[key] = (mh, float(r['fwd_xs']))
+        n1 = len(byprint)
+        pos = sum(1 for v in byprint.values() if v[1] > 0)
+        rate = round(pos / n1, 4) if n1 else None
+        if n1 < 10:
+            v1 = 'INSUFFICIENT_DATA'
+        else:
+            v1 = 'PASS' if (rate or 0) > 0.5 else 'FAIL'
+        g1_meas = {'distinct_prints_measured_h8plus': n1, 'positive_xs_rate': rate}
+    except Exception as e:
+        v1, g1_meas = 'INSUFFICIENT_DATA', {'error': repr(e)}
+    gates['GATE1_forward_edge_sample'] = {
+        'definition': '10+ distinct violence prints with exact-time h8+ forward marks AND positive excess-return rate > 0.5',
+        'measurement': g1_meas, 'effective_n': g1_meas.get('distinct_prints_measured_h8plus'),
+        'verdict': v1, 'evaluated_at': evaluated,
+        'reason': 'sample too small' if v1 == 'INSUFFICIENT_DATA' else f"positive rate {g1_meas.get('positive_xs_rate')} vs required >0.5",
+    }
+
+    # GATE2: PT14/PT15 beat BTC net-of-cost over >= 14 days
+    try:
+        pt14 = jload(os.path.join(BASE, '09_PORTFOLIOS/Paper_Trading/PT14-ledger.json'), {})
+        pt15 = jload(os.path.join(BASE, '09_PORTFOLIOS/Paper_Trading/PT15-ledger.json'), {})
+        started = min(str(pt14.get('started') or '9999'), str(pt15.get('started') or '9999'))
+        st_dt = datetime.fromisoformat(started.replace('Z', '+00:00'))
+        days = round((datetime.now(timezone.utc) - st_dt).total_seconds() / 86400, 2)
+        closed14 = [t for t in pt14.get('trades', []) if 'close' in str(t.get('action', ''))]
+        closed15 = [t for t in pt15.get('trades', []) if 'close' in str(t.get('action', ''))]
+        n_closed = len(closed14) + len(closed15)
+        meas2 = {'days_since_start': days, 'closed_trades': n_closed,
+                 'note': 'open-position equity not valued here; benchmark comparison requires lifecycle completion'}
+        if days < 14 or n_closed < 5:
+            v2 = 'INSUFFICIENT_DATA'
+        else:
+            v2 = 'INSUFFICIENT_DATA'  # honest: cannot compute net-vs-btc without full lifecycle valuation yet
+            meas2['note'] += '; lifecycle valuation not yet implementable with confidence'
+        gates['GATE2_shadow_portfolios_beat_btc'] = {
+            'definition': 'PT14/PT15 combined equity beats passive BTC net-of-cost over >= 14 days with >= 5 closed trades',
+            'measurement': meas2, 'effective_n': n_closed, 'verdict': v2, 'evaluated_at': evaluated,
+            'reason': f'{days} days elapsed (<14) or insufficient closed trades',
+        }
+    except Exception as e:
+        gates['GATE2_shadow_portfolios_beat_btc'] = {'definition': '...', 'measurement': {'error': repr(e)}, 'effective_n': 0, 'verdict': 'INSUFFICIENT_DATA', 'evaluated_at': evaluated, 'reason': 'data unavailable'}
+
+    # GATE3: net expectancy positive with n>=20 closed PT1 trades
+    ex = d['execution_metrics']
+    ne = ex.get('net_expectancy_per_closed_trade_usd')
+    n_trades = ex.get('closed_trade_count') or 0
+    if n_trades < 20:
+        v3 = 'INSUFFICIENT_DATA'
+    else:
+        v3 = 'PASS' if (ne or 0) > 0 else 'FAIL'
+    gates['GATE3_net_expectancy_positive'] = {
+        'definition': 'mean net PnL per closed PT1 trade > 0 with n>=20',
+        'measurement': {'net_expectancy_usd': ne, 'closed_trades': n_trades},
+        'effective_n': n_trades, 'verdict': v3, 'evaluated_at': evaluated,
+        'reason': f'n={n_trades} (<20 required)' if n_trades < 20 else f'expectancy {ne}',
+    }
+
+    # GATE4: prediction skill — Brier < 0.25 AND BSS > 0 with n>=30
+    pm = d['prediction_metrics']
+    n_scored = pm.get('scored_predictions') or 0
+    brier = pm.get('brier_score')
+    bss = pm.get('brier_skill_score_vs_baserate')
+    if n_scored < 30:
+        v4 = 'INSUFFICIENT_DATA'
+    else:
+        v4 = 'PASS' if (brier is not None and brier < 0.25 and bss is not None and bss > 0) else 'FAIL'
+    gates['GATE4_prediction_skill'] = {
+        'definition': 'Brier < 0.25 AND Brier Skill Score > 0 vs point-in-time base-rate, n>=30 scored',
+        'measurement': {'brier': brier, 'brier_se': pm.get('brier_score_se'), 'bss': bss, 'scored_n': n_scored},
+        'effective_n': n_scored, 'verdict': v4, 'evaluated_at': evaluated,
+        'reason': f'n={n_scored} (<30 required); current brier {brier}, bss {bss}' if n_scored < 30 else 'computed',
+    }
+
+    verdicts = [g['verdict'] for g in gates.values()]
+    n_pass = sum(1 for v in verdicts if v == 'PASS')
+    return {
+        'gates': gates,
+        'n_pass': n_pass,
+        'n_total': len(gates),
+        'overall': 'BLOCKED',
+        'policy': 'Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.',
+        'evaluated_at': evaluated,
+    }
 
 
 def markdown(d):
@@ -349,12 +455,15 @@ def markdown(d):
         f"- Multiple-testing strict BH q10 passes: {d['validation_coverage']['multiple_testing']['strict_bh_q10_passes']} / {d['validation_coverage']['multiple_testing']['tests']} funding family tests",
         f"- Current regime: {d['validation_coverage']['current_regime']}",
         '- Cash posture shadow: active; flatness is scored as an active decision at +1h/+4h/+24h',
-        '', '## Real-money readiness gates (owner question Dec-29)',
-        f"- GATE1 forward-edge sample: target 10+ clean positive forward instances — violence-reversal currently n=2-3, NOT MET",
-        f"- GATE2 PT14/PT15 beat BTC net-of-cost 2-4 weeks: in progress, too early — NOT MET",
-        f"- GATE3 net expectancy positive: currently negative — NOT MET",
-        f"- GATE4 Brier < 0.25: see above — borderline NOT MET",
-        '- Verdict: 0/4 gates met. Real money blocked until gates flip. Timeline estimate 2-4 weeks IF evidence cooperates.',
+        '', '## Real-money readiness gates (computed, machine-readable — v1)',
+    ]
+    rmr = d.get('real_money_readiness', {})
+    for gname, g in (rmr.get('gates') or {}).items():
+        lines.append(f"- {gname}: {g['verdict']} — {g['reason']} (n={g.get('effective_n')})")
+    lines += [
+        f"- Verdict: {rmr.get('n_pass')}/{rmr.get('n_total')} gates PASS. Overall: {rmr.get('overall')}.",
+        f"- Policy: {rmr.get('policy')}",
+        '- No timeline predictions: gates flip when evidence flips them, not on schedule.',
     ]
     return '\n'.join(lines) + '\n'
 

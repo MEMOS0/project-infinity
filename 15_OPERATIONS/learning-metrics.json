@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T13:48:23.522658+00:00",
+ "ts": "2026-12-30T13:51:07.141058+00:00",
  "prediction_metrics": {
   "open_predictions": 13,
   "scored_predictions": 22,
@@ -365,4 +365,87 @@
     "pnl": -0.008,
     "wins": 0,
     "symbols": {
-     "STRK
+     "STRK": 1
+    },
+    "winrate": 0.0
+   },
+   "structural_bear_rebound:bull_normalvol": {
+    "n": 1,
+    "pnl": -0.052,
+    "wins": 0,
+    "symbols": {
+     "VVV": 1
+    },
+    "winrate": 0.0
+   },
+   "structural_bear_rebound:bull_highvol": {
+    "n": 3,
+    "pnl": -0.3611,
+    "wins": 0,
+    "symbols": {
+     "SUI": 1,
+     "PEPE": 1,
+     "ETH": 1
+    },
+    "winrate": 0.0
+   }
+  },
+  "standard_path": "02_RESEARCH/validation-standards-v1.md"
+ },
+ "real_money_readiness": {
+  "gates": {
+   "GATE1_forward_edge_sample": {
+    "definition": "10+ distinct violence prints with exact-time h8+ forward marks AND positive excess-return rate > 0.5",
+    "measurement": {
+     "distinct_prints_measured_h8plus": 9,
+     "positive_xs_rate": 0.6667
+    },
+    "effective_n": 9,
+    "verdict": "INSUFFICIENT_DATA",
+    "evaluated_at": "2026-12-30T13:51:07.151776+00:00",
+    "reason": "sample too small"
+   },
+   "GATE2_shadow_portfolios_beat_btc": {
+    "definition": "PT14/PT15 combined equity beats passive BTC net-of-cost over >= 14 days with >= 5 closed trades",
+    "measurement": {
+     "days_since_start": 2.62,
+     "closed_trades": 0,
+     "note": "open-position equity not valued here; benchmark comparison requires lifecycle completion"
+    },
+    "effective_n": 0,
+    "verdict": "INSUFFICIENT_DATA",
+    "evaluated_at": "2026-12-30T13:51:07.151776+00:00",
+    "reason": "2.62 days elapsed (<14) or insufficient closed trades"
+   },
+   "GATE3_net_expectancy_positive": {
+    "definition": "mean net PnL per closed PT1 trade > 0 with n>=20",
+    "measurement": {
+     "net_expectancy_usd": -0.3095,
+     "closed_trades": 10
+    },
+    "effective_n": 10,
+    "verdict": "INSUFFICIENT_DATA",
+    "evaluated_at": "2026-12-30T13:51:07.151776+00:00",
+    "reason": "n=10 (<20 required)"
+   },
+   "GATE4_prediction_skill": {
+    "definition": "Brier < 0.25 AND Brier Skill Score > 0 vs point-in-time base-rate, n>=30 scored",
+    "measurement": {
+     "brier": 0.2528,
+     "brier_se": 0.0132,
+     "bss": 0.012,
+     "scored_n": 22
+    },
+    "effective_n": 22,
+    "verdict": "INSUFFICIENT_DATA",
+    "evaluated_at": "2026-12-30T13:51:07.151776+00:00",
+    "reason": "n=22 (<30 required); current brier 0.2528, bss 0.012"
+   }
+  },
+  "n_pass": 0,
+  "n_total": 4,
+  "overall": "BLOCKED",
+  "policy": "Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.",
+  "evaluated_at": "2026-12-30T13:51:07.151776+00:00"
+ }
+}
