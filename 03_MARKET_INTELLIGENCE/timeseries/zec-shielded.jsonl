@@ -82,3 +82,4 @@
 {"ts": 1798636178, "obs_date": "Dec 30, 2026, 13:07 UTC", "block": 3731303, "total_shielded": 4933319.0, "shielded_pct": 28.8, "ironwood": 4455699.0, "sapling": 237135.0, "orchard": 228261.0, "sprout": 12224.0, "change_24h": 17295.0}
 {"ts": 1798639778, "obs_date": "Dec 30, 2026, 13:49 UTC", "block": 3731405, "total_shielded": 4933313.0, "shielded_pct": 28.8, "ironwood": 4455694.0, "sapling": 237135.0, "orchard": 228261.0, "sprout": 12224.0, "change_24h": 16392.0}
 {"ts": 1798643378, "obs_date": "Dec 30, 2026, 15:06 UTC", "block": 3731609, "total_shielded": 4933288.0, "shielded_pct": 28.8, "ironwood": 4455669.0, "sapling": 237135.0, "orchard": 228261.0, "sprout": 12224.0, "change_24h": 15512.0}
+{"ts": 1798646979, "obs_date": "Dec 30, 2026, 15:45 UTC", "block": 3731693, "total_shielded": 4933365.0, "shielded_pct": 28.8, "ironwood": 4455788.0, "sapling": 237103.0, "orchard": 228249.0, "sprout": 12224.0, "change_24h": 15665.0}

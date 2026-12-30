@@ -42,3 +42,23 @@ The pre-fix system (Dec-29 frozen in git) scored itself BSS +0.0848 and Brier 0.
 - B10: duplicate outcome rows inflated forward stats; corrected numbers weaker (h8 5/10). Dedupe-method citation now mandatory in claims.
 - Sell-the-news catalyst family tracking 0-for-3 into today's verdicts (P-020/P-030/P-034 all MISS-tracking): directional catalyst predictions systematically wrong in fade direction — squeeze dynamics dominate in negative-funding regimes. Pending formal belief entry once scored.
 - Positive: integrity_audit caught both B9-input duplicates AND the ZEC double-print autonomously — the self-correction architecture is demonstrating function, not just existing.
+
+## Dec-30 afternoon addendum (16:25 UTC) — evidence haul since midday update
+
+New measured findings this afternoon (all forward, all logged pre-outcome where applicable):
+
+1. **Volume-gate INVERSION (hypothesis-grade, n=10 confounded)**: high-volume violence prints mean h8 xs -7.27% (0/4 pos) vs low-volume +6.03% (5/6 pos) — opposite of the capitulation-volume assumption. High volume = real distribution in progress, not exhaustion. Confounded by asset identity — measurement question registered, no rule change.
+
+2. **Hollow-violence absorption (structural)**: 15-16h hour saw intraday violence-depth moves on 6 assets (NEAR -1.8%, ZEC -1.6%) yet ZERO prints at close — demand so aggressive prints can't form in strong tape. Violence quality is a close-confirmed property, not intraday.
+
+3. **Complex correlation convergence**: ZEC-NEAR 0.71→0.89 — rotation maturing into consensus single-unit trade. Fragility structure rising.
+
+4. **TAO cascade complete anatomy**: quiet-bleed phase precedes violence cascades — distribution detectable BEFORE prints form (persistent small red hours + failed bounces). Cascade now stabilizing post-96h-low sweep.
+
+5. **Temptation counterfactual pre-verdict**: the chase basket +10.5% vs BTC +2.0% — the anti-chase discipline COST money this episode. Honest framing locked pre-verdict: horizon determines verdict, n=1, no rule change, but the urge-as-fade-signal hypothesis is refuted at 24h horizon.
+
+6. **Premium full-day anatomy**: negative 99.98% of readings — US distributed all day, offshore absorbed. Jan-2 distinguishing test pre-registered (mechanical year-end flows vs structural distribution).
+
+7. **P-031 threshold reconciliation pre-committed**: primary 1.133% (n=20 complete), sensitivity 1.492% — decision locked 3h before event, ambiguous zone pre-classified.
+
+Process wins today: B11 dual-writer duplication fixed at producer; sentiment health-threshold spec bug fixed; funding_freshness zombie restarted + silent-except logging patch; candle-indexing error caught and self-corrected twice; premature sweep-failure classification corrected within 3 minutes with pattern-library note.
