@@ -53,3 +53,12 @@ Updated continuously. Classifications: CONFIRMED / PARTIALLY CONFIRMED / NOT REP
 ## Reviewer items PARTIALLY CONFIRMED / reframed
 - "230 ML-001 validation rows": exact count at review time verified as inflation artifact; rows quarantined pending aligned re-computation
 - stale-feed list: mfe-shadow/sentiment staleness largely correct event-driven behavior; regime-labels mismatch was the genuine defect; opportunity_scan producer genuinely dead (low criticality, documented)
+
+
+## B8 — network call inside dashboard compute path hung the entire learning-metrics daemon — **FIXED AND VERIFIED**
+- severity: high (operational — self-inflicted during the upgrade itself)
+- original behavior: gate2 implementation fetched live BTC price via scan.candles inside compute(); the call hung with no timeout, compute() never returned, dashboard writes stopped silently while the process stayed alive — the exact zombie failure mode the review describes
+- detection: file ts stopped advancing while process list looked healthy; diagnosed through write-timestamp forensics (and initially misdiagnosed as supervision duplicates — honest accounting)
+- correction: benchmark return now derived from the LOCAL PT2 performance series; no network anywhere in the metrics compute path; silent exception swallow replaced with recorded btc_err field
+- verification: GATE2 now computes end-to-end live: btc_ret -1.62% since inception, excess +1.25pp, verdict INSUFFICIENT_DATA (2.63d < 14d required) — correct fail-closed behavior
+- meta-lesson: integrity fixes can themselves introduce the failure class they target; every new compute-path dependency must be interrogated for hang/timeout behavior. Recorded as standing rule.

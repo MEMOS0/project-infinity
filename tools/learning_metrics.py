@@ -363,21 +363,20 @@ def compute_gates(d):
         started = min(str(pt14.get('started') or '9999'), str(pt15.get('started') or '9999'))
         st_dt = datetime.fromisoformat(started.replace('Z', '+00:00'))
         days = round((datetime.now(timezone.utc) - st_dt).total_seconds() / 86400, 2)
-        closed14 = [t for t in pt14.get('trades', []) if 'close' in str(t.get('action', ''))]
-        closed15 = [t for t in pt15.get('trades', []) if 'close' in str(t.get('action', ''))]
+        closed14 = [t for t in pt14.get('trades', []) if t.get('exit')]
+        closed15 = [t for t in pt15.get('trades', []) if t.get('exit')]
         n_closed = len(closed14) + len(closed15)
         # value open positions at current market so GATE2 becomes computable once time horizon passes
         def val_positions(led):
+            # PT14/15 schema: positions carry sym/entry/size(usd notional); value = size * px/entry
             tot = 0.0
             detail = []
             try:
                 import portfolios as _pf
                 for p in led.get('positions', []):
-                    if str(p.get('status', 'open')) != 'open':
-                        continue
                     px = _pf.px(p.get('sym'))
-                    if px:
-                        v = float(p.get('qty') or 0) * px
+                    if px and p.get('entry'):
+                        v = float(p.get('size') or 0) * px / float(p['entry'])
                         tot += v
                         detail.append({'sym': p.get('sym'), 'value_usd': round(v, 2)})
             except Exception:
@@ -398,13 +397,26 @@ def compute_gates(d):
                     break
         except Exception:
             pass
-        btc_now = None
+        # no network in compute path: derive BTC benchmark return from the LOCAL PT2
+        # performance series (itself the passive-BTC portfolio). Fetching live prices here
+        # previously hung the whole daemon on a network call — zombie failure mode.
+        btc_ret = None
+        btc_err = None
         try:
-            import portfolios as _pf2
-            btc_now = _pf2.px('BTC')
-        except Exception:
-            pass
-        btc_ret = (btc_now / btc_then - 1) if (btc_now and btc_then) else None
+            perf2 = lines_jsonl(os.path.join(TSBASE, 'portfolio-performance.jsonl'))
+            pt2_then = None
+            pt2_now = None
+            for pr in perf2:
+                if pr.get('PT2') is not None:
+                    if pt2_then is None and str(pr.get('ts', '')) >= started[:13]:
+                        pt2_then = float(pr['PT2'])
+                    pt2_now = float(pr['PT2'])
+            if pt2_then and pt2_now:
+                btc_ret = pt2_now / pt2_then - 1
+            else:
+                btc_err = 'pt2 series endpoints missing'
+        except Exception as _e:
+            btc_err = repr(_e)[:120]
         comb_ret = (eq14 + eq15) / 400 - 1
         xs = round((comb_ret - btc_ret) * 100, 2) if btc_ret is not None else None
         meas2 = {'days_since_start': days, 'closed_trades': n_closed,
@@ -413,7 +425,7 @@ def compute_gates(d):
                  'btc_return_same_window': round(btc_ret, 4) if btc_ret is not None else None,
                  'excess_vs_btc_pp': xs,
                  'open_positions': {'pt14': d14, 'pt15': d15},
-                 'note': 'equity valued at current market including open positions; benchmark = BTC since inception candle'}
+                 'note': 'equity valued at current market including open positions; benchmark = BTC since inception candle', 'btc_err': btc_err}
         if days < 14 or n_closed < 5:
             v2 = 'INSUFFICIENT_DATA'
         else:
