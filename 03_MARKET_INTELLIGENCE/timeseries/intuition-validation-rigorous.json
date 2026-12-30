@@ -1,7 +1,7 @@
 {
  "models": {
   "v02": {
-   "rows": 80,
+   "rows": 81,
    "fwd1h_rigorous": {
     "row_n": 57,
     "mean_row_corr": -0.008,
@@ -307,7 +307,7 @@
    }
   },
   "v04": {
-   "rows": 75,
+   "rows": 76,
    "fwd1h_rigorous": {
     "row_n": 55,
     "mean_row_corr": -0.048,
@@ -460,7 +460,7 @@
    }
   },
   "v05": {
-   "rows": 74,
+   "rows": 75,
    "fwd1h_rigorous": {
     "row_n": 54,
     "mean_row_corr": -0.029,

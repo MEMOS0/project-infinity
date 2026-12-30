@@ -1,129 +1,129 @@
 {
- "ts": "2026-12-30T13:10:20.477973+00:00",
- "overlap_n": 13755,
- "nonoverlap_n": 302,
+ "ts": "2026-12-30T13:40:22.812289+00:00",
+ "overlap_n": 13959,
+ "nonoverlap_n": 316,
  "overlap": {
   "fwd_1h_funding_bp_per8h": {
-   "n": 13065,
-   "corr": 0.0135,
-   "p": 0.12336,
-   "mean_excess_pp": 0.0694
+   "n": 13269,
+   "corr": 0.0233,
+   "p": 0.00723,
+   "mean_excess_pp": 0.0541
   },
   "fwd_1h_buy_share_100": {
-   "n": 12812,
-   "corr": -0.0619,
+   "n": 13004,
+   "corr": -0.0529,
    "p": 0.0,
-   "mean_excess_pp": 0.0496
+   "mean_excess_pp": 0.0336
   },
   "fwd_1h_depth50_multivenue_mean": {
-   "n": 13628,
-   "corr": 0.0001,
-   "p": 0.98714,
-   "mean_excess_pp": 0.0549
+   "n": 13832,
+   "corr": -0.0057,
+   "p": 0.50017,
+   "mean_excess_pp": 0.0404
   },
   "fwd_1h_depth10_multivenue_mean": {
-   "n": 13734,
-   "corr": -0.006,
-   "p": 0.48414,
-   "mean_excess_pp": 0.058
+   "n": 13938,
+   "corr": -0.0101,
+   "p": 0.23142,
+   "mean_excess_pp": 0.0436
   },
   "fwd_1h_rel_btc_1h": {
-   "n": 13755,
-   "corr": 0.0267,
-   "p": 0.00171,
-   "mean_excess_pp": 0.0579
+   "n": 13959,
+   "corr": 0.0158,
+   "p": 0.0618,
+   "mean_excess_pp": 0.0435
   },
   "fwd_4h_funding_bp_per8h": {
-   "n": 13065,
-   "corr": 0.0395,
-   "p": 1e-05,
-   "mean_excess_pp": 0.2837
+   "n": 13269,
+   "corr": 0.0566,
+   "p": 0.0,
+   "mean_excess_pp": 0.2554
   },
   "fwd_4h_buy_share_100": {
-   "n": 12812,
-   "corr": -0.0269,
-   "p": 0.00231,
-   "mean_excess_pp": 0.177
+   "n": 13004,
+   "corr": -0.0202,
+   "p": 0.02147,
+   "mean_excess_pp": 0.1527
   },
   "fwd_4h_depth50_multivenue_mean": {
-   "n": 13628,
-   "corr": -0.0081,
-   "p": 0.34387,
-   "mean_excess_pp": 0.2033
+   "n": 13832,
+   "corr": -0.0175,
+   "p": 0.03915,
+   "mean_excess_pp": 0.1773
   },
   "fwd_4h_depth10_multivenue_mean": {
-   "n": 13734,
-   "corr": -0.0156,
-   "p": 0.06755,
-   "mean_excess_pp": 0.2072
+   "n": 13938,
+   "corr": -0.0192,
+   "p": 0.0231,
+   "mean_excess_pp": 0.1813
   },
   "fwd_4h_rel_btc_1h": {
-   "n": 13755,
-   "corr": 0.0291,
-   "p": 0.00064,
-   "mean_excess_pp": 0.2074
+   "n": 13959,
+   "corr": 0.0276,
+   "p": 0.00111,
+   "mean_excess_pp": 0.1816
   }
  },
  "nonoverlap": {
   "fwd_1h_funding_bp_per8h": {
-   "n": 272,
-   "corr": 0.0436,
-   "p": 0.47443,
-   "mean_excess_pp": 0.1326
+   "n": 286,
+   "corr": 0.0709,
+   "p": 0.23195,
+   "mean_excess_pp": 0.0831
   },
   "fwd_1h_buy_share_100": {
-   "n": 272,
-   "corr": -0.1245,
-   "p": 0.04026,
-   "mean_excess_pp": 0.0789
+   "n": 285,
+   "corr": -0.0927,
+   "p": 0.11858,
+   "mean_excess_pp": 0.0287
   },
   "fwd_1h_depth50_multivenue_mean": {
-   "n": 285,
-   "corr": -0.0968,
-   "p": 0.10305,
-   "mean_excess_pp": 0.0998
+   "n": 299,
+   "corr": -0.124,
+   "p": 0.03207,
+   "mean_excess_pp": 0.054
   },
   "fwd_1h_depth10_multivenue_mean": {
-   "n": 285,
-   "corr": -0.0755,
-   "p": 0.20382,
-   "mean_excess_pp": 0.0998
+   "n": 299,
+   "corr": -0.0734,
+   "p": 0.20577,
+   "mean_excess_pp": 0.054
   },
   "fwd_1h_rel_btc_1h": {
-   "n": 302,
-   "corr": 0.0217,
-   "p": 0.70786,
-   "mean_excess_pp": 0.1012
+   "n": 316,
+   "corr": 0.0048,
+   "p": 0.93292,
+   "mean_excess_pp": 0.0578
   },
   "fwd_4h_funding_bp_per8h": {
-   "n": 272,
-   "corr": 0.0508,
-   "p": 0.40373,
-   "mean_excess_pp": 0.4211
+   "n": 286,
+   "corr": 0.1103,
+   "p": 0.06243,
+   "mean_excess_pp": 0.3232
   },
   "fwd_4h_buy_share_100": {
-   "n": 272,
-   "corr": 0.0478,
-   "p": 0.43188,
-   "mean_excess_pp": 0.3004
+   "n": 285,
+   "corr": 0.0619,
+   "p": 0.29793,
+   "mean_excess_pp": 0.2193
   },
   "fwd_4h_depth50_multivenue_mean": {
-   "n": 285,
-   "corr": -0.1026,
-   "p": 0.0837,
-   "mean_excess_pp": 0.3402
+   "n": 299,
+   "corr": -0.1308,
+   "p": 0.02375,
+   "mean_excess_pp": 0.2503
   },
   "fwd_4h_depth10_multivenue_mean": {
-   "n": 285,
-   "corr": -0.1121,
-   "p": 0.05871,
-   "mean_excess_pp": 0.3402
+   "n": 299,
+   "corr": -0.0933,
+   "p": 0.10741,
+   "mean_excess_pp": 0.2503
   },
   "fwd_4h_rel_btc_1h": {
-   "n": 302,
-   "corr": 0.051,
-   "p": 0.37676,
-   "mean_excess_pp": 0.3424
+   "n": 316,
+   "corr": 0.0734,
+   "p": 0.19291,
+   "mean_excess_pp": 0.2573
   }
  }
 }

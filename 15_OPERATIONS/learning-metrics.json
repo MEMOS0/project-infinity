@@ -1,33 +1,53 @@
 {
- "ts": "2026-12-30T13:24:36.114139+00:00",
+ "ts": "2026-12-30T13:48:23.522658+00:00",
  "prediction_metrics": {
   "open_predictions": 13,
-  "scored_predictions": 17,
-  "brier_score": 0.2499,
+  "scored_predictions": 22,
+  "brier_score": 0.2528,
+  "brier_score_se": 0.0132,
   "naive_brier_05": 0.25,
-  "brier_skill_score_vs_baserate": 0.0848,
-  "bss_note": "positive = skill beyond base-rate; negative = worse than base-rate; reference rates lookahead-free",
+  "brier_skill_score_vs_baserate": 0.012,
+  "bss_note": "positive = skill beyond base-rate; negative = worse; point-in-time pools only (resolution time strictly before creation)",
+  "bss_fallback_usage": {
+   "family-pool": 0,
+   "overall-pool": 4,
+   "constant-0.5": 18,
+   "unscorable-no-created-time": 0
+  },
+  "bss_n": 22,
+  "n_resolved_excluded_from_pools_no_market_time": 6,
   "brier_note": "usable but still small",
   "confidence_calibration": [
    {
     "confidence_bucket": 0.5,
-    "n": 6,
-    "empirical_hit_rate": 0.3333,
-    "calibration_gap": -0.1667
+    "n": 10,
+    "empirical_hit_rate": 0.4,
+    "calibration_gap": -0.1
    },
    {
     "confidence_bucket": 0.6,
-    "n": 11,
-    "empirical_hit_rate": 0.5455,
-    "calibration_gap": -0.0545
+    "n": 12,
+    "empirical_hit_rate": 0.5,
+    "calibration_gap": -0.1
    }
-  ]
+  ],
+  "reconciliation": {
+   "open": 13,
+   "resolved": 22,
+   "cancelled": 0,
+   "invalid": 0,
+   "quarantined": 0,
+   "total": 35,
+   "reconciles": true
+  },
+  "quarantined_ids": [],
+  "schema_version": "pred-schema-v1"
  },
  "portfolio_metrics": {
   "pt1_equity": 196.90440542621806,
-  "btc_benchmark": 197.0860040567951,
-  "alpha_vs_btc_usd": -0.18159863057704229,
-  "alpha_vs_btc_pct_of_initial": -0.091,
+  "btc_benchmark": 197.49695740365112,
+  "alpha_vs_btc_usd": -0.592551977433061,
+  "alpha_vs_btc_pct_of_initial": -0.296,
   "alpha_vs_cash_usd": -3.0956,
   "pt1_max_drawdown_pct_since_inception": -1.548
  },
@@ -76,7 +96,7 @@
   "optimization_status": "insufficient closed high-quality samples; need at least 10 before stop/target grid claims"
  },
  "counterfactual_metrics": {
-  "approx_counterfactual_pnl_usd_if_held": -2.9,
+  "approx_counterfactual_pnl_usd_if_held": -0.9294,
   "matched_rows": 10,
   "unmatched_rows": 0,
   "note": "positive means exits were costly so far; negative means exits protected capital",
@@ -84,43 +104,43 @@
    {
     "sym": "TAO",
     "exit_px": 183.46,
-    "hold_ret_pct": -16.113,
-    "approx_counterfactual_usd": -7.9386,
+    "hold_ret_pct": -14.33,
+    "approx_counterfactual_usd": -7.0604,
     "reason": "shelf-rule 30min-no-reclaim"
    },
    {
     "sym": "TAO",
     "exit_px": 181.13,
-    "hold_ret_pct": -15.033,
-    "approx_counterfactual_usd": -7.3128,
+    "hold_ret_pct": -13.234,
+    "approx_counterfactual_usd": -6.4373,
     "reason": "invalidation breach confirmed by 1m candle low 180.98 <= 181 (guardian sample missed wick; stop integrity override)"
    },
    {
     "sym": "NEAR",
     "exit_px": 2.226,
-    "hold_ret_pct": 11.051,
-    "approx_counterfactual_usd": 5.456,
+    "hold_ret_pct": 9.883,
+    "approx_counterfactual_usd": 4.8794,
     "reason": "thesis invalidation: funding edge shown beta-regime dependent; quantum info asymmetry weakened; relative weakness despite positive breadth; see near-thesis-invalidation-close.md"
    },
    {
     "sym": "STRK",
     "exit_px": 0.06539,
-    "hold_ret_pct": 2.263,
-    "approx_counterfactual_usd": 0.2329,
+    "hold_ret_pct": 5.888,
+    "approx_counterfactual_usd": 0.6058,
     "reason": "manual partial: high-volume impulse failed below 0.06676/0.06688 resistance, retraced >50% before t1, volume faded; de-risk half, runner keeps upside"
    },
    {
     "sym": "ZEC",
     "exit_px": 811.0,
-    "hold_ret_pct": 17.904,
-    "approx_counterfactual_usd": 3.5842,
+    "hold_ret_pct": 17.82,
+    "approx_counterfactual_usd": 3.5674,
     "reason": "thesis downgrade: measured shielded-flow timing signal not validated; latest ZCSH flow zero, price still under resistance, funding not favorable; exit flat rather than hold narrative inertia"
    },
    {
     "sym": "STRK",
     "exit_px": 0.0636,
-    "hold_ret_pct": 5.252,
-    "approx_counterfactual_usd": 0.5255,
+    "hold_ret_pct": 8.821,
+    "approx_counterfactual_usd": 0.8827,
     "reason": "auto-invalidations breach: STRK 1m low 0.06339 <= 0.0636"
    },
    {
@@ -133,22 +153,22 @@
    {
     "sym": "SUI",
     "exit_px": 0.572,
-    "hold_ret_pct": -1.958,
-    "approx_counterfactual_usd": -0.3886,
+    "hold_ret_pct": -1.678,
+    "approx_counterfactual_usd": -0.3331,
     "reason": "BTC acceptance failure confirmed below49.75k; SUI close at thesis-loss threshold and execution below0.572; exit per precommit"
    },
    {
     "sym": "PEPE",
     "exit_px": 3.7791e-06,
-    "hold_ret_pct": 2.135,
-    "approx_counterfactual_usd": 0.2546,
+    "hold_ret_pct": 2.329,
+    "approx_counterfactual_usd": 0.2776,
     "reason": "BTC acceptance failure confirmed below49.75k; PEPE below entry at review close; exit per precommit"
    },
    {
     "sym": "ETH",
     "exit_px": 1592.83,
-    "hold_ret_pct": -1.074,
-    "approx_counterfactual_usd": -0.2679,
+    "hold_ret_pct": -1.067,
+    "approx_counterfactual_usd": -0.2662,
     "reason": "operational correction: setup_watcher used obsolete SETUP-15 original trigger; later cost-compliant probe amendments required PROBE sizing/inv1588.5/t1-1610/BTC>49.75 and funding/crowding checks. Entry invalid under current rule version"
    }
   ]
@@ -345,31 +365,4 @@
     "pnl": -0.008,
     "wins": 0,
     "symbols": {
-     "STRK": 1
-    },
-    "winrate": 0.0
-   },
-   "structural_bear_rebound:bull_normalvol": {
-    "n": 1,
-    "pnl": -0.052,
-    "wins": 0,
-    "symbols": {
-     "VVV": 1
-    },
-    "winrate": 0.0
-   },
-   "structural_bear_rebound:bull_highvol": {
-    "n": 3,
-    "pnl": -0.3611,
-    "wins": 0,
-    "symbols": {
-     "SUI": 1,
-     "PEPE": 1,
-     "ETH": 1
-    },
-    "winrate": 0.0
-   }
-  },
-  "standard_path": "02_RESEARCH/validation-standards-v1.md"
- }
-}
+     "STRK

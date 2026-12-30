@@ -138,3 +138,5 @@
 {"ts": "2026-12-30T07:21:51.531523+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.314}}
 {"ts": "2026-12-30T07:21:51.532021+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11521}}
 {"ts": "2026-12-30T12:48:58.629949+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK breakout threshold 0.0685 crossed; validate volume + no testnet delay", "data": {"strk": 0.06855}}
+{"ts": "2026-12-30T13:35:26.274778+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK breakout threshold 0.0685 crossed; validate volume + no testnet delay", "data": {"strk": 0.0687}}
+{"ts": "2026-12-30T13:37:30.268735+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK breakout threshold 0.0685 crossed; validate volume + no testnet delay", "data": {"strk": 0.06877}}

@@ -59,13 +59,19 @@ def close_notional(t):
 
 def compute():
     now = datetime.now(timezone.utc).isoformat()
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from prediction_schema import canonicalize, reconcile
     preds = lines_jsonl(os.path.join(BASE, '12_PREDICTIONS/Active_Predictions/predictions.jsonl'))
-    scored = [p for p in preds if p.get('status') in ('hit', 'miss')]
+    canon = [canonicalize(p) for p in preds]
+    recon = reconcile(canon)
+    # canonical scoring: ALL resolved outcomes count — hit/miss/scored-hit/scored-miss/resolved+verdict
+    scored = [c for c in canon if c['outcome'] in ('hit', 'miss')]
+    quarantined = [c for c in canon if c['status'] == 'quarantined']
     briers = []
     buckets = {}
     for p in scored:
-        conf = float(p.get('confidence', 0.5))
-        out = 1.0 if p.get('status') == 'hit' else 0.0
+        conf = p['confidence']
+        out = 1.0 if p['outcome'] == 'hit' else 0.0
         briers.append((conf - out) ** 2)
         b = round(conf, 1)
         buckets.setdefault(b, []).append(out)
@@ -88,41 +94,53 @@ def compute():
     except Exception:
         pt1_now = None
     alpha_vs_cash_usd = (pt1_now - 200.0) if pt1_now is not None else None
-    naive_briers = [(0.5 - (1.0 if p.get('status') == 'hit' else 0.0)) ** 2 for p in scored]
+    naive_briers = [(0.5 - (1.0 if p['outcome'] == 'hit' else 0.0)) ** 2 for p in scored]
     naive_brier = round(sum(naive_briers) / len(naive_briers), 4) if naive_briers else None
-    # Brier Skill Score with lookahead-free base-rate reference (owner spec Dec-29):
-    # for each scored prediction, reference rate = hit-rate of same-family predictions
-    # resolved strictly BEFORE this prediction's creation; fallback = overall rate before it; final fallback 0.5
-    def pts(x):
-        return str(x.get('ts') or x.get('created_utc') or '')
-    def restime(x):
-        return str(x.get('resolved_at') or x.get('scored_at') or x.get('ts') or '')
-    by_time = sorted(scored, key=pts)
+    # Point-in-time-safe Brier Skill Score (v2 — temporal-leakage fixed):
+    # A historical outcome may enter a reference pool ONLY if its market resolution time
+    # is strictly before the candidate prediction's creation time. Records without a
+    # known market resolution time NEVER enter reference pools. No creation-time substitution.
+    # Fallback usage is counted and reported.
+    created_sorted = sorted(
+        [c for c in scored if c['_created_dt']],
+        key=lambda c: c['_created_dt'])
     ref_sq = 0.0
     mine_sq = 0.0
     n_bss = 0
-    hist = []
-    for p in by_time:
-        fam = p.get('family') or 'uncategorized'
-        ct = pts(p)
-        prior_fam = [h for h in hist if (h.get('family') or 'uncategorized') == fam and restime(h) and restime(h) < ct]
-        prior_all = [h for h in hist if restime(h) and restime(h) < ct]
+    fallback_counts = {'family-pool': 0, 'overall-pool': 0, 'constant-0.5': 0, 'unscorable-no-created-time': len(scored) - len(created_sorted)}
+    bss_detail_notes = []
+    for p in created_sorted:
+        ct = p['_created_dt']
+        fam = p.get('family')
+        eligible = [h for h in scored
+                    if h['_resolution_dt'] is not None and h['_resolution_dt'] < ct and h is not p]
+        prior_fam = [h for h in eligible if fam and h.get('family') == fam]
         if len(prior_fam) >= 3:
-            rate = sum(1.0 if h.get('status') == 'hit' else 0.0 for h in prior_fam) / len(prior_fam)
-        elif len(prior_all) >= 3:
-            rate = sum(1.0 if h.get('status') == 'hit' else 0.0 for h in prior_all) / len(prior_all)
+            rate = sum(1.0 if h['outcome'] == 'hit' else 0.0 for h in prior_fam) / len(prior_fam)
+            fallback_counts['family-pool'] += 1
+        elif len(eligible) >= 3:
+            rate = sum(1.0 if h['outcome'] == 'hit' else 0.0 for h in eligible) / len(eligible)
+            fallback_counts['overall-pool'] += 1
         else:
             rate = 0.5
-        out = 1.0 if p.get('status') == 'hit' else 0.0
-        conf = float(p.get('confidence', 0.5))
+            fallback_counts['constant-0.5'] += 1
+        out = 1.0 if p['outcome'] == 'hit' else 0.0
+        conf = p['confidence']
         ref_sq += (rate - out) ** 2
         mine_sq += (conf - out) ** 2
         n_bss += 1
-        hist.append(p)
     if n_bss and ref_sq > 0:
         bss = round(1 - (mine_sq / ref_sq), 4)
     else:
         bss = None
+    n_excluded_from_pools = sum(1 for c in scored if c['_resolution_dt'] is None)
+    # binomial-style uncertainty on Brier: se of mean of squared errors
+    if len(briers) >= 2:
+        m = sum(briers) / len(briers)
+        var = sum((x - m) ** 2 for x in briers) / (len(briers) - 1)
+        brier_se = round((var / len(briers)) ** 0.5, 4)
+    else:
+        brier_se = None
 
     led = jload(os.path.join(BASE, '09_PORTFOLIOS/Paper_Trading/PT1-ledger.json'), {})
     closes = [t for t in led.get('trades', []) if 'close' in str(t.get('action', ''))]
@@ -213,14 +231,21 @@ def compute():
     out = {
         'ts': now,
         'prediction_metrics': {
-            'open_predictions': sum(1 for p in preds if p.get('status', 'open') == 'open'),
+            'open_predictions': recon['open'],
             'scored_predictions': len(scored),
             'brier_score': round(sum(briers) / len(briers), 4) if briers else None,
+            'brier_score_se': brier_se,
             'naive_brier_05': naive_brier,
             'brier_skill_score_vs_baserate': bss,
-            'bss_note': 'positive = skill beyond base-rate; negative = worse than base-rate; reference rates lookahead-free' ,
+            'bss_note': 'positive = skill beyond base-rate; negative = worse; point-in-time pools only (resolution time strictly before creation)',
+            'bss_fallback_usage': fallback_counts,
+            'bss_n': n_bss,
+            'n_resolved_excluded_from_pools_no_market_time': n_excluded_from_pools,
             'brier_note': 'insufficient sample' if len(briers) < 10 else 'usable but still small',
             'confidence_calibration': calibration,
+            'reconciliation': recon,
+            'quarantined_ids': [c['id'] for c in quarantined],
+            'schema_version': 'pred-schema-v1',
         },
         'portfolio_metrics': {
             'pt1_equity': equity_now,

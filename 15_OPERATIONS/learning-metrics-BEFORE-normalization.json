@@ -1,0 +1,375 @@
+{
+ "ts": "2026-12-30T13:39:36.125372+00:00",
+ "prediction_metrics": {
+  "open_predictions": 13,
+  "scored_predictions": 17,
+  "brier_score": 0.2499,
+  "naive_brier_05": 0.25,
+  "brier_skill_score_vs_baserate": 0.0848,
+  "bss_note": "positive = skill beyond base-rate; negative = worse than base-rate; reference rates lookahead-free",
+  "brier_note": "usable but still small",
+  "confidence_calibration": [
+   {
+    "confidence_bucket": 0.5,
+    "n": 6,
+    "empirical_hit_rate": 0.3333,
+    "calibration_gap": -0.1667
+   },
+   {
+    "confidence_bucket": 0.6,
+    "n": 11,
+    "empirical_hit_rate": 0.5455,
+    "calibration_gap": -0.0545
+   }
+  ]
+ },
+ "portfolio_metrics": {
+  "pt1_equity": 196.90440542621806,
+  "btc_benchmark": 196.9711967545639,
+  "alpha_vs_btc_usd": -0.06679132834582902,
+  "alpha_vs_btc_pct_of_initial": -0.033,
+  "alpha_vs_cash_usd": -3.0956,
+  "pt1_max_drawdown_pct_since_inception": -1.548
+ },
+ "execution_metrics": {
+  "closed_trade_count": 10,
+  "realized_net_pnl": -3.095,
+  "net_expectancy_per_closed_trade_usd": -0.3095,
+  "net_expectancy_per_100_notional": -1.1396,
+  "explicit_costs_closed_trades": 0.8114,
+  "explicit_costs_all_trade_actions": 0.8116,
+  "cost_drag_pct_of_current_equity": 0.4122,
+  "costs_rolling_7d": 0.8116,
+  "cost_drag_rolling_7d_pct_of_current_equity": 0.4122
+ },
+ "rejection_metrics": {
+  "labeled_outcomes": 147,
+  "mean_forward_return_pct": -1.906,
+  "protective_rate": 0.6735,
+  "by_horizon": {
+   "1h": {
+    "n": 49,
+    "mean_return_pct": -0.2701,
+    "protective_rate": 0.4694,
+    "note": "negative forward return means rejection protected capital; positive means missed upside"
+   },
+   "24h": {
+    "n": 49,
+    "mean_return_pct": -4.5532,
+    "protective_rate": 0.9184,
+    "note": "negative forward return means rejection protected capital; positive means missed upside"
+   },
+   "4h": {
+    "n": 49,
+    "mean_return_pct": -0.8946,
+    "protective_rate": 0.6327,
+    "note": "negative forward return means rejection protected capital; positive means missed upside"
+   }
+  },
+  "note": "protective means rejected asset fell after rejection; small sample and decision-type heterogeneous"
+ },
+ "mfe_mae_metrics": {
+  "closed_n": 7,
+  "mfe_mean_pct": 2.537763309465215,
+  "mae_mean_pct": -0.7551130575309254,
+  "capture_ratio_mean": 0.25664447657219436,
+  "optimization_status": "insufficient closed high-quality samples; need at least 10 before stop/target grid claims"
+ },
+ "counterfactual_metrics": {
+  "approx_counterfactual_pnl_usd_if_held": -2.0733,
+  "matched_rows": 10,
+  "unmatched_rows": 0,
+  "note": "positive means exits were costly so far; negative means exits protected capital",
+  "details": [
+   {
+    "sym": "TAO",
+    "exit_px": 183.46,
+    "hold_ret_pct": -14.673,
+    "approx_counterfactual_usd": -7.2296,
+    "reason": "shelf-rule 30min-no-reclaim"
+   },
+   {
+    "sym": "TAO",
+    "exit_px": 181.13,
+    "hold_ret_pct": -13.576,
+    "approx_counterfactual_usd": -6.6039,
+    "reason": "invalidation breach confirmed by 1m candle low 180.98 <= 181 (guardian sample missed wick; stop integrity override)"
+   },
+   {
+    "sym": "NEAR",
+    "exit_px": 2.226,
+    "hold_ret_pct": 10.332,
+    "approx_counterfactual_usd": 5.1012,
+    "reason": "thesis invalidation: funding edge shown beta-regime dependent; quantum info asymmetry weakened; relative weakness despite positive breadth; see near-thesis-invalidation-close.md"
+   },
+   {
+    "sym": "STRK",
+    "exit_px": 0.06539,
+    "hold_ret_pct": 1.835,
+    "approx_counterfactual_usd": 0.1888,
+    "reason": "manual partial: high-volume impulse failed below 0.06676/0.06688 resistance, retraced >50% before t1, volume faded; de-risk half, runner keeps upside"
+   },
+   {
+    "sym": "ZEC",
+    "exit_px": 811.0,
+    "hold_ret_pct": 17.617,
+    "approx_counterfactual_usd": 3.5267,
+    "reason": "thesis downgrade: measured shielded-flow timing signal not validated; latest ZCSH flow zero, price still under resistance, funding not favorable; exit flat rather than hold narrative inertia"
+   },
+   {
+    "sym": "STRK",
+    "exit_px": 0.0636,
+    "hold_ret_pct": 4.701,
+    "approx_counterfactual_usd": 0.4705,
+    "reason": "auto-invalidations breach: STRK 1m low 0.06339 <= 0.0636"
+   },
+   {
+    "sym": "VVV",
+    "exit_px": 32.64,
+    "hold_ret_pct": 11.581,
+    "approx_counterfactual_usd": 2.8935,
+    "reason": "auto-invalidations breach: VVV 1m close 32.64 <= 32.65"
+   },
+   {
+    "sym": "SUI",
+    "exit_px": 0.572,
+    "hold_ret_pct": -1.923,
+    "approx_counterfactual_usd": -0.3816,
+    "reason": "BTC acceptance failure confirmed below49.75k; SUI close at thesis-loss threshold and execution below0.572; exit per precommit"
+   },
+   {
+    "sym": "PEPE",
+    "exit_px": 3.7791e-06,
+    "hold_ret_pct": 2.135,
+    "approx_counterfactual_usd": 0.2546,
+    "reason": "BTC acceptance failure confirmed below49.75k; PEPE below entry at review close; exit per precommit"
+   },
+   {
+    "sym": "ETH",
+    "exit_px": 1592.83,
+    "hold_ret_pct": -1.176,
+    "approx_counterfactual_usd": -0.2935,
+    "reason": "operational correction: setup_watcher used obsolete SETUP-15 original trigger; later cost-compliant probe amendments required PROBE sizing/inv1588.5/t1-1610/BTC>49.75 and funding/crowding checks. Entry invalid under current rule version"
+   }
+  ]
+ },
+ "rule_versioning": {
+  "registry_path": "02_RESEARCH/rule-registry.json",
+  "total_rules": 25,
+  "active_rules": 7,
+  "deprecated_rules": 1,
+  "rules_with_any_validation_evidence": 6,
+  "out_of_sample_validated_rules": 0,
+  "out_of_sample_note": "no rule has completed enough forward validation yet; forward validation is mandatory before promotion",
+  "rules": [
+   {
+    "id": "R-001",
+    "version": "1.0",
+    "status": "deprecated",
+    "name": "simple candle+volume breakout chase"
+   },
+   {
+    "id": "R-002",
+    "version": "1.0",
+    "status": "active-execution-patch",
+    "name": "ATR-aware close-through stop execution"
+   },
+   {
+    "id": "R-003",
+    "version": "1.0",
+    "status": "active-hypothesis",
+    "name": "anti-chase trigger bands"
+   },
+   {
+    "id": "R-004",
+    "version": "1.5",
+    "status": "active-weak-evidence",
+    "name": "asset-specific funding weighting"
+   },
+   {
+    "id": "R-005",
+    "version": "1.0",
+    "status": "active-validation-standard",
+    "name": "validation gates"
+   },
+   {
+    "id": "R-006",
+    "version": "0.3.1",
+    "status": "shadow-only-preregistered",
+    "name": "microstructure funding+buy-aggression shadow score"
+   },
+   {
+    "id": "R-007",
+    "version": "0.3",
+    "status": "shadow-only-preregistered",
+    "name": "MFE-50 profit-protection trailing candidate"
+   },
+   {
+    "id": "R-008",
+    "version": "0.1",
+    "status": "shadow-only-preregistered",
+    "name": "first-supply target placement candidate"
+   },
+   {
+    "id": "R-009",
+    "version": "0.1",
+    "status": "forward-probe-closed-postexit-tracking",
+    "name": "PEPE deep-negative-funding high-liquidity probe"
+   },
+   {
+    "id": "R-010",
+    "version": "0.1",
+    "status": "shadow-hypothesis",
+    "name": "funding-probe barrier geometry sensitivity"
+   },
+   {
+    "id": "R-011",
+    "version": "0.1",
+    "status": "shadow-hypothesis-supported-directionally",
+    "name": "early-drawdown funding-probe decay"
+   },
+   {
+    "id": "R-012",
+    "version": "0.1",
+    "status": "shadow-hypothesis",
+    "name": "BTC leadership in positive BTC regime warns against alt beta chase"
+   },
+   {
+    "id": "R-013",
+    "version": "R-013-v1.1-historical-context-added",
+    "status": "shadow-hypothesis",
+    "name": "acceptance-failure exits may need two-close or time confirmation"
+   },
+   {
+    "id": "R-014",
+    "version": "1.0",
+    "status": "active-constraint",
+    "name": "funding horizon matching requirement"
+   },
+   {
+    "id": "R-015",
+    "version": "1.3",
+    "status": "shadow-only-alpha-unproven",
+    "name": "high-volume dump short-horizon bounce candidate"
+   },
+   {
+    "id": "R-016",
+    "version": "R-016-v1.8-systemic-crash-only",
+    "status": "shadow-only-forward-validation",
+    "name": "severe-crash asset-specific mean reversion"
+   },
+   {
+    "id": "R-017",
+    "version": "0.1-forward-shadow",
+    "status": "shadow-only-low-confidence-not-executable",
+    "name": "systemic high-volume capitulation bounce"
+   },
+   {
+    "id": "R-018",
+    "version": "0.1-shadow",
+    "status": "shadow-hypothesis",
+    "name": "wick-stop versus close-confirmed invalidation"
+   },
+   {
+    "id": "R-019",
+    "version": "0.1-forward-shadow",
+    "status": "shadow-only-weak-after-matched-control",
+    "name": "fresh extreme-negative funding slow recovery"
+   },
+   {
+    "id": "R-020",
+    "version": "0.1-forward-probe",
+    "status": "forward-validation-probe",
+    "name": "nonimpulsive narrative leader acceptance continuation"
+   },
+   {
+    "id": "R-021",
+    "version": "0.1-shadow",
+    "status": "shadow-only-exploratory",
+    "name": "broad-breadth structural-bear rebound continuation"
+   },
+   {
+    "id": "R-REJ-v1",
+    "version": null,
+    "status": "active",
+    "name": null
+   },
+   {
+    "id": "R-CAT-v0.1",
+    "version": null,
+    "status": "shadow-validating",
+    "name": null
+   },
+   {
+    "id": "R-REV-v1.1",
+    "version": null,
+    "status": "shadow-validating",
+    "name": null
+   },
+   {
+    "id": "R-LIQ-v1",
+    "version": null,
+    "status": "active-binding",
+    "name": null
+   }
+  ]
+ },
+ "validation_coverage": {
+  "anti_overfitting_gate": "active",
+  "priced_in_catalyst_gate": "active",
+  "cost_drag_gate": "active",
+  "measurement_trust_standard": "active",
+  "hypothesis_graveyard_entries": 30,
+  "multiple_testing": {
+   "family": "funding-asset-bucket-primary",
+   "tests": 18,
+   "strict_bh_q10_passes": 0,
+   "note": "no normal-size promotion unless batch correction passes or forward validation adds independent evidence"
+  },
+  "current_regime": "structural_bear_rebound:range_highvol_highliq_broadriskoff-btclead",
+  "regime_performance": {
+   "structural_bear_rebound:range_lowvol": {
+    "n": 5,
+    "pnl": -2.674,
+    "wins": 1,
+    "symbols": {
+     "TAO": 2,
+     "NEAR": 1,
+     "STRK": 1,
+     "ZEC": 1
+    },
+    "winrate": 0.2
+   },
+   "structural_bear_rebound:range_normalvol": {
+    "n": 1,
+    "pnl": -0.008,
+    "wins": 0,
+    "symbols": {
+     "STRK": 1
+    },
+    "winrate": 0.0
+   },
+   "structural_bear_rebound:bull_normalvol": {
+    "n": 1,
+    "pnl": -0.052,
+    "wins": 0,
+    "symbols": {
+     "VVV": 1
+    },
+    "winrate": 0.0
+   },
+   "structural_bear_rebound:bull_highvol": {
+    "n": 3,
+    "pnl": -0.3611,
+    "wins": 0,
+    "symbols": {
+     "SUI": 1,
+     "PEPE": 1,
+     "ETH": 1
+    },
+    "winrate": 0.0
+   }
+  },
+  "standard_path": "02_RESEARCH/validation-standards-v1.md"
+ }
+}
