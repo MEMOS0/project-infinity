@@ -47,6 +47,19 @@ def run():
                     vz = round((comp.get('vol', 0) - m) / sd, 2) if sd else 0
                 qualifies_pt14 = (r24 is not None and r24 < -5 and vz and vz > 1 and r1 < -1)
                 qualifies_pt15 = (r24 is not None and r24 <= -6 and r1 <= -2)
+                funding_ctx = {}
+                try:
+                    deriv_path = os.path.join(DIR, '03_MARKET_INTELLIGENCE', 'timeseries', 'derivatives.jsonl')
+                    drows = [json.loads(x) for x in open(deriv_path, encoding='utf-8', errors='replace') if x.strip()]
+                    if drows:
+                        dd = drows[-1].get(s, {})
+                        funding_ctx = {
+                            'funding_bp8': dd.get('funding_bp_per8h'),
+                            'premium_bp': dd.get('premium_bp'),
+                            'oi_usd': dd.get('oi_usd'),
+                        }
+                except Exception:
+                    funding_ctx = {}
                 row = {
                     'ts': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()),
                     'sym': s, 'candle_ts': comp['ts'],
@@ -54,6 +67,7 @@ def run():
                     'r1': round(r1, 2), 'r24': round(r24, 2) if r24 is not None else None,
                     'vz': vz, 'close': comp['c'],
                     'qualifies_pt14': bool(qualifies_pt14), 'qualifies_pt15': bool(qualifies_pt15),
+                    **funding_ctx,
                 }
                 with open(OUT, 'a', encoding='utf-8') as f:
                     f.write(json.dumps(row) + '\n')
