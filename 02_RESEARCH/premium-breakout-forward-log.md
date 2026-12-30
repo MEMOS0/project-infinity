@@ -160,3 +160,13 @@ BTC first hourly close above 49k (49,124) after the 14:53 volume-expansion break
 - STRK retrace progressing: -2.9% from 0.07345 peak, funding flat-zero, squeeze fuel exhausted
 - NEAR violence threat faded: recovered to -0.93% after dipping to -1.78% — dip-buyers active in quantum-core
 - positioning note: within-complex rotation visible (ZEC flat/strong while NEAR weak) — not uniform complex behavior
+
+## 15:38 UTC — SECOND RESOLUTION: the breakout failed after all
+BTC broke out at 14:53 despite -10bp premium (volume-override ruled the first hour), hit 49,261, but by 15:36 fell back below the 48,938 breakout level on a 1M-volume minute. Now 48,750-48,900, below level.
+
+REFINED INTERPRETATION: the negative-premium signal was NOT wrong — it was EARLY. Volume-override explains the initial thrust (positioning cascade), but the premium divergence correctly predicted the move would not SUSTAIN. Updated causal model:
+1. volume-expanding push overrides premium for the THRUST phase (minutes-hours)
+2. premium divergence governs the ACCEPTANCE phase (hours) — without US spot participation, breakouts fail acceptance
+3. therefore the correct rule is not "premium irrelevant when volume high" but "volume thrusts in negative premium are FADES at the acceptance horizon, not entries"
+
+This is now the 3rd live data point for the premium signal (breakout failure predicted correctly twice, overridden once in thrust phase). n=3, directionally consistent, still below any proof threshold — forward tracking continues. The instinct-6 fade thesis (48,550 test) is now live-fire.

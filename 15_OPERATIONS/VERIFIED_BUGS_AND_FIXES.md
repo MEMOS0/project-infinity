@@ -134,3 +134,11 @@ is surfaced in integrity_audit pass-4.
   daemon writes and vice versa; (c) burst scripts are deprecated — daemon covers all marks [1,2,4,8,12,24]
 - verification: file now 58 rows, zero duplicate normalized keys; honest stats: h8 n=10 pos 5 mean +0.71, h12 n=5 pos 3 mean +2.36
 - registry note: single-producer rule now enforced for violence-print-outcomes in DATA_DEPENDENCY_REGISTRY policy
+
+
+## B12 candidate — funding_freshness_shadow.py is an EXECUTION path with silent excepts
+- discovered during staleness investigation Dec-30 15:45 UTC
+- the file manages PT11/PT12 shadow portfolio entries (position writes!) yet wraps inner logic in except Exception:pass
+- errors produce no output rows — explaining funding-freshness.jsonl staleness (198min vs 30min cycle)
+- deferred fix: requires careful refactor (shadow entries only, no real money) — logged for next integrity pass
+- related: sentiment.jsonl staleness was a HEALTH-SPEC bug not producer bug — producer cadence is 6h but threshold was 120min; corrected threshold to 400min

@@ -40,7 +40,7 @@ THRESHOLDS_MIN = {
     'regime-performance.json': 40,
     'mfe-shadow-events.jsonl': 4320,
     'microstructure-validation.json': 40,
-    'sentiment.jsonl': 120,
+    'sentiment.jsonl': 400,
     'tao-burn.jsonl': 1440,
     'miner-health.jsonl': 130,
     'market-scanner.jsonl': 75,
