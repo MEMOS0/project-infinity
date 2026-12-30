@@ -123,3 +123,14 @@ in tests/test_prediction_integrity.py style deferred — enforcement verified by
 (test-position blocked, correct log line, resumed after refresh). Documented limitation: health file itself
 could theoretically go stale; mitigated because data_health.py is watchdog-supervised and its own staleness
 is surfaced in integrity_audit pass-4.
+
+
+## B11 — violence outcomes dual-writer duplication with DIFFERENT values — FIXED at producer
+- root cause: one-shot burst scripts (h12_h24_measure.py etc) and violence_outcomes.py daemon both append to the same
+  outcomes file with incompatible keys (burst rows candle_ts=None); same measurement existed twice with DIFFERENT
+  xs values (e.g. TAO 17:00 h8: +4.27 burst vs +3.24 daemon) — methodology inconsistent across writers
+- correction: (a) outcomes file re-deduped preferring daemon-methodology rows (consistent price_at computation);
+  (b) violence_outcomes.py done-set now normalizes by candle_time string — burst-written rows block duplicate
+  daemon writes and vice versa; (c) burst scripts are deprecated — daemon covers all marks [1,2,4,8,12,24]
+- verification: file now 58 rows, zero duplicate normalized keys; honest stats: h8 n=10 pos 5 mean +0.71, h12 n=5 pos 3 mean +2.36
+- registry note: single-producer rule now enforced for violence-print-outcomes in DATA_DEPENDENCY_REGISTRY policy

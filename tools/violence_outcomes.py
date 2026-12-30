@@ -20,12 +20,16 @@ def price_at(sym, unix_ts):
 def run():
     if not os.path.exists(SRC):
         print('no prints'); return
+    def norm_key(sym, candle_ts, candle_time, mark):
+        ct = str(candle_time or '').replace(' UTC', '').strip()
+        return (sym, ct if ct else candle_ts, mark)
+
     done = set()
     if os.path.exists(OUT):
         for l in open(OUT, encoding='utf-8', errors='replace'):
             try:
                 d = json.loads(l)
-                done.add((d['sym'], d['candle_ts'], d['mark_h']))
+                done.add(norm_key(d.get('sym'), d.get('candle_ts'), d.get('candle_time'), d.get('mark_h')))
             except Exception:
                 pass
     wrote = 0
@@ -38,7 +42,7 @@ def run():
         for m in [1, 2, 4, 8, 12, 24]:
             if time.time() - ct < m * 3600:
                 continue
-            key = (p['sym'], p['candle_ts'], m)
+            key = norm_key(p['sym'], p.get('candle_ts'), p.get('candle_time'), m)
             if key in done:
                 continue
             px = price_at(p['sym'], ct + m * 3600)

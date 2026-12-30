@@ -1,79 +1,79 @@
 {
- "ts": "2026-12-30T14:56:31.996161+00:00",
+ "ts": "2026-12-30T15:11:35.092149+00:00",
  "models": {
   "v02": {
    "rows": 82,
    "fwd1h": {
-    "n": 715,
-    "corr_btcadj": -0.0877,
-    "p": 0.01896,
-    "mean_excess_pp": 0.0768
+    "n": 724,
+    "corr_btcadj": -0.0845,
+    "p": 0.02298,
+    "mean_excess_pp": 0.0725
    },
    "fwd4h": {
-    "n": 688,
-    "corr_btcadj": -0.1316,
-    "p": 0.00054,
-    "mean_excess_pp": 0.2806
+    "n": 697,
+    "corr_btcadj": -0.1357,
+    "p": 0.00033,
+    "mean_excess_pp": 0.2816
    }
   },
   "v03": {
-   "rows": 80,
+   "rows": 81,
    "fwd1h": {
-    "n": 702,
-    "corr_btcadj": -0.0643,
-    "p": 0.08846,
-    "mean_excess_pp": 0.0614
+    "n": 711,
+    "corr_btcadj": -0.064,
+    "p": 0.08818,
+    "mean_excess_pp": 0.0573
    },
    "fwd4h": {
-    "n": 675,
-    "corr_btcadj": -0.1033,
-    "p": 0.0072,
-    "mean_excess_pp": 0.2834
+    "n": 684,
+    "corr_btcadj": -0.11,
+    "p": 0.00397,
+    "mean_excess_pp": 0.2843
    }
   },
   "v04": {
    "rows": 77,
    "fwd1h": {
-    "n": 675,
-    "corr_btcadj": -0.089,
-    "p": 0.0208,
-    "mean_excess_pp": 0.0944
+    "n": 684,
+    "corr_btcadj": -0.0854,
+    "p": 0.02549,
+    "mean_excess_pp": 0.0897
    },
    "fwd4h": {
-    "n": 648,
-    "corr_btcadj": -0.0786,
-    "p": 0.04554,
-    "mean_excess_pp": 0.365
+    "n": 657,
+    "corr_btcadj": -0.0863,
+    "p": 0.02693,
+    "mean_excess_pp": 0.3648
    }
   },
   "v05": {
    "rows": 76,
    "fwd1h": {
-    "n": 666,
-    "corr_btcadj": -0.0596,
-    "p": 0.12447,
-    "mean_excess_pp": 0.0985
+    "n": 675,
+    "corr_btcadj": -0.0565,
+    "p": 0.14257,
+    "mean_excess_pp": 0.0937
    },
    "fwd4h": {
-    "n": 639,
-    "corr_btcadj": -0.0714,
-    "p": 0.07113,
-    "mean_excess_pp": 0.3671
+    "n": 648,
+    "corr_btcadj": -0.0795,
+    "p": 0.04306,
+    "mean_excess_pp": 0.3668
    }
   },
   "v06": {
-   "rows": 71,
+   "rows": 72,
    "fwd1h": {
-    "n": 1173,
-    "corr_btcadj": -0.1186,
-    "p": 5e-05,
-    "mean_excess_pp": 0.0524
+    "n": 1190,
+    "corr_btcadj": -0.1123,
+    "p": 0.0001,
+    "mean_excess_pp": 0.0483
    },
    "fwd4h": {
-    "n": 1122,
-    "corr_btcadj": -0.1203,
-    "p": 5e-05,
-    "mean_excess_pp": 0.2231
+    "n": 1139,
+    "corr_btcadj": -0.1264,
+    "p": 2e-05,
+    "mean_excess_pp": 0.2227
    }
   }
  }
