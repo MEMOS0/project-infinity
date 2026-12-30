@@ -96,3 +96,10 @@ and 3 each in exec_open/portfolios/watchdog are in critical paths. Policy adopte
 ONLY for per-record parse guards in read loops; any write-path or compute-path exception must be logged or propagate.
 Documented as open hardening item; critical-path remediation targeted for next maintenance window — risk accepted
 consciously because daemon crash-loops are now caught by watchdog restart-loop detection (independent fail-safe).
+
+
+## ML-001 effective sample size — overlap thinning final
+100 validation rows thin to only 7 non-overlapping independent evaluations (4h-forward labels at ~15min cadence overlap ~16x).
+Independent-row mean corr: -0.089 (negative, consistent with train-time inversion), positive rows 0/7.
+Verdict: sign consistent across every measurement pass but effective n=7 — far below examination threshold.
+ML-001 remains rejected-not-inverted; any future momentum model must be evaluated on non-overlapping rows ONLY.
