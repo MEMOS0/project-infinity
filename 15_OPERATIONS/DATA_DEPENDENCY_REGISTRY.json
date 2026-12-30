@@ -1,96 +1,117 @@
 {
-  "registry_version": "ddr-v1",
-  "generated_utc": "2026-12-30T14:05:00Z",
-  "policy": "A running process is not evidence of a healthy pipeline. Freshness expectations differ by dataset type: periodic datasets must update on schedule; event-driven datasets may be legitimately stale for days when their trigger condition is absent. Consumers must fail closed when critical inputs are invalid.",
-  "datasets": {
-    "regime-state.jsonl": {
-      "canonical_name": "regime-state",
-      "type": "periodic",
-      "producer": "tools/regime_detector.py",
-      "consumers": ["tools/learning_metrics.py", "tools/data_health.py"],
-      "schema_version": "rs-v1",
-      "expected_frequency_min": 30,
-      "freshness_threshold_min": 45,
-      "criticality": "high",
-      "status_note": "ACTIVE canonical regime feed since Dec-27 migration"
-    },
-    "regime-labels.jsonl": {
-      "canonical_name": "regime-labels-legacy",
-      "type": "periodic",
-      "producer": "NONE — orphaned",
-      "consumers": [],
-      "schema_version": "rl-legacy",
-      "criticality": "deprecated",
-      "status_note": "CONFIRMED DEFECT (reviewer phase-4): producer stopped writing Dec-27 23:39 while consumers kept reading. Consumers repointed to regime-state.jsonl on Dec-30. File retained as historical evidence only; do not read."
-    },
-    "mfe-shadow-events.jsonl": {
-      "canonical_name": "mfe-shadow-events",
-      "type": "event-driven",
-      "producer": "tools/mfe_shadow.py",
-      "consumers": ["tools/learning_metrics.py"],
-      "trigger_condition": "open PT1 position reaches MFE>=2% then retraces 50%",
-      "criticality": "medium",
-      "status_note": "74h staleness on Dec-30 was CORRECT behavior — PT1 flat, no trigger condition possible. Event-driven datasets must never raise freshness alarms on absence of events."
-    },
-    "opportunity-scan.jsonl": {
-      "canonical_name": "opportunity-scan",
-      "type": "periodic",
-      "producer": "tools/opportunity_scan.py",
-      "consumers": ["tools/data_health.py"],
-      "expected_frequency_min": 30,
-      "freshness_threshold_min": 40,
-      "criticality": "low",
-      "status_note": "55h stale on Dec-30 — producer not running. Low criticality; scanner output superseded by sentinel/violence pipeline. Restart deferred; flagged in registry."
-    },
-    "sentiment.jsonl": {
-      "canonical_name": "sentiment",
-      "type": "event-driven",
-      "producer": "tools/sentiment_collector.py",
-      "consumers": ["tools/feature_builder.py"],
-      "trigger_condition": "new sentiment source value distinct from last (dedupe on source_ts+value)",
-      "criticality": "low",
-      "status_note": "13.6h staleness partially explained by dedupe — writes only on CHANGE. Process alive. Not necessarily defective."
-    },
-    "violence-prints.jsonl": {
-      "canonical_name": "violence-prints",
-      "type": "event-driven",
-      "producer": "tools/sentinel pipeline",
-      "consumers": ["h12_h24_measure.py", "forward logs", "PT14/PT15"],
-      "trigger_condition": "completed hourly candle r1 <= -1.5%",
-      "criticality": "high",
-      "status_note": "core forward-measurement input"
-    },
-    "violence-print-outcomes.jsonl": {
-      "canonical_name": "violence-print-outcomes",
-      "type": "event-driven",
-      "producer": "tools/h12_h24_measure.py and exact-time measurers",
-      "consumers": ["tools/learning_metrics.py (GATE1)", "forward logs"],
-      "criticality": "high",
-      "status_note": "known data-quality issue: duplicate rows exist (ZEC 09:00 print twice, STRK h8 double-fire) — consumers must dedupe by (sym, candle_time, mark_h)"
-    },
-    "portfolio-performance.jsonl": {
-      "canonical_name": "portfolio-performance",
-      "type": "periodic",
-      "producer": "portfolio tracker daemon",
-      "consumers": ["tools/learning_metrics.py"],
-      "expected_frequency_min": 15,
-      "freshness_threshold_min": 30,
-      "criticality": "high"
-    },
-    "predictions.jsonl": {
-      "canonical_name": "predictions",
-      "type": "event-driven",
-      "producer": "manual/agent prediction writes",
-      "consumers": ["tools/learning_metrics.py", "tools/prediction_auto_scorer.py"],
-      "schema_version": "pred-schema-v1 (normalization layer tools/prediction_schema.py)",
-      "criticality": "high",
-      "status_note": "heterogeneous legacy conventions normalized at read-time since Dec-30; original records immutable"
-    }
+ "registry_version": "ddr-v1",
+ "generated_utc": "2026-12-30T14:05:00Z",
+ "policy": "A running process is not evidence of a healthy pipeline. Freshness expectations differ by dataset type: periodic datasets must update on schedule; event-driven datasets may be legitimately stale for days when their trigger condition is absent. Consumers must fail closed when critical inputs are invalid.",
+ "datasets": {
+  "regime-state.jsonl": {
+   "canonical_name": "regime-state",
+   "type": "periodic",
+   "producer": "tools/regime_detector.py",
+   "consumers": [
+    "tools/learning_metrics.py",
+    "tools/data_health.py"
+   ],
+   "schema_version": "rs-v1",
+   "expected_frequency_min": 30,
+   "freshness_threshold_min": 45,
+   "criticality": "high",
+   "status_note": "ACTIVE canonical regime feed since Dec-27 migration"
   },
-  "known_limitations": [
-    "no network timeouts on several daemon external calls — zombie risk (running but silently hung); hardening deferred to phase-4 followup",
-    "no duplicate-worker prevention beyond lock files; watchdog restart loop can theoretically double-spawn after manual kills",
-    "opportunity_scan producer dead — low criticality, not restarted",
-    "dependency graph not yet machine-enforced: consumers do not automatically refuse to compute when critical inputs stale (fail-closed enforcement pending)"
-  ]
+  "regime-labels.jsonl": {
+   "canonical_name": "regime-labels-legacy",
+   "type": "periodic",
+   "producer": "NONE \u00e2\u20ac\u201d orphaned",
+   "consumers": [],
+   "schema_version": "rl-legacy",
+   "criticality": "deprecated",
+   "status_note": "CONFIRMED DEFECT (reviewer phase-4): producer stopped writing Dec-27 23:39 while consumers kept reading. Consumers repointed to regime-state.jsonl on Dec-30. File retained as historical evidence only; do not read."
+  },
+  "mfe-shadow-events.jsonl": {
+   "canonical_name": "mfe-shadow-events",
+   "type": "event-driven",
+   "producer": "tools/mfe_shadow.py",
+   "consumers": [
+    "tools/learning_metrics.py"
+   ],
+   "trigger_condition": "open PT1 position reaches MFE>=2% then retraces 50%",
+   "criticality": "medium",
+   "status_note": "74h staleness on Dec-30 was CORRECT behavior \u00e2\u20ac\u201d PT1 flat, no trigger condition possible. Event-driven datasets must never raise freshness alarms on absence of events."
+  },
+  "opportunity-scan.jsonl": {
+   "canonical_name": "opportunity-scan",
+   "type": "periodic",
+   "producer": "tools/opportunity_scan.py",
+   "consumers": [
+    "tools/data_health.py"
+   ],
+   "expected_frequency_min": 30,
+   "freshness_threshold_min": 40,
+   "criticality": "retired",
+   "status_note": "RETIRED Dec-30: producer unsupervised (never in watchdog list), function superseded by sentinel/violence pipeline. Formally decommissioned rather than restarted \u2014 removed from health monitoring."
+  },
+  "sentiment.jsonl": {
+   "canonical_name": "sentiment",
+   "type": "event-driven",
+   "producer": "tools/sentiment_collector.py",
+   "consumers": [
+    "tools/feature_builder.py"
+   ],
+   "trigger_condition": "new sentiment source value distinct from last (dedupe on source_ts+value)",
+   "criticality": "low",
+   "status_note": "13.6h staleness partially explained by dedupe \u00e2\u20ac\u201d writes only on CHANGE. Process alive. Not necessarily defective."
+  },
+  "violence-prints.jsonl": {
+   "canonical_name": "violence-prints",
+   "type": "event-driven",
+   "producer": "tools/sentinel pipeline",
+   "consumers": [
+    "h12_h24_measure.py",
+    "forward logs",
+    "PT14/PT15"
+   ],
+   "trigger_condition": "completed hourly candle r1 <= -1.5%",
+   "criticality": "high",
+   "status_note": "core forward-measurement input"
+  },
+  "violence-print-outcomes.jsonl": {
+   "canonical_name": "violence-print-outcomes",
+   "type": "event-driven",
+   "producer": "tools/h12_h24_measure.py and exact-time measurers",
+   "consumers": [
+    "tools/learning_metrics.py (GATE1)",
+    "forward logs"
+   ],
+   "criticality": "high",
+   "status_note": "known data-quality issue: duplicate rows exist (ZEC 09:00 print twice, STRK h8 double-fire) \u00e2\u20ac\u201d consumers must dedupe by (sym, candle_time, mark_h)"
+  },
+  "portfolio-performance.jsonl": {
+   "canonical_name": "portfolio-performance",
+   "type": "periodic",
+   "producer": "portfolio tracker daemon",
+   "consumers": [
+    "tools/learning_metrics.py"
+   ],
+   "expected_frequency_min": 15,
+   "freshness_threshold_min": 30,
+   "criticality": "high"
+  },
+  "predictions.jsonl": {
+   "canonical_name": "predictions",
+   "type": "event-driven",
+   "producer": "manual/agent prediction writes",
+   "consumers": [
+    "tools/learning_metrics.py",
+    "tools/prediction_auto_scorer.py"
+   ],
+   "schema_version": "pred-schema-v1 (normalization layer tools/prediction_schema.py)",
+   "criticality": "high",
+   "status_note": "heterogeneous legacy conventions normalized at read-time since Dec-30; original records immutable"
+  }
+ },
+ "known_limitations": [
+  "no network timeouts on several daemon external calls \u00e2\u20ac\u201d zombie risk (running but silently hung); hardening deferred to phase-4 followup",
+  "no duplicate-worker prevention beyond lock files; watchdog restart loop can theoretically double-spawn after manual kills",
+  "opportunity_scan producer dead \u00e2\u20ac\u201d low criticality, not restarted",
+  "dependency graph not yet machine-enforced: consumers do not automatically refuse to compute when critical inputs stale (fail-closed enforcement pending)"
+ ]
 }
