@@ -34,3 +34,11 @@ Week 1 report, covering Dec-26 → Dec-30 2026. Generated 2026-12-30 ~14:20 UTC.
 
 ## Comparison with frozen historical self
 The pre-fix system (Dec-29 frozen in git) scored itself BSS +0.0848 and Brier 0.2499 on the same data. The current system scores BSS +0.012 and Brier 0.2528 — not because predictions changed but because measurement became honest. **This is the week's most important longitudinal finding: apparent skill can be entirely a measurement artifact. Any future capability claim must survive the question: would a frozen pre-fix version report the same number, and why?**
+
+
+## Dec-30 midday update — integrity upgrade consequences landing
+- BSS corrected +0.0848 → +0.012: previously-reported "skill" was temporal-leakage artifact. System now measures honestly; honest zero is the foundation real learning can build on.
+- B9: GATE1 nearly false-PASSED on independence-inflated counting (10 prints → 5 clusters). Meta-rule adopted: every count feeding any gate/claim must pass observational-independence interrogation first.
+- B10: duplicate outcome rows inflated forward stats; corrected numbers weaker (h8 5/10). Dedupe-method citation now mandatory in claims.
+- Sell-the-news catalyst family tracking 0-for-3 into today's verdicts (P-020/P-030/P-034 all MISS-tracking): directional catalyst predictions systematically wrong in fade direction — squeeze dynamics dominate in negative-funding regimes. Pending formal belief entry once scored.
+- Positive: integrity_audit caught both B9-input duplicates AND the ZEC double-print autonomously — the self-correction architecture is demonstrating function, not just existing.
