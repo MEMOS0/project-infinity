@@ -141,8 +141,12 @@ def cycle():
    r['status']=st;r['resolution']=why;r['resolved_ts']=datetime.now(timezone.utc).isoformat();r['resolution_market_ts']=t;r['resolution_px']=px
    changed.append((r.get('id'),st,why))
  if changed:
-  with open(P,'w') as f:
+  # atomic write (phase-11): most critical evidence store in the system
+  import tempfile as _tf, os as _os
+  _fd,_tmp=_tf.mkstemp(dir=_os.path.dirname(P) or '.',suffix='.tmp')
+  with _os.fdopen(_fd,'w') as f:
    for r in rows:f.write(json.dumps(r)+'\n')
+  _os.replace(_tmp,P)
  print('prediction auto scorer changed',len(changed),changed,flush=True)
 if __name__=='__main__':
  while True:
