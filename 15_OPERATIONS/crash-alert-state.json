@@ -31,7 +31,7 @@
  "STRN": true,
  "ONDO": false,
  "TAO": true,
- "LIT": false,
+ "LIT": true,
  "CORE": true,
  "NEAR": false,
  "VVV": false,

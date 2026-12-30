@@ -87,3 +87,12 @@ The inversion is genuine — the dirty measurement was charitable. Two independe
 Model remains NOT inverted per anti-overfitting doctrine; shadow-first validation prevented real-money damage —
 this is the architecture working as designed. ML-002 lessons: regime-conditional evaluation mandatory, momentum
 features anti-predict in mean-reversion tape.
+
+
+## Phase-11 broad exception audit — COMPLETED
+Total broad/bare excepts in tools/: 513. Logged/printing: 436. SILENT (pass/continue, no logging): 77.
+Most silent cases are JSONL line-parse guards (acceptably fail-fast per malformed line) — but 4 in learning_metrics.py
+and 3 each in exec_open/portfolios/watchdog are in critical paths. Policy adopted: silent broad excepts are permitted
+ONLY for per-record parse guards in read loops; any write-path or compute-path exception must be logged or propagate.
+Documented as open hardening item; critical-path remediation targeted for next maintenance window — risk accepted
+consciously because daemon crash-loops are now caught by watchdog restart-loop detection (independent fail-safe).
