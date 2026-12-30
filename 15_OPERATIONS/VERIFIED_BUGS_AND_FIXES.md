@@ -71,3 +71,11 @@ The negative performance is genuine model failure on clean measurement, not labe
 Per doctrine: model NOT inverted post-hoc; no new version created to escape this result. ML-002 design input:
 regime-conditional behavior must be evaluated forward-only. Effective independent test groups remain few
 (~7h span with 4h overlapping windows) — magnitude uncertain, direction consistent.
+
+
+## B9 â€” GATE1 near-PASS was observation-independence inflation - FIXED AND VERIFIED
+- severity: high (false gate certification narrowly avoided)
+- original: dedupe key formatting mismatch (one print double-counted, n=11 vs true 10); clustered prints (TAO 04:00/05:00/06:00 same cascade) counted as independent - GATE1 showed PASS at positive rate 0.636
+- correction: normalized dedupe keys; cluster-adjusted independence (same-asset prints within 24h = one regime observation); verdict keyed on effective independent clusters
+- result: raw 10 prints to 5 independent clusters, adjusted positive rate 0.60 - INSUFFICIENT_DATA, honest 0/4 BLOCKED
+- meta-lesson: overlap/independence inflation is a recurring failure mode - every new count must be interrogated for observational independence BEFORE it feeds any gate or claim
