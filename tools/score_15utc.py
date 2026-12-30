@@ -62,10 +62,10 @@ def score_p029():
             r['status'] = 'invalid'
             r['outcome'] = 'invalid'
             r['scored_utc'] = now
-            r['scored_note'] = ('CONDITION NOT MET: ACDE #252 produced NO spec freeze — Bogota full freeze explicitly deferred '
+            r['scored_note'] = ('CONDITION NOT MET: ACDE #252 produced NO spec freeze - Bogota full freeze explicitly deferred '
                 '~2 weeks to Jan 16-18 interop. EIP-8483 scope-placement decided (own EL companion fork) but that is scoping not '
-                'spec freeze. Conditional prediction void — excluded from Brier. Verification: pq.ethereum.org/briefs/acde252. '
-                'Note for the record: fwd4h -0.86% vs fwd24h +2.53% — even had condition been met, sell-the-news was wrong directionally.')
+                'spec freeze. Conditional prediction void - excluded from Brier. Verification: pq.ethereum.org/briefs/acde252. '
+                'Note for the record: fwd4h -0.86% vs fwd24h +2.53% - even had condition been met, sell-the-news was wrong directionally.')
             write_all(rows)
             print('P-029 scored INVALID (condition not met)')
             return

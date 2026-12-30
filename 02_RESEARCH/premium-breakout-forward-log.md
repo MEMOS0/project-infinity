@@ -154,3 +154,9 @@ BTC pushing 48.8k+ (near session high 48,938) but Coinbase premium STILL -10.37b
 
 ## 15:03 UTC — BREAKOUT RESOLVED: volume-override confirmed, premium signal defeated
 BTC first hourly close above 49k (49,124) after the 14:53 volume-expansion break (1m volumes 331k→580k, +270pts in 8min, whale-seller 40x sell-pressure absorbed). The discriminating test from 05:09 UTC now reads: volume-expansion override CONFIRMED in both instances; negative-premium failure signal FAILED to prevent either breakout. Hypothesis refinement final form: negative-premium-failure applies ONLY to hollow/low-volume pushes; premium absence is not a constraint when genuine volume expansion appears. Caveat unchanged: same-episode statistics, episode n=1; and the Coinbase-exploit confound may have degraded the premium signal's meaning entirely this week. Instinct-6 (fade below 48,550 within 12h of FOMC) is now the live carrier of the fade thesis — its resolution will arbitrate.
+
+## 15:25 UTC pre-scoring state
+- BTC exactly at 49,000 round number — sweep-reclaim validated, structure intact but no extension
+- STRK retrace progressing: -2.9% from 0.07345 peak, funding flat-zero, squeeze fuel exhausted
+- NEAR violence threat faded: recovered to -0.93% after dipping to -1.78% — dip-buyers active in quantum-core
+- positioning note: within-complex rotation visible (ZEC flat/strong while NEAR weak) — not uniform complex behavior
