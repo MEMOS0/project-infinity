@@ -1,5 +1,5 @@
 """Paper-trade execution helper — close full or partial position with Binance-realistic costs."""
-import json, sys
+import json, sys, os
 sys.path.insert(0,'tools')
 
 
@@ -57,7 +57,13 @@ def close(sym, frac=1.0, reason='', px=None):
             led.setdefault('trades', []).append(trade)
             if p['qty'] < 1e-9:
                 led['positions'].remove(p)
-            json.dump(led, open('09_PORTFOLIOS/Paper_Trading/PT1-ledger.json','w'), indent=1)
+            # atomic write (phase-11): write-temp-then-replace prevents torn ledgers on interruption
+            import tempfile as _tf
+            _dir = '09_PORTFOLIOS/Paper_Trading'
+            _fd, _tmp = _tf.mkstemp(dir=_dir, suffix='.tmp')
+            with os.fdopen(_fd, 'w') as _f:
+                json.dump(led, _f, indent=1)
+            os.replace(_tmp, os.path.join(_dir, 'PT1-ledger.json'))
             # user-mandated post-exit learning: every close gets counterfactual tracking automatically
             cf_path = '10_DECISIONS/counterfactuals.json'
             try:

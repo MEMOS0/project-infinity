@@ -1,0 +1,65 @@
+{
+ "ts": "2026-12-30T14:00:09.139705+00:00",
+ "passes": {
+  "duplicates": [
+   {
+    "check": "duplicate-violence-print",
+    "key": [
+     "ZEC",
+     "2026-12-30 09:00 UTC"
+    ],
+    "count": 2,
+    "severity": "medium",
+    "affected": "violence outcome statistics if not deduped by consumers"
+   },
+   {
+    "check": "duplicate-outcome-rows",
+    "count_keys": 9,
+    "examples": [
+     [
+      [
+       "STRK",
+       "2026-12-29 19:00 UTC",
+       4
+      ],
+      2
+     ],
+     [
+      [
+       "ALGO",
+       "2026-12-29 18:00 UTC",
+       8
+      ],
+      2
+     ],
+     [
+      [
+       "STRK",
+       "2026-12-29 19:00 UTC",
+       8
+      ],
+      2
+     ]
+    ],
+    "severity": "medium",
+    "affected": "GATE1 measurement dedupes by design; raw stats could double-count"
+   }
+  ],
+  "impossible-timestamps": [],
+  "future-information": [],
+  "stale-inputs": [
+   {
+    "check": "critical-input-stale",
+    "dataset": "funding-freshness.jsonl",
+    "age_hours": 2.0,
+    "severity": "high",
+    "affected": "dashboard metrics depending on this input are unreliable"
+   }
+  ],
+  "metric-jumps": []
+ },
+ "summary": {
+  "total_findings": 3,
+  "high_severity": 1
+ }
+}
