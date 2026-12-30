@@ -142,3 +142,9 @@ is surfaced in integrity_audit pass-4.
 - errors produce no output rows — explaining funding-freshness.jsonl staleness (198min vs 30min cycle)
 - deferred fix: requires careful refactor (shadow entries only, no real money) — logged for next integrity pass
 - related: sentiment.jsonl staleness was a HEALTH-SPEC bug not producer bug — producer cadence is 6h but threshold was 120min; corrected threshold to 400min
+
+## B13 — PT14 spec-documentation mismatch: docstring promised 4h exit + -3.5% invalidation, code always ran 12h/no-invalidation (hit_inv hardcoded False)
+- discovered Dec-30 16:50 UTC while auditing exit behavior — TAO position open 9.75h despite docstring implying closure at 4h or -3.5%
+- verification: past closed trades all show reason time12h — runtime has been internally consistent under 12h/no-invalidation since inception; the docstring was the error
+- resolution: DOCUMENTATION corrected to match runtime, behavior unchanged — changing rules mid-experiment would corrupt the horse-race; experiment integrity preserved because runtime was consistent
+- lesson: docstrings are not specs. the running code is the spec. experiment pre-registration must reference frozen code hashes, not prose

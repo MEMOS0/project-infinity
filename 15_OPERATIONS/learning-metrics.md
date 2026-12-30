@@ -1,5 +1,5 @@
 # Learning Metrics Dashboard
-2026-12-30T16:21:56.844663+00:00
+2026-12-30T16:36:57.179062+00:00
 
 ## Prediction quality
 - Brier score: 0.2579 (usable but still small), scored n=25, open=10
@@ -8,7 +8,7 @@
 - Confidence calibration buckets: [{"confidence_bucket": 0.5, "n": 11, "empirical_hit_rate": 0.3636, "calibration_gap": -0.1364}, {"confidence_bucket": 0.6, "n": 14, "empirical_hit_rate": 0.4286, "calibration_gap": -0.1714}]
 
 ## Portfolio quality
-- Alpha vs BTC: -1.1811929510638777 USD (-0.591% of initial)
+- Alpha vs BTC: -1.5410306792586255 USD (-0.771% of initial)
 - Alpha vs CASH (honesty benchmark): -3.0956 USD — negative means doing-nothing beats the system
 - PT1 max drawdown since start: -1.548%
 
@@ -23,7 +23,7 @@
 - MFE optimization: insufficient closed high-quality samples; need at least 10 before stop/target grid claims
 
 ## Counterfactual quality
-- Approx counterfactual PnL if held: -2.0795 USD (positive means exits were costly so far; negative means exits protected capital)
+- Approx counterfactual PnL if held: -2.9723 USD (positive means exits were costly so far; negative means exits protected capital)
 
 ## Rule versioning / out-of-sample
 - Rules total=25, active=7, deprecated=1, evidence-tagged=6
@@ -37,7 +37,7 @@
 
 ## Real-money readiness gates (computed, machine-readable — v1)
 - GATE1_forward_edge_sample: INSUFFICIENT_DATA — effective independent clusters too few (n=5)
-- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 2.72 days elapsed (<14) or insufficient closed trades (n=2)
+- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 2.73 days elapsed (<14) or insufficient closed trades (n=2)
 - GATE3_net_expectancy_positive: INSUFFICIENT_DATA — n=10 (<20 required) (n=10)
 - GATE4_prediction_skill: INSUFFICIENT_DATA — n=25 (<30 required); current brier 0.2579, bss 0.0065 (n=25)
 - Verdict: 0/4 gates PASS. Overall: BLOCKED.

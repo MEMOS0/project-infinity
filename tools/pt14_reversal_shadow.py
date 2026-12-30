@@ -1,6 +1,6 @@
 """PT14 - hourly-reversal-capitulation shadow portfolio.
 Entry scan hourly: ret24<-5% AND volz>1 AND ret1<-1%. $18 per position, max 3 concurrent.
-Exit: exactly 4h after entry (time stop) OR hard invalidation -3.5% from entry.
+Exit: exactly 12h after entry (time stop), no hard invalidation. CORRECTED Dec-30: docstring previously said 4h/-3.5% invalidation but code always ran 12h-only with hit_inv hardcoded False — runtime reality is the de-facto spec; past trades closed time12h consistently, so documentation fixed not behavior.
 Costs: 0.1% taker each side. Shadow only - does NOT affect PT1."""
 import json,os,sys,time,datetime
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T16:28:54.156728+00:00",
+ "ts": "2026-12-30T16:44:14.495624+00:00",
  "sources": {
   "delvingbitcoin": {
    "ok": true,
@@ -46,8 +46,8 @@
    "items": 10
   },
   "deepmind-blog": {
-   "ok": false,
-   "error": "ParseError('not well-formed (invalid token): line 1, column 0')"
+   "ok": true,
+   "items": 12
   },
   "nearcore-releases": {
    "ok": true,
