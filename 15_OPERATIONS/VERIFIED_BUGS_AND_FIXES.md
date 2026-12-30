@@ -62,3 +62,12 @@ Updated continuously. Classifications: CONFIRMED / PARTIALLY CONFIRMED / NOT REP
 - correction: benchmark return now derived from the LOCAL PT2 performance series; no network anywhere in the metrics compute path; silent exception swallow replaced with recorded btc_err field
 - verification: GATE2 now computes end-to-end live: btc_ret -1.62% since inception, excess +1.25pp, verdict INSUFFICIENT_DATA (2.63d < 14d required) — correct fail-closed behavior
 - meta-lesson: integrity fixes can themselves introduce the failure class they target; every new compute-path dependency must be interrogated for hang/timeout behavior. Recorded as standing rule.
+
+
+## B7-update — ML-001 inversion CONFIRMED on clean aligned labels (not artifact)
+Revalidated after label alignment fix: train 2533 rows/149 groups, test 1241 rows/73 groups over 7.08h span.
+Result: mean row corr -0.135, median -0.051, positive-corr rows 29/73 (40%), mean top2-bottom2 spread -1.31pp.
+The negative performance is genuine model failure on clean measurement, not label misalignment artifact.
+Per doctrine: model NOT inverted post-hoc; no new version created to escape this result. ML-002 design input:
+regime-conditional behavior must be evaluated forward-only. Effective independent test groups remain few
+(~7h span with 4h overlapping windows) — magnitude uncertain, direction consistent.
