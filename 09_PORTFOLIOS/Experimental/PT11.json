@@ -1,7 +1,7 @@
 {
  "id": "PT11",
  "name": "fresh-extreme-funding-shadow",
- "cash": 149.16976817160815,
+ "cash": 161.4157252168755,
  "positions": [
   {
    "sym": "NEAR",
@@ -9,14 +9,16 @@
    "entry": 2.242,
    "cost": 10.0,
    "opened": 1798398454.784042,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt11-fresh-extreme-funding-v0.1",
    "funding_ts": 1798387200000,
    "funding_norm_bp8": -2.054535903081,
    "entry_context_note": "approximate derivatives state near shadow entry",
    "entry_forecast_funding_bp8": -0.755510756333,
    "entry_premium_bp": -3.912969605615,
-   "entry_oi_usd": 29558458.331999995
+   "entry_oi_usd": 29558458.331999995,
+   "exit": 2.449,
+   "exit_reason": "funding-shadow ret+9.2%/age72.1h"
   },
   {
    "sym": "ZEC",
@@ -24,14 +26,16 @@
    "entry": 828.75,
    "cost": 10.0,
    "opened": 1798398455.063264,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt11-fresh-extreme-funding-v0.1",
    "funding_ts": 1798387200000,
    "funding_norm_bp8": -1.341949400168,
    "entry_context_note": "approximate derivatives state near shadow entry",
    "entry_forecast_funding_bp8": -0.126384963027,
    "entry_premium_bp": -1.69842925326,
-   "entry_oi_usd": 151832645.184
+   "entry_oi_usd": 151832645.184,
+   "exit": 943.91,
+   "exit_reason": "funding-shadow ret+13.9%/age72.1h"
   },
   {
    "sym": "PEPE",
@@ -90,10 +94,24 @@
    "entry_forecast_funding_bp8": -10.293324548102,
    "entry_premium_bp": -31.479551103655,
    "entry_oi_usd": 11886950.358
+  },
+  {
+   "sym": "VVV",
+   "qty": 0.27705327413984465,
+   "entry": 36.04,
+   "cost": 10.0,
+   "opened": 1798657882.0926802,
+   "status": "open",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798646400000,
+   "funding_norm_bp8": -3.42743002574,
+   "entry_forecast_funding_bp8": 1.0,
+   "entry_premium_bp": -7.235382906172,
+   "entry_oi_usd": 11426372.2584
   }
  ],
  "started": "2026-12-27T19:00Z",
- "realized": -0.8302318283918595,
+ "realized": 1.4157252168754848,
  "trades": [
   {
    "sym": "TAO",
@@ -110,6 +128,40 @@
    "entry_oi_usd": 12263475.3073,
    "exit": 163.17,
    "exit_reason": "funding-shadow ret-8.0%/age30.3h"
+  },
+  {
+   "sym": "NEAR",
+   "qty": 4.453612845673506,
+   "entry": 2.242,
+   "cost": 10.0,
+   "opened": 1798398454.784042,
+   "status": "closed",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798387200000,
+   "funding_norm_bp8": -2.054535903081,
+   "entry_context_note": "approximate derivatives state near shadow entry",
+   "entry_forecast_funding_bp8": -0.755510756333,
+   "entry_premium_bp": -3.912969605615,
+   "entry_oi_usd": 29558458.331999995,
+   "exit": 2.449,
+   "exit_reason": "funding-shadow ret+9.2%/age72.1h"
+  },
+  {
+   "sym": "ZEC",
+   "qty": 0.012048265460030167,
+   "entry": 828.75,
+   "cost": 10.0,
+   "opened": 1798398455.063264,
+   "status": "closed",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798387200000,
+   "funding_norm_bp8": -1.341949400168,
+   "entry_context_note": "approximate derivatives state near shadow entry",
+   "entry_forecast_funding_bp8": -0.126384963027,
+   "entry_premium_bp": -1.69842925326,
+   "entry_oi_usd": 151832645.184,
+   "exit": 943.91,
+   "exit_reason": "funding-shadow ret+13.9%/age72.1h"
   }
  ],
  "rules": "shadow only: enter $10 after a fresh transition into <=-1 bp/8h funding; max5 positions; catastrophic -8% or72h time stop; no profit target"

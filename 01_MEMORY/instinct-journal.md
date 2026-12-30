@@ -38,3 +38,6 @@ Correlation caveat: calls 2 and 4 are same-theme correlated (quantum complex hea
 - Call-4 (quantum ex-STRK underperforms BTC 07:00-19:00, conf 0.43): OPEN — resolves 19:00.
 
 Entry-4 tally: 2 HIT / 1 MISS / 1 open. The miss was the level-holding intuition that ignored texture; the hits were texture/mechanics-informed calls. Meta-pattern for calibration: my instincts are better when they key off observable positioning/flow than when they key off price levels.
+
+## Entry-4 call-4 FINAL — scored 19:05 UTC Dec-30
+**MISS** — quantum ex-STRK basket +0.24% vs BTC -0.73% over 07:00-19:00 window: basket OUTPERFORMED by +0.96pp. Even with TAO's idiosyncratic -7% cascade dragging the basket, ZEC/NEAR relative strength carried it above BTC. The underperformance instinct was wrong — quantum rotation resilience persisted straight through pre-FOMC de-risking. Entry-4 final tally: 2 HIT / 2 MISS. Combined with Entry-3 (3/3 HIT): 5 HIT / 2 MISS total, but independence discounts apply (same-regime clustered calls). Calibration note: the miss keyed off macro-de-risking logic (correlation convergence => consensus liquidation) while the hits keyed off observable positioning/flow mechanics — same meta-pattern as before: mechanics-informed instincts beat macro-narrative instincts.

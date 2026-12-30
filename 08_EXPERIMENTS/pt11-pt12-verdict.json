@@ -1,0 +1,81 @@
+{
+ "computed_utc": "2026-12-30T19:07:11.994231+00:00",
+ "pt11_mean": 9.82,
+ "pt12_mean": 4.45,
+ "spread_pp": 5.37,
+ "verdict": "PT11 (fresh extreme funding) WINS",
+ "detail": {
+  "PT11": {
+   "positions": [
+    {
+     "sym": "NEAR",
+     "entry": 2.242,
+     "cur": 2.455,
+     "ret": 9.5
+    },
+    {
+     "sym": "ZEC",
+     "entry": 828.75,
+     "cur": 945.05,
+     "ret": 14.03
+    },
+    {
+     "sym": "PEPE",
+     "entry": 3.6953e-06,
+     "cur": 3.8075e-06,
+     "ret": 3.04
+    },
+    {
+     "sym": "STRK",
+     "entry": 0.05504,
+     "cur": 0.0712,
+     "ret": 29.36
+    },
+    {
+     "sym": "TAO",
+     "entry": 164.12,
+     "cur": 152.87,
+     "ret": -6.85
+    }
+   ],
+   "mean_ret": 9.82
+  },
+  "PT12": {
+   "positions": [
+    {
+     "sym": "PEPE",
+     "entry": 3.8376e-06,
+     "cur": 3.8064e-06,
+     "ret": -0.81
+    },
+    {
+     "sym": "ADA",
+     "entry": 0.1266,
+     "cur": 0.1224,
+     "ret": -3.32
+    },
+    {
+     "sym": "DOT",
+     "entry": 0.5407,
+     "cur": 0.52,
+     "ret": -3.83
+    },
+    {
+     "sym": "STRK",
+     "entry": 0.05355,
+     "cur": 0.07119,
+     "ret": 32.94
+    },
+    {
+     "sym": "TAO",
+     "entry": 157.02,
+     "cur": 152.72,
+     "ret": -2.74
+    }
+   ],
+   "mean_ret": 4.45
+  }
+ },
+ "honest_decomposition": "CONFOUNDED: spread entirely explained by asset composition (PT11 holds ZEC/NEAR quantum leaders, PT12 holds ADA/DOT majors). Within shared assets control did BETTER (STRK 32.94 vs 29.36; TAO -2.74 vs -6.85). Funding-freshness edge NOT confirmed \u2014 rotation beta dominates.",
+ "causal_verdict": "INCONCLUSIVE-confounded-by-composition"
+}

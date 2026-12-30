@@ -1,7 +1,7 @@
 {
  "id": "PT12",
  "name": "chronic-extreme-funding-shadow",
- "cash": 149.1711216742671,
+ "cash": 178.29799429834264,
  "positions": [
   {
    "sym": "PEPE",
@@ -9,14 +9,16 @@
    "entry": 3.8376e-06,
    "cost": 10.0,
    "opened": 1798398455.6155024,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt12-chronic-extreme-funding-v0.1",
    "funding_ts": 1798387200000,
    "funding_norm_bp8": -3.93558418595,
    "entry_context_note": "approximate derivatives state near shadow entry",
    "entry_forecast_funding_bp8": -3.3227296218229996,
    "entry_premium_bp": -6.053623746908,
-   "entry_oi_usd": 29038179.63660001
+   "entry_oi_usd": 29038179.63660001,
+   "exit": 3.8134e-06,
+   "exit_reason": "funding-shadow ret-0.6%/age72.1h"
   },
   {
    "sym": "STRK",
@@ -41,14 +43,16 @@
    "entry": 0.1266,
    "cost": 10.0,
    "opened": 1798398456.6096084,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt12-chronic-extreme-funding-v0.1",
    "funding_ts": 1798387200000,
    "funding_norm_bp8": -1.430070800282,
    "entry_context_note": "approximate derivatives state near shadow entry",
    "entry_forecast_funding_bp8": 0.02590807715,
    "entry_premium_bp": -7.898894154818,
-   "entry_oi_usd": 18434866.144
+   "entry_oi_usd": 18434866.144,
+   "exit": 0.1223,
+   "exit_reason": "funding-shadow ret-3.4%/age72.1h"
   },
   {
    "sym": "DOT",
@@ -56,14 +60,16 @@
    "entry": 0.5407,
    "cost": 10.0,
    "opened": 1798398457.592577,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt12-chronic-extreme-funding-v0.1",
    "funding_ts": 1798387200000,
    "funding_norm_bp8": -1.674252887024,
    "entry_context_note": "approximate derivatives state near shadow entry",
    "entry_forecast_funding_bp8": -1.849716835047,
    "entry_premium_bp": -7.148839332222,
-   "entry_oi_usd": 5816723.1725
+   "entry_oi_usd": 5816723.1725,
+   "exit": 0.52,
+   "exit_reason": "funding-shadow ret-3.8%/age72.1h"
   },
   {
    "sym": "STRK",
@@ -95,7 +101,7 @@
   }
  ],
  "started": "2026-12-27T19:00Z",
- "realized": -0.828878325732898,
+ "realized": -1.702005701657372,
  "trades": [
   {
    "sym": "STRK",
@@ -113,6 +119,57 @@
    "entry_oi_usd": 17892866.2312,
    "exit": 0.05648,
    "exit_reason": "funding-shadow ret-8.0%/age12.6h"
+  },
+  {
+   "sym": "PEPE",
+   "qty": 2601886.595789035,
+   "entry": 3.8376e-06,
+   "cost": 10.0,
+   "opened": 1798398455.6155024,
+   "status": "closed",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798387200000,
+   "funding_norm_bp8": -3.93558418595,
+   "entry_context_note": "approximate derivatives state near shadow entry",
+   "entry_forecast_funding_bp8": -3.3227296218229996,
+   "entry_premium_bp": -6.053623746908,
+   "entry_oi_usd": 29038179.63660001,
+   "exit": 3.8134e-06,
+   "exit_reason": "funding-shadow ret-0.6%/age72.1h"
+  },
+  {
+   "sym": "ADA",
+   "qty": 78.870458135861,
+   "entry": 0.1266,
+   "cost": 10.0,
+   "opened": 1798398456.6096084,
+   "status": "closed",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798387200000,
+   "funding_norm_bp8": -1.430070800282,
+   "entry_context_note": "approximate derivatives state near shadow entry",
+   "entry_forecast_funding_bp8": 0.02590807715,
+   "entry_premium_bp": -7.898894154818,
+   "entry_oi_usd": 18434866.144,
+   "exit": 0.1223,
+   "exit_reason": "funding-shadow ret-3.4%/age72.1h"
+  },
+  {
+   "sym": "DOT",
+   "qty": 18.46680229332347,
+   "entry": 0.5407,
+   "cost": 10.0,
+   "opened": 1798398457.592577,
+   "status": "closed",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798387200000,
+   "funding_norm_bp8": -1.674252887024,
+   "entry_context_note": "approximate derivatives state near shadow entry",
+   "entry_forecast_funding_bp8": -1.849716835047,
+   "entry_premium_bp": -7.148839332222,
+   "entry_oi_usd": 5816723.1725,
+   "exit": 0.52,
+   "exit_reason": "funding-shadow ret-3.8%/age72.1h"
   }
  ],
  "rules": "shadow only: enter $10 after a chronic continuation of <=-1 bp/8h funding; max5 positions; catastrophic -8% or72h time stop; no profit target"
