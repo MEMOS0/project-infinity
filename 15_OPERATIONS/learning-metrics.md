@@ -1,5 +1,5 @@
 # Learning Metrics Dashboard
-2026-12-30T14:13:02.578249+00:00
+2026-12-30T14:21:54.287894+00:00
 
 ## Prediction quality
 - Brier score: 0.2528 (usable but still small), scored n=22, open=13
@@ -32,14 +32,14 @@
 ## Validation architecture
 - Hypothesis graveyard entries: 30
 - Multiple-testing strict BH q10 passes: 0 / 18 funding family tests
-- Current regime: {'btc_trend': 'up', 'vol_state': 'normal', 'dispersion_state': 'alt-strong', 'breadth_pos': 88, 'btc_ret28d': -18.87}
+- Current regime: {'btc_trend': 'up', 'vol_state': 'normal', 'dispersion_state': 'alt-strong', 'breadth_pos': 94, 'btc_ret28d': -17.94}
 - Cash posture shadow: active; flatness is scored as an active decision at +1h/+4h/+24h
 
 ## Real-money readiness gates (computed, machine-readable — v1)
-- GATE1_forward_edge_sample: PASS — positive rate 0.6364 vs required >0.5 (n=11)
-- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 2.63 days elapsed (<14) or insufficient closed trades (n=2)
+- GATE1_forward_edge_sample: INSUFFICIENT_DATA — effective independent clusters too few (n=5)
+- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 2.64 days elapsed (<14) or insufficient closed trades (n=2)
 - GATE3_net_expectancy_positive: INSUFFICIENT_DATA — n=10 (<20 required) (n=10)
 - GATE4_prediction_skill: INSUFFICIENT_DATA — n=22 (<30 required); current brier 0.2528, bss 0.012 (n=22)
-- Verdict: 1/4 gates PASS. Overall: BLOCKED.
+- Verdict: 0/4 gates PASS. Overall: BLOCKED.
 - Policy: Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.
 - No timeline predictions: gates flip when evidence flips them, not on schedule.

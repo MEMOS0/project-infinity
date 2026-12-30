@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T14:13:02.578249+00:00",
+ "ts": "2026-12-30T14:21:54.287894+00:00",
  "prediction_metrics": {
   "open_predictions": 13,
   "scored_predictions": 22,
@@ -350,8 +350,8 @@
    "btc_trend": "up",
    "vol_state": "normal",
    "dispersion_state": "alt-strong",
-   "breadth_pos": 88,
-   "btc_ret28d": -18.87
+   "breadth_pos": 94,
+   "btc_ret28d": -17.94
   },
   "regime_performance": {
    "structural_bear_rebound:range_lowvol": {
@@ -403,35 +403,38 @@
    "GATE1_forward_edge_sample": {
     "definition": "10+ distinct violence prints with exact-time h8+ forward marks AND positive excess-return rate > 0.5",
     "measurement": {
-     "distinct_prints_measured_h8plus": 11,
-     "positive_xs_rate": 0.6364
+     "distinct_prints_measured_h8plus": 10,
+     "positive_xs_rate": 0.6,
+     "independent_clusters": 5,
+     "cluster_adjusted_positive_rate": 0.6,
+     "note": "verdict uses cluster-adjusted count: same-asset prints within 24h are one regime observation"
     },
-    "effective_n": 11,
-    "verdict": "PASS",
-    "evaluated_at": "2026-12-30T14:13:02.589727+00:00",
-    "reason": "positive rate 0.6364 vs required >0.5"
+    "effective_n": 5,
+    "verdict": "INSUFFICIENT_DATA",
+    "evaluated_at": "2026-12-30T14:21:54.299298+00:00",
+    "reason": "effective independent clusters too few"
    },
    "GATE2_shadow_portfolios_beat_btc": {
     "definition": "PT14/PT15 combined equity beats passive BTC net-of-cost over >= 14 days with >= 5 closed trades",
     "measurement": {
-     "days_since_start": 2.63,
+     "days_since_start": 2.64,
      "closed_trades": 2,
-     "pt14_equity_now": 199.33,
-     "pt15_equity_now": 199.17,
-     "combined_return": -0.0037,
+     "pt14_equity_now": 199.5,
+     "pt15_equity_now": 199.33,
+     "combined_return": -0.0029,
      "btc_return_same_window": -0.0162,
-     "excess_vs_btc_pp": 1.25,
+     "excess_vs_btc_pp": 1.33,
      "open_positions": {
       "pt14": [
        {
         "sym": "TAO",
-        "value_usd": 17.16
+        "value_usd": 17.32
        }
       ],
       "pt15": [
        {
         "sym": "TAO",
-        "value_usd": 17.19
+        "value_usd": 17.34
        }
       ]
      },
@@ -440,8 +443,8 @@
     },
     "effective_n": 2,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-30T14:13:02.589727+00:00",
-    "reason": "2.63 days elapsed (<14) or insufficient closed trades"
+    "evaluated_at": "2026-12-30T14:21:54.299298+00:00",
+    "reason": "2.64 days elapsed (<14) or insufficient closed trades"
    },
    "GATE3_net_expectancy_positive": {
     "definition": "mean net PnL per closed PT1 trade > 0 with n>=20",
@@ -451,7 +454,7 @@
     },
     "effective_n": 10,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-30T14:13:02.589727+00:00",
+    "evaluated_at": "2026-12-30T14:21:54.299298+00:00",
     "reason": "n=10 (<20 required)"
    },
    "GATE4_prediction_skill": {
@@ -464,14 +467,14 @@
     },
     "effective_n": 22,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-30T14:13:02.589727+00:00",
+    "evaluated_at": "2026-12-30T14:21:54.299298+00:00",
     "reason": "n=22 (<30 required); current brier 0.2528, bss 0.012"
    }
   },
-  "n_pass": 1,
+  "n_pass": 0,
   "n_total": 4,
   "overall": "BLOCKED",
   "policy": "Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.",
-  "evaluated_at": "2026-12-30T14:13:02.589727+00:00"
+  "evaluated_at": "2026-12-30T14:21:54.299298+00:00"
  }
 }

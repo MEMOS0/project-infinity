@@ -331,29 +331,64 @@ def compute_gates(d):
     # GATE1: forward violence-reversal evidence — distinct prints measured at exact-time h8+
     try:
         rows = lines_jsonl(os.path.join(TSBASE, 'violence-print-outcomes.jsonl'))
+        def norm_ct(x):
+            return str(x or '').replace(' UTC', '').strip()
         byprint = {}
         for r in rows:
-            key = (r.get('sym'), r.get('candle_time'))
+            key = (r.get('sym'), norm_ct(r.get('candle_time')))
             mh = r.get('mark_h') or 0
             if mh >= 8 and r.get('fwd_xs') is not None:
                 cur = byprint.get(key)
                 if cur is None or mh > cur[0]:
                     byprint[key] = (mh, float(r['fwd_xs']))
+        # cluster-dependence adjustment: prints in the same asset within 24h are ONE regime
+        # observation for independence purposes (per violence-clustering doctrine)
+        from datetime import datetime as _dt
+        def parse_ct(ct):
+            try:
+                return _dt.fromisoformat(ct.replace(' ', 'T')).timestamp()
+            except Exception:
+                return 0
+        items = sorted(byprint.items(), key=lambda kv: parse_ct(kv[0][1]))
+        clusters = []
+        for key, val in items:
+            sym, ct = key
+            t = parse_ct(ct)
+            placed = False
+            for cl in clusters:
+                if cl['sym'] == sym and abs(t - cl['last_t']) <= 86400:
+                    cl['members'].append((key, val))
+                    cl['last_t'] = t
+                    placed = True
+                    break
+            if not placed:
+                clusters.append({'sym': sym, 'last_t': t, 'members': [(key, val)]})
+        # cluster outcome = mean of member outcomes
+        cl_outcomes = []
+        for cl in clusters:
+            vals = [v[1] for _, v in cl['members']]
+            cl_outcomes.append(sum(vals) / len(vals))
         n1 = len(byprint)
+        n_eff = len(clusters)
         pos = sum(1 for v in byprint.values() if v[1] > 0)
         rate = round(pos / n1, 4) if n1 else None
-        if n1 < 10:
+        pos_cl = sum(1 for x in cl_outcomes if x > 0)
+        rate_eff = round(pos_cl / n_eff, 4) if n_eff else None
+        # verdict uses cluster-adjusted effective sample — raw count reported for transparency
+        if n_eff < 10:
             v1 = 'INSUFFICIENT_DATA'
         else:
-            v1 = 'PASS' if (rate or 0) > 0.5 else 'FAIL'
-        g1_meas = {'distinct_prints_measured_h8plus': n1, 'positive_xs_rate': rate}
+            v1 = 'PASS' if (rate_eff or 0) > 0.5 else 'FAIL'
+        g1_meas = {'distinct_prints_measured_h8plus': n1, 'positive_xs_rate': rate,
+                   'independent_clusters': n_eff, 'cluster_adjusted_positive_rate': rate_eff,
+                   'note': 'verdict uses cluster-adjusted count: same-asset prints within 24h are one regime observation'}
     except Exception as e:
         v1, g1_meas = 'INSUFFICIENT_DATA', {'error': repr(e)}
     gates['GATE1_forward_edge_sample'] = {
         'definition': '10+ distinct violence prints with exact-time h8+ forward marks AND positive excess-return rate > 0.5',
-        'measurement': g1_meas, 'effective_n': g1_meas.get('distinct_prints_measured_h8plus'),
+        'measurement': g1_meas, 'effective_n': g1_meas.get('independent_clusters'),
         'verdict': v1, 'evaluated_at': evaluated,
-        'reason': 'sample too small' if v1 == 'INSUFFICIENT_DATA' else f"positive rate {g1_meas.get('positive_xs_rate')} vs required >0.5",
+        'reason': ('effective independent clusters too few' if v1 == 'INSUFFICIENT_DATA' else f"cluster-adjusted positive rate {g1_meas.get('cluster_adjusted_positive_rate')} vs required >0.5"),
     }
 
     # GATE2: PT14/PT15 beat BTC net-of-cost over >= 14 days

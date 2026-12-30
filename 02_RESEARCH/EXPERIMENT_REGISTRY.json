@@ -1,98 +1,111 @@
 {
-  "registry_version": "expreg-v1",
-  "generated_utc": "2026-12-30T13:55:00Z",
-  "policy": "Every hypothesis test is registered with preregistration timestamp, family, primary metric and final status. Repeated modification of a hypothesis is never represented as independent confirmation. Discovery experiments are kept separate from locked confirmatory experiments. n=30 is a minimum examination threshold, never automatic proof.",
-  "experiments": [
-    {
-      "id": "EXP-FUNDING-EDGE",
-      "motivation": "negative funding predicts forward returns (contrarian squeeze fuel)",
-      "preregistered_utc": "2026-12-27 (approximate — pre-registry era)",
-      "family": "funding-asset-bucket-primary",
-      "tested_variants": 18,
-      "expected_direction": "negative funding -> positive forward return",
-      "primary_metric": "forward return t-stat by asset-bucket",
-      "benchmark": "zero mean return",
-      "horizon": "multi (1h-24h variants)",
-      "exclusion_rules": "batch BH q=0.10 required for promotion",
-      "stopping_criteria": "family batch correction",
-      "data_dependencies": ["funding-freshness.jsonl", "candles"],
-      "final_status": "REFUTED-at-normal-size — 0/18 pass correct BH step-up q=0.10; probe-only status retained",
-      "re_evaluated_utc": "2026-12-30T13:55Z under corrected step-up — conclusion unchanged"
-    },
-    {
-      "id": "EXP-VIOLENCE-REVERSAL",
-      "motivation": "capitulation anatomy (deep drop + violence + volume) is followed by rebound within 12h",
-      "preregistered_utc": "2026-12-28 (PT14/PT15 shadow rules)",
-      "family": "violence-reversal",
-      "tested_variants": "PT14 strict / PT15 loose (2 variants, frozen universe)",
-      "expected_direction": "positive excess return vs BTC at h8-h12",
-      "primary_metric": "exact-time forward excess return at pre-registered horizons",
-      "benchmark": "BTC same-window return; cash",
-      "horizon": "h1/h2/h4/h8/h12/h24 — overlapping horizons count as ONE observation per print",
-      "exclusion_rules": "episode-zero excluded; prints observed before registration excluded; selection contamination barred",
-      "stopping_criteria": "none yet — forward accumulation ongoing; evaluation locked once n sufficient",
-      "data_dependencies": ["violence-prints.jsonl", "violence-print-outcomes.jsonl", "candles"],
-      "final_status": "forward-testing — n=9 distinct prints at h8+ as of Dec-30; clustering refinement registered 08:15 UTC Dec-30 BEFORE PT14/15 entries discovered",
-      "active_refinements": ["print-clustering gate (skip assets with violence print in trailing 6h)", "volume-texture discrimination"]
-    },
-    {
-      "id": "EXP-CATSQZ",
-      "motivation": "negative funding + positive catalyst = short squeeze (STRK Dec-29 anatomy)",
-      "preregistered_utc": "2026-12-29 (hypothesis quota slot 1/2 this week)",
-      "family": "catalyst-squeeze",
-      "expected_direction": "squeeze continuation while OI elevated and funding negative",
-      "primary_metric": "post-catalyst forward excess return",
-      "final_status": "forward-testing — first live instance STRK vote squeeze measured; n=1, no conclusion"
-    },
-    {
-      "id": "EXP-UPDIP",
-      "motivation": "violence dips inside established uptrends bounce (ALGO instances)",
-      "preregistered_utc": "2026-12-29 (quota slot 2/2 — quota full until Jan-5)",
-      "family": "uptrend-dip",
-      "expected_direction": "positive forward return after violence print when r24 strongly positive",
-      "primary_metric": "exact-time forward excess return",
-      "final_status": "forward-testing; FIL 15:00 episode permanently excluded (pre-registration observation)"
-    },
-    {
-      "id": "EXP-PREMIUM-BREAKOUT",
-      "motivation": "negative Coinbase premium predicts breakout failure",
-      "preregistered_utc": "2026-12-30 05:09 UTC (live conflict test vs volume hypothesis)",
-      "family": "premium-microstructure",
-      "expected_direction": "negative premium + breakout -> failure",
-      "primary_metric": "breakout continuation vs rejection within hours",
-      "final_status": "REFINED Dec-30: volume-expanding pushes override negative-premium signal; applies only to hollow/low-volume pushes. Premium-compression vs Coinbase-exploit causality test registered"
-    },
-    {
-      "id": "EXP-CLIMAX-RECLAIM",
-      "motivation": "selling-climax instant-reclaim marks tradeable bottom (candidate-20)",
-      "preregistered_utc": "pattern library candidate-20; live forward instance-2 TAO Dec-30",
-      "family": "selling-climax",
-      "expected_direction": "reclaim holds and extends",
-      "primary_metric": "forward return after reclaim print",
-      "final_status": "instance-2 FAILED Dec-30 10:32 — bounce roundtripped fully within 4h. REFINED: true climax requires reclaim to HOLD for hours; instant-reclaims that roundtrip are distribution bounces"
-    },
-    {
-      "id": "EXP-ML001-SHADOW",
-      "motivation": "ridge momentum model ranks forward returns",
-      "preregistered_utc": "2026-12-28 shadow validation",
-      "family": "ml-shadow",
-      "expected_direction": "top-ranked outperform bottom-ranked",
-      "primary_metric": "rank IC vs realized forward returns; top2-bottom2 spread",
-      "final_status": "INVERTED in live shadow — mean IC negative, model trained on momentum-continuation fails in mean-reversion tape. NOT inverted post-hoc per anti-overfitting doctrine; lesson feeds ML-002 design (regime-conditional training). Phase-7 overlap/purging audit pending"
-    },
-    {
-      "id": "EXP-PT11-PT12-FRESHNESS",
-      "motivation": "fresh extreme funding outperforms chronic extreme funding",
-      "preregistered_utc": "2026-12-29 cohort construction, verdict pre-registered for Dec-30 19:07 UTC",
-      "family": "funding-freshness",
-      "expected_direction": "fresh cohort beats chronic cohort",
-      "primary_metric": "mean per-position return at fixed verdict time",
-      "final_status": "LOCKED — verdict due 19:07 UTC Dec-30; interim tracking fresh +8.39 vs chronic +3.19 (ex-STRK +7.99pp) is NOT a result"
-    }
-  ],
-  "quota": {"max_new_hypotheses_per_week": 2, "current_week_usage": "2/2 (H-CATSQZ, H-UPDIP) — new ideas to parking lot until Jan-5"},
-  "multiple_testing": {
-    "method": "BH step-up q=0.10, corrected implementation verified against scipy false_discovery_control Dec-30",
-    "note": "overlap between horizons, cross-asset dependence and regime clustering mean nominal independence assumptions are violated; effective sample sizes are smaller than raw counts — reported where computable"
+ "registry_version": "expreg-v1",
+ "generated_utc": "2026-12-30T13:55:00Z",
+ "policy": "Every hypothesis test is registered with preregistration timestamp, family, primary metric and final status. Repeated modification of a hypothesis is never represented as independent confirmation. Discovery experiments are kept separate from locked confirmatory experiments. n=30 is a minimum examination threshold, never automatic proof.",
+ "experiments": [
+  {
+   "id": "EXP-FUNDING-EDGE",
+   "motivation": "negative funding predicts forward returns (contrarian squeeze fuel)",
+   "preregistered_utc": "2026-12-27 (approximate \u00e2\u20ac\u201d pre-registry era)",
+   "family": "funding-asset-bucket-primary",
+   "tested_variants": 18,
+   "expected_direction": "negative funding -> positive forward return",
+   "primary_metric": "forward return t-stat by asset-bucket",
+   "benchmark": "zero mean return",
+   "horizon": "multi (1h-24h variants)",
+   "exclusion_rules": "batch BH q=0.10 required for promotion",
+   "stopping_criteria": "family batch correction",
+   "data_dependencies": [
+    "funding-freshness.jsonl",
+    "candles"
+   ],
+   "final_status": "REFUTED-at-normal-size \u00e2\u20ac\u201d 0/18 pass correct BH step-up q=0.10; probe-only status retained",
+   "re_evaluated_utc": "2026-12-30T13:55Z under corrected step-up \u00e2\u20ac\u201d conclusion unchanged"
+  },
+  {
+   "id": "EXP-VIOLENCE-REVERSAL",
+   "motivation": "capitulation anatomy (deep drop + violence + volume) is followed by rebound within 12h",
+   "preregistered_utc": "2026-12-28 (PT14/PT15 shadow rules)",
+   "family": "violence-reversal",
+   "tested_variants": "PT14 strict / PT15 loose (2 variants, frozen universe)",
+   "expected_direction": "positive excess return vs BTC at h8-h12",
+   "primary_metric": "exact-time forward excess return at pre-registered horizons",
+   "benchmark": "BTC same-window return; cash",
+   "horizon": "h1/h2/h4/h8/h12/h24 \u00e2\u20ac\u201d overlapping horizons count as ONE observation per print",
+   "exclusion_rules": "episode-zero excluded; prints observed before registration excluded; selection contamination barred",
+   "stopping_criteria": "none yet \u00e2\u20ac\u201d forward accumulation ongoing; evaluation locked once n sufficient",
+   "data_dependencies": [
+    "violence-prints.jsonl",
+    "violence-print-outcomes.jsonl",
+    "candles"
+   ],
+   "final_status": "forward-testing \u00e2\u20ac\u201d n=9 distinct prints at h8+ as of Dec-30; clustering refinement registered 08:15 UTC Dec-30 BEFORE PT14/15 entries discovered",
+   "active_refinements": [
+    "print-clustering gate (skip assets with violence print in trailing 6h)",
+    "volume-texture discrimination"
+   ]
+  },
+  {
+   "id": "EXP-CATSQZ",
+   "motivation": "negative funding + positive catalyst = short squeeze (STRK Dec-29 anatomy)",
+   "preregistered_utc": "2026-12-29 (hypothesis quota slot 1/2 this week)",
+   "family": "catalyst-squeeze",
+   "expected_direction": "squeeze continuation while OI elevated and funding negative",
+   "primary_metric": "post-catalyst forward excess return",
+   "final_status": "forward-testing \u00e2\u20ac\u201d first live instance STRK vote squeeze measured; n=1, no conclusion"
+  },
+  {
+   "id": "EXP-UPDIP",
+   "motivation": "violence dips inside established uptrends bounce (ALGO instances)",
+   "preregistered_utc": "2026-12-29 (quota slot 2/2 \u00e2\u20ac\u201d quota full until Jan-5)",
+   "family": "uptrend-dip",
+   "expected_direction": "positive forward return after violence print when r24 strongly positive",
+   "primary_metric": "exact-time forward excess return",
+   "final_status": "forward-testing; FIL 15:00 episode permanently excluded (pre-registration observation)"
+  },
+  {
+   "id": "EXP-PREMIUM-BREAKOUT",
+   "motivation": "negative Coinbase premium predicts breakout failure",
+   "preregistered_utc": "2026-12-30 05:09 UTC (live conflict test vs volume hypothesis)",
+   "family": "premium-microstructure",
+   "expected_direction": "negative premium + breakout -> failure",
+   "primary_metric": "breakout continuation vs rejection within hours",
+   "final_status": "REFINED Dec-30: volume-expanding pushes override negative-premium signal; applies only to hollow/low-volume pushes. Premium-compression vs Coinbase-exploit causality test registered"
+  },
+  {
+   "id": "EXP-CLIMAX-RECLAIM",
+   "motivation": "selling-climax instant-reclaim marks tradeable bottom (candidate-20)",
+   "preregistered_utc": "pattern library candidate-20; live forward instance-2 TAO Dec-30",
+   "family": "selling-climax",
+   "expected_direction": "reclaim holds and extends",
+   "primary_metric": "forward return after reclaim print",
+   "final_status": "instance-2 FAILED Dec-30 10:32 \u00e2\u20ac\u201d bounce roundtripped fully within 4h. REFINED: true climax requires reclaim to HOLD for hours; instant-reclaims that roundtrip are distribution bounces"
+  },
+  {
+   "id": "EXP-ML001-SHADOW",
+   "motivation": "ridge momentum model ranks forward returns",
+   "preregistered_utc": "2026-12-28 shadow validation",
+   "family": "ml-shadow",
+   "expected_direction": "top-ranked outperform bottom-ranked",
+   "primary_metric": "rank IC vs realized forward returns; top2-bottom2 spread",
+   "final_status": "INVERTED \u2014 verified genuine on aligned labels Dec-30: mean corr -0.135, median -0.051, positive rows 29/73, spread -1.31pp over 1241 test rows. NOT inverted post-hoc; evidence-of-absence recorded. Labels now aligned-5m-v2; validation regenerating."
+  },
+  {
+   "id": "EXP-PT11-PT12-FRESHNESS",
+   "motivation": "fresh extreme funding outperforms chronic extreme funding",
+   "preregistered_utc": "2026-12-29 cohort construction, verdict pre-registered for Dec-30 19:07 UTC",
+   "family": "funding-freshness",
+   "expected_direction": "fresh cohort beats chronic cohort",
+   "primary_metric": "mean per-position return at fixed verdict time",
+   "final_status": "LOCKED \u00e2\u20ac\u201d verdict due 19:07 UTC Dec-30; interim tracking fresh +8.39 vs chronic +3.19 (ex-STRK +7.99pp) is NOT a result"
   }
+ ],
+ "quota": {
+  "max_new_hypotheses_per_week": 2,
+  "current_week_usage": "2/2 (H-CATSQZ, H-UPDIP) \u00e2\u20ac\u201d new ideas to parking lot until Jan-5"
+ },
+ "multiple_testing": {
+  "method": "BH step-up q=0.10, corrected implementation verified against scipy false_discovery_control Dec-30",
+  "note": "overlap between horizons, cross-asset dependence and regime clustering mean nominal independence assumptions are violated; effective sample sizes are smaller than raw counts \u00e2\u20ac\u201d reported where computable"
+ }
 }
