@@ -1,0 +1,19 @@
+{
+ "prediction": {
+  "id": "P-013",
+  "ts": "2026-12-27T04:16:36.607236+00:00",
+  "statement": "ZEC 24h return will exceed TAO 24h return by more than 2 percentage points because asset-quality/leader divergence favors ZEC and TAO post-stop momentum is weak.",
+  "confidence": 0.58,
+  "horizon": "24h",
+  "basis": "ZEC shielded inflow + NU8/Bonsai structural verification + stronger 7d performance vs TAO wick-driven stop breakdown; committee scores ZEC 19 vs TAO impaired after invalidation",
+  "status": "miss",
+  "zec_ref": 807.44,
+  "tao_ref": 180.81,
+  "expires_utc": "2026-12-28T04:16:36.607236+00:00",
+  "scored_utc": "2026-12-28T04:20:49.803645+00:00",
+  "score_detail": "ZEC -2.31% vs TAO -1.18%, spread -1.14pp"
+ },
+ "hit": false,
+ "detail": "ZEC -2.31% vs TAO -1.18%, spread -1.14pp",
+ "scored_utc": "2026-12-28T04:20:49.803645+00:00"
+}

@@ -1,0 +1,97 @@
+{
+ "PEPE": {
+  "neg_vshape": {
+   "n": 1,
+   "mean": 4.901,
+   "median": 4.901,
+   "win": 1.0
+  },
+  "neg_notvshape": {
+   "n": 65,
+   "mean": 0.751,
+   "median": 0.257,
+   "win": 0.508
+  },
+  "neg1_vshape": {
+   "n": 1,
+   "mean": 4.901,
+   "median": 4.901,
+   "win": 1.0
+  },
+  "neg1_notvshape": {
+   "n": 42,
+   "mean": 1.684,
+   "median": 0.287,
+   "win": 0.524
+  }
+ },
+ "SUI": {
+  "neg_vshape": {
+   "n": 1,
+   "mean": 13.025,
+   "median": 13.025,
+   "win": 1.0
+  },
+  "neg_notvshape": {
+   "n": 35,
+   "mean": 0.604,
+   "median": 0.719,
+   "win": 0.571
+  },
+  "neg1_vshape": {
+   "n": 0
+  },
+  "neg1_notvshape": {
+   "n": 6,
+   "mean": 3.267,
+   "median": 3.528,
+   "win": 0.833
+  }
+ },
+ "TAO": {
+  "neg_vshape": {
+   "n": 2,
+   "mean": 9.327,
+   "median": 9.327,
+   "win": 1.0
+  },
+  "neg_notvshape": {
+   "n": 29,
+   "mean": 0.583,
+   "median": 0.304,
+   "win": 0.621
+  },
+  "neg1_vshape": {
+   "n": 2,
+   "mean": 9.327,
+   "median": 9.327,
+   "win": 1.0
+  },
+  "neg1_notvshape": {
+   "n": 13,
+   "mean": 1.582,
+   "median": 1.585,
+   "win": 0.769
+  }
+ },
+ "VVV": {
+  "neg_vshape": {
+   "n": 0
+  },
+  "neg_notvshape": {
+   "n": 17,
+   "mean": 3.648,
+   "median": 2.455,
+   "win": 0.706
+  },
+  "neg1_vshape": {
+   "n": 0
+  },
+  "neg1_notvshape": {
+   "n": 7,
+   "mean": 3.715,
+   "median": 2.455,
+   "win": 0.857
+  }
+ }
+}

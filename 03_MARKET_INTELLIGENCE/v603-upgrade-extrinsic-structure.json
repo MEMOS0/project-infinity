@@ -1,0 +1,95 @@
+{
+  "call_args": [
+    {
+      "name": "threshold",
+      "type": "u16",
+      "value": 2
+    },
+    {
+      "name": "other_signatories",
+      "type": "Vec<AccountId>",
+      "value": [
+        "5EqaWfYWgPWfXRFaM2hXbATkVGKdEJBznoyEUnVi8aGfN1bA"
+      ]
+    },
+    {
+      "name": "maybe_timepoint",
+      "type": "Option<Timepoint<BlockNumberFor>>",
+      "value": {
+        "index": 12,
+        "height": 9816407
+      }
+    },
+    {
+      "name": "call",
+      "type": "RuntimeCall",
+      "value": {
+        "call_args": [
+          {
+            "name": "real",
+            "type": "AccountIdLookupOf",
+            "value": "5FrEFgmKrkJeLqpnDyhPHcMH7SiTbt1yJyyfKu1VNY59EGYy"
+          },
+          {
+            "name": "force_proxy_type",
+            "type": "Option<ProxyType>",
+            "value": null
+          },
+          {
+            "name": "call",
+            "type": "RuntimeCall",
+            "value": {
+              "call_args": [
+                {
+                  "name": "call",
+                  "type": "RuntimeCall",
+                  "value": {
+                    "call_args": [
+                      {
+                        "name": "code",
+                        "type": "Bytes",
+                        "value": "0x52bc537646db8e0528b52ffd0088c4a9000aafa4225660d814513af017a9fffed3b9fdfe3e53e7fbf3852bdcc13b96edfb..."
+                      }
+                    ],
+                    "call_hash": "0x2fd794df6037cdc5c96a9c7ea5271059af84d57e197681b9a7372d509d7eb61f",
+                    "call_index": "0x0002",
+                    "call_module": "System",
+                    "call_function": "set_code"
+                  }
+                },
+                {
+                  "name": "weight",
+                  "type": "Weight",
+                  "value": {
+                    "ref_time": 50000000000,
+                    "proof_size": 0
+                  }
+                }
+              ],
+              "call_hash": "0xb93757128db878166aeb19db789461d53ac5241f230ad8a5b54fe409579c920a",
+              "call_index": "0x0c01",
+              "call_module": "Sudo",
+              "call_function": "sudo_unchecked_weight"
+            }
+          }
+        ],
+        "call_hash": "0xefc74f26e3e121435ffc52fe2b6dc07ed159a651ae6cf7183040a443383cbbcf",
+        "call_index": "0x1000",
+        "call_module": "Proxy",
+        "call_function": "proxy"
+      }
+    },
+    {
+      "name": "max_weight",
+      "type": "Weight",
+      "value": {
+        "ref_time": 80000000000,
+        "proof_size": 50000
+      }
+    }
+  ],
+  "call_hash": "0x6f28fb0547051fdcf80ab165b8a1ea8ce7c3159a0f85ad5183a557bc94db6dfc",
+  "call_index": "0x0d01",
+  "call_module": "Multisig",
+  "call_function": "as_multi"
+}

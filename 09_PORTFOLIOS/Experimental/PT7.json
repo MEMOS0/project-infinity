@@ -1,0 +1,10 @@
+{
+ "id": "PT7",
+ "name": "systemic-crash-v18",
+ "cash": 200.0,
+ "positions": [],
+ "started": "2026-12-27T17:15Z",
+ "realized": 0.0,
+ "trades": [],
+ "rules": "shadow forward test of R-016 v1.8: only systemic broad-stress severe crashes; delayed +2h to +4.5h entry; $25; catastrophic -12% or 22h time stop; no profit target"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "P-033",
+ "scored_at": "2026-12-29T06:35Z",
+ "hit": false,
+ "detail": "STRK window low 0.0549 broke the 0.0560 quiet-band floor (high 0.0581 within). The 89% no-completion base rate failed live \u2014 capitulation continued rather than resolving quiet. Measurement-class miss: violence hours at 3.5x volume were NOT exhaustive selling this time. Updates completion-anatomy priors: single violence hour insufficient evidence of exhaustion.",
+ "class": "volatility-resolution"
+}

@@ -1,0 +1,3 @@
+
+## 16:15 UTC positioning refresh
+Feature-series telemetry over the current ~8h window: STRK price about -0.6% while OKX swap OI rose about +3.8%. Funding is negative/chronic. This combination suggests leveraged positioning increased while price failed to rise; because negative funding implies shorts are paying longs, part of the new positioning is likely short-side crowding. That creates squeeze fuel if the vote/flow surprise is positive, but it is **not** a standalone bullish entry: the vote is public, support is already ~91%, and negative-funding asset-specific evidence has not passed strict validation.

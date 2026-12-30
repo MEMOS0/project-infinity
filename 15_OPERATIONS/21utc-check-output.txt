@@ -1,0 +1,48 @@
+---setup31---
+{
+ "utc": "2026-12-27T21:00:57.372543+00:00",
+ "tao_hour": {
+  "ts": 1798401600000,
+  "o": 187.52,
+  "h": 187.52,
+  "l": 184.49,
+  "c": 184.94,
+  "vol": 141377.8174432,
+  "confirm": 1
+ },
+ "btc_hour_close": 49763.6,
+ "micro": {
+  "spread_bp": 2.69810862585389,
+  "bid10": 6013.9933377,
+  "ask10": 3986.7139214,
+  "mid": 185.315
+ },
+ "depth_total": 10000.7072591,
+ "funding_bp8": 0.453374756111,
+ "conditions": {
+  "confirmed_close_ge_189": false,
+  "entry_price_le_190_5": true,
+  "depth_total_ge_5k": true,
+  "depth_100x_order": true,
+  "spread_le_3bp": true,
+  "funding_le_1bp8": true,
+  "btc_above_49750": true
+ },
+ "pass": false
+}
+---v603firsthour---
+{
+  "activation_utc": "2026-12-27T20:00:36+00:00",
+  "window_end_utc": "2026-12-27T21:00:00+00:00",
+  "minutes": 60,
+  "tao_start": 187.52,
+  "tao_last": 184.94,
+  "tao_ret_pct": -1.3758532423208236,
+  "btc_ret_pct": -0.8710999205193581,
+  "tao_btc_adj_pp": -0.5047533218014655,
+  "total_tao_volume": 759.11586,
+  "avg_minute_volume": 12.651931,
+  "prior72h_avgvol_percentile": 66.43518518518519,
+  "max_high": 187.52,
+  "min_low": 184.49
+}

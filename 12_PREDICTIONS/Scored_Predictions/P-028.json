@@ -1,0 +1,16 @@
+{
+ "id": "P-028",
+ "scored_utc": "2026-12-28T21:46:32.890278+00:00",
+ "hit": true,
+ "idx_pct": 0.55,
+ "tao_pct": -4.65,
+ "divergence_pp": 5.2,
+ "note": "pool-weighted subnet alpha index vs TAO spot over 24h post-v603-FlowK activation",
+ "data_quality_caveat": "index reading at scoring time was 15h stale (collector died post-VM-restart, undetected); divergence magnitude (5+pp) far exceeds plausible 15h index drift, HIT direction robust, exact idx figure approximate. Collector restarted 00:40 UTC and added to watchdog.",
+ "corrected_reading": {
+  "idx_pct": -3.26,
+  "tao_pct": -4.21,
+  "divergence_pp": 0.95,
+  "note": "fresh collector reading 00:45 UTC Dec-29: index actually FELL -3.26% during the untracked window. HIT direction confirmed (alphas outperformed TAO by ~1pp) but the magnitude was far weaker than the stale-data estimate of 5.2pp. Stale-data HIT magnitude was an artifact."
+ }
+}

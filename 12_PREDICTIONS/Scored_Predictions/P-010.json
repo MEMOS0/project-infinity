@@ -1,0 +1,18 @@
+{
+ "prediction": {
+  "id": "P-010",
+  "ts": "2026-12-27T03:03Z",
+  "statement": "TAO trades above $184 before it trades below $181 within the next 12h",
+  "confidence": 0.54,
+  "horizon": "12h",
+  "basis": "orderflow probe: last100 buy aggression 78.9% plus visible bid depth near 181-182; invalidation level still close so low confidence",
+  "status": "miss",
+  "ref_price": 182.2,
+  "expires_utc": "2026-12-27T15:03:53.749898+00:00",
+  "scored_utc": "2026-12-27T04:05:13.078649+00:00",
+  "score_detail": "low 181 touched before high 184"
+ },
+ "hit": false,
+ "detail": "low 181 touched before high 184",
+ "scored_utc": "2026-12-27T04:05:13.078649+00:00"
+}

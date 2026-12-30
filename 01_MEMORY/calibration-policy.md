@@ -1,0 +1,2 @@
+
+## 2026-12-29 18:20 UTC — 18:22 UTC — CALIBRATION POLICY registered: measured gap is 0.5-conf hitting 33% (-0.17) and 0.6-conf hitting 50% (-0.1). Mechanical rule until recalibration: subtract 0.12 from whatever confidence I instinctively assign, floor 0.3. Better honest low-confidence than systematic overconfidence. Re-evaluate after 10 more scored predictions. This is the Brier improvement mechanism — calibration directly moves Brier more than discrimination at small n.

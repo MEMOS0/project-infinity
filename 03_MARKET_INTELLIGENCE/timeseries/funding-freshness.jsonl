@@ -1,0 +1,719 @@
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "ALGO", "raw_bp": 0.049780008194, "norm_bp8": 0.049780008194, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "AVAX", "raw_bp": 0.993209793883, "norm_bp8": 0.993209793883, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "BCH", "raw_bp": -0.35753286495000003, "norm_bp8": -0.35753286495000003, "prev_norm_bp8": -0.42419891134000004, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "DOT", "raw_bp": 0.056142551908, "norm_bp8": 0.056142551908, "prev_norm_bp8": 0.481662650972, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "ETH", "raw_bp": -0.584178526154, "norm_bp8": -0.584178526154, "prev_norm_bp8": 0.470350506251, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "LINK", "raw_bp": 0.416358735869, "norm_bp8": 0.416358735869, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "LTC", "raw_bp": 0.313359256595, "norm_bp8": 0.313359256595, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "NEAR", "raw_bp": -1.205834483416, "norm_bp8": -1.205834483416, "prev_norm_bp8": 0.5117703629889999, "fresh": true, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "PEPE", "raw_bp": 0.31629054612, "norm_bp8": 0.31629054612, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "SOL", "raw_bp": 0.626460447548, "norm_bp8": 0.626460447548, "prev_norm_bp8": 0.612076565392, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "SUI", "raw_bp": 0.8435864805050001, "norm_bp8": 0.8435864805050001, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "UNI", "raw_bp": 0.317686520519, "norm_bp8": 0.317686520519, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "XRP", "raw_bp": 0.973618202188, "norm_bp8": 0.973618202188, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797580800000, "fundingTime": 1797580800000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.862030142059, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "ALGO", "raw_bp": 0.213515220114, "norm_bp8": 0.213515220114, "prev_norm_bp8": 0.049780008194, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "AVAX", "raw_bp": 0.34637205281800004, "norm_bp8": 0.34637205281800004, "prev_norm_bp8": 0.993209793883, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "BCH", "raw_bp": -1.805371176259, "norm_bp8": -1.805371176259, "prev_norm_bp8": -0.35753286495000003, "fresh": true, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "DOT", "raw_bp": -0.127741808233, "norm_bp8": -0.127741808233, "prev_norm_bp8": 0.056142551908, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "ETH", "raw_bp": 0.20129021433299998, "norm_bp8": 0.20129021433299998, "prev_norm_bp8": -0.584178526154, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.416358735869, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "LTC", "raw_bp": 0.6395606450060001, "norm_bp8": 0.6395606450060001, "prev_norm_bp8": 0.313359256595, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -1.205834483416, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "PEPE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.31629054612, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "SOL", "raw_bp": 0.592917268999, "norm_bp8": 0.592917268999, "prev_norm_bp8": 0.626460447548, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.8435864805050001, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "UNI", "raw_bp": 0.537594042917, "norm_bp8": 0.537594042917, "prev_norm_bp8": 0.317686520519, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "XRP", "raw_bp": 0.65938983082, "norm_bp8": 0.65938983082, "prev_norm_bp8": 0.973618202188, "fresh": false, "chronic": false}
+{"ts": 1797609600000, "fundingTime": 1797609600000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "ALGO", "raw_bp": 0.987647333204, "norm_bp8": 0.987647333204, "prev_norm_bp8": 0.213515220114, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.34637205281800004, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "BCH", "raw_bp": 0.8563933357010001, "norm_bp8": 0.8563933357010001, "prev_norm_bp8": -1.805371176259, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "DOT", "raw_bp": 0.016440165742, "norm_bp8": 0.016440165742, "prev_norm_bp8": -0.127741808233, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "ETH", "raw_bp": 0.242720107148, "norm_bp8": 0.242720107148, "prev_norm_bp8": 0.20129021433299998, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "LINK", "raw_bp": 0.655878020347, "norm_bp8": 0.655878020347, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.6395606450060001, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "PEPE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "SOL", "raw_bp": 0.9550732135840001, "norm_bp8": 0.9550732135840001, "prev_norm_bp8": 0.592917268999, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.537594042917, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.65938983082, "fresh": false, "chronic": false}
+{"ts": 1797638400000, "fundingTime": 1797638400000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "ALGO", "raw_bp": 0.494935714171, "norm_bp8": 0.494935714171, "prev_norm_bp8": 0.987647333204, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "AVAX", "raw_bp": 0.00339279002, "norm_bp8": 0.00339279002, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "BCH", "raw_bp": 0.318281667107, "norm_bp8": 0.318281667107, "prev_norm_bp8": 0.8563933357010001, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "DOT", "raw_bp": -0.21696531883599998, "norm_bp8": -0.21696531883599998, "prev_norm_bp8": 0.016440165742, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "ETH", "raw_bp": 0.682442786261, "norm_bp8": 0.682442786261, "prev_norm_bp8": 0.242720107148, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "LINK", "raw_bp": 0.366916834407, "norm_bp8": 0.366916834407, "prev_norm_bp8": 0.655878020347, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "PEPE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.9550732135840001, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "UNI", "raw_bp": 0.162963662563, "norm_bp8": 0.162963662563, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797667200000, "fundingTime": 1797667200000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "ALGO", "raw_bp": -1.082246649965, "norm_bp8": -1.082246649965, "prev_norm_bp8": 0.494935714171, "fresh": true, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "AVAX", "raw_bp": 0.392122089444, "norm_bp8": 0.392122089444, "prev_norm_bp8": 0.00339279002, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "BCH", "raw_bp": 0.400124609185, "norm_bp8": 0.400124609185, "prev_norm_bp8": 0.318281667107, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "DOT", "raw_bp": -0.786966305641, "norm_bp8": -0.786966305641, "prev_norm_bp8": -0.21696531883599998, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "ETH", "raw_bp": 0.609948375556, "norm_bp8": 0.609948375556, "prev_norm_bp8": 0.682442786261, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "LINK", "raw_bp": 0.759755082074, "norm_bp8": 0.759755082074, "prev_norm_bp8": 0.366916834407, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "NEAR", "raw_bp": 0.6242726196449999, "norm_bp8": 0.6242726196449999, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "PEPE", "raw_bp": 0.8601229625110001, "norm_bp8": 0.8601229625110001, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "SOL", "raw_bp": 0.434677183192, "norm_bp8": 0.434677183192, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "UNI", "raw_bp": 0.839427276089, "norm_bp8": 0.839427276089, "prev_norm_bp8": 0.162963662563, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797696000000, "fundingTime": 1797696000000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "ALGO", "raw_bp": -0.09570971283299999, "norm_bp8": -0.09570971283299999, "prev_norm_bp8": -1.082246649965, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "AVAX", "raw_bp": 0.804234560887, "norm_bp8": 0.804234560887, "prev_norm_bp8": 0.392122089444, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "BCH", "raw_bp": 0.313973266432, "norm_bp8": 0.313973266432, "prev_norm_bp8": 0.400124609185, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "DOT", "raw_bp": -0.599690538884, "norm_bp8": -0.599690538884, "prev_norm_bp8": -0.786966305641, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "ETH", "raw_bp": 0.293046015337, "norm_bp8": 0.293046015337, "prev_norm_bp8": 0.609948375556, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.759755082074, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "NEAR", "raw_bp": 0.49933249678099995, "norm_bp8": 0.49933249678099995, "prev_norm_bp8": 0.6242726196449999, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "PEPE", "raw_bp": -1.1043120839940002, "norm_bp8": -1.1043120839940002, "prev_norm_bp8": 0.8601229625110001, "fresh": true, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "SOL", "raw_bp": 0.532366793664, "norm_bp8": 0.532366793664, "prev_norm_bp8": 0.434677183192, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.839427276089, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797724800000, "fundingTime": 1797724800000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.09570971283299999, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.804234560887, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "BCH", "raw_bp": -0.301218574046, "norm_bp8": -0.301218574046, "prev_norm_bp8": 0.313973266432, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "DOT", "raw_bp": -0.195369409107, "norm_bp8": -0.195369409107, "prev_norm_bp8": -0.599690538884, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "ETH", "raw_bp": 0.18442125472999998, "norm_bp8": 0.18442125472999998, "prev_norm_bp8": 0.293046015337, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.49933249678099995, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "PEPE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -1.1043120839940002, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.532366793664, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797753600000, "fundingTime": 1797753600000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "ALGO", "raw_bp": -1.036957664605, "norm_bp8": -1.036957664605, "prev_norm_bp8": 1.0, "fresh": true, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "AVAX", "raw_bp": 0.873092135471, "norm_bp8": 0.873092135471, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "BCH", "raw_bp": 0.617807326724, "norm_bp8": 0.617807326724, "prev_norm_bp8": -0.301218574046, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "DOT", "raw_bp": -0.597194943556, "norm_bp8": -0.597194943556, "prev_norm_bp8": -0.195369409107, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "ETH", "raw_bp": 0.189756840422, "norm_bp8": 0.189756840422, "prev_norm_bp8": 0.18442125472999998, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "PEPE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "SOL", "raw_bp": 0.43034822265399997, "norm_bp8": 0.43034822265399997, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "UNI", "raw_bp": 0.6618856950559999, "norm_bp8": 0.6618856950559999, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "XRP", "raw_bp": 0.527616498427, "norm_bp8": 0.527616498427, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797782400000, "fundingTime": 1797782400000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "ALGO", "raw_bp": -1.4147599745930002, "norm_bp8": -1.4147599745930002, "prev_norm_bp8": -1.036957664605, "fresh": false, "chronic": true}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "AVAX", "raw_bp": -0.089113523313, "norm_bp8": -0.089113523313, "prev_norm_bp8": 0.873092135471, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "BCH", "raw_bp": -0.042061042193, "norm_bp8": -0.042061042193, "prev_norm_bp8": 0.617807326724, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "DOT", "raw_bp": -0.615578803438, "norm_bp8": -0.615578803438, "prev_norm_bp8": -0.597194943556, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "ETH", "raw_bp": 0.052859518704000005, "norm_bp8": 0.052859518704000005, "prev_norm_bp8": 0.189756840422, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "NEAR", "raw_bp": 0.555153939123, "norm_bp8": 0.555153939123, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "PEPE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "SOL", "raw_bp": 0.154626097989, "norm_bp8": 0.154626097989, "prev_norm_bp8": 0.43034822265399997, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "UNI", "raw_bp": 0.900039829603, "norm_bp8": 0.900039829603, "prev_norm_bp8": 0.6618856950559999, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "XRP", "raw_bp": 0.525338364576, "norm_bp8": 0.525338364576, "prev_norm_bp8": 0.527616498427, "fresh": false, "chronic": false}
+{"ts": 1797811200000, "fundingTime": 1797811200000, "sym": "ZEC", "raw_bp": 0.6175904302909999, "norm_bp8": 0.6175904302909999, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "ALGO", "raw_bp": -1.756978899519, "norm_bp8": -1.756978899519, "prev_norm_bp8": -1.4147599745930002, "fresh": false, "chronic": true}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "AVAX", "raw_bp": -0.394940250022, "norm_bp8": -0.394940250022, "prev_norm_bp8": -0.089113523313, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "BCH", "raw_bp": -0.468863506247, "norm_bp8": -0.468863506247, "prev_norm_bp8": -0.042061042193, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "DOGE", "raw_bp": 0.9597423615480001, "norm_bp8": 0.9597423615480001, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "DOT", "raw_bp": -0.858105139699, "norm_bp8": -0.858105139699, "prev_norm_bp8": -0.615578803438, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "ETH", "raw_bp": 0.320000713352, "norm_bp8": 0.320000713352, "prev_norm_bp8": 0.052859518704000005, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.555153939123, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "PEPE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "SOL", "raw_bp": 0.791099313814, "norm_bp8": 0.791099313814, "prev_norm_bp8": 0.154626097989, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "UNI", "raw_bp": 0.379304716547, "norm_bp8": 0.379304716547, "prev_norm_bp8": 0.900039829603, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "XRP", "raw_bp": 0.300141939858, "norm_bp8": 0.300141939858, "prev_norm_bp8": 0.525338364576, "fresh": false, "chronic": false}
+{"ts": 1797840000000, "fundingTime": 1797840000000, "sym": "ZEC", "raw_bp": -1.1458012130450002, "norm_bp8": -1.1458012130450002, "prev_norm_bp8": 0.6175904302909999, "fresh": true, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "ADA", "raw_bp": -0.41777382138299995, "norm_bp8": -0.41777382138299995, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "ALGO", "raw_bp": -0.791038793867, "norm_bp8": -0.791038793867, "prev_norm_bp8": -1.756978899519, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "AVAX", "raw_bp": 0.580529576518, "norm_bp8": 0.580529576518, "prev_norm_bp8": -0.394940250022, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "BCH", "raw_bp": -0.641187023234, "norm_bp8": -0.641187023234, "prev_norm_bp8": -0.468863506247, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "DOGE", "raw_bp": 0.24376430683, "norm_bp8": 0.24376430683, "prev_norm_bp8": 0.9597423615480001, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "DOT", "raw_bp": -1.6344201875159998, "norm_bp8": -1.6344201875159998, "prev_norm_bp8": -0.858105139699, "fresh": true, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "ETH", "raw_bp": 0.19347615855, "norm_bp8": 0.19347615855, "prev_norm_bp8": 0.320000713352, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "NEAR", "raw_bp": 0.534731781887, "norm_bp8": 0.534731781887, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "PEPE", "raw_bp": 0.459403133746, "norm_bp8": 0.459403133746, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "SOL", "raw_bp": 0.056010806251999994, "norm_bp8": 0.056010806251999994, "prev_norm_bp8": 0.791099313814, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "SUI", "raw_bp": 0.905871715481, "norm_bp8": 0.905871715481, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "UNI", "raw_bp": 0.938952540422, "norm_bp8": 0.938952540422, "prev_norm_bp8": 0.379304716547, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "XRP", "raw_bp": 0.029224170374, "norm_bp8": 0.029224170374, "prev_norm_bp8": 0.300141939858, "fresh": false, "chronic": false}
+{"ts": 1797868800000, "fundingTime": 1797868800000, "sym": "ZEC", "raw_bp": -0.051461708815, "norm_bp8": -0.051461708815, "prev_norm_bp8": -1.1458012130450002, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "ADA", "raw_bp": -0.964224485514, "norm_bp8": -0.964224485514, "prev_norm_bp8": -0.41777382138299995, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "ALGO", "raw_bp": -1.551092415326, "norm_bp8": -1.551092415326, "prev_norm_bp8": -0.791038793867, "fresh": true, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "AVAX", "raw_bp": 0.0052702057779999995, "norm_bp8": 0.0052702057779999995, "prev_norm_bp8": 0.580529576518, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "BCH", "raw_bp": -0.39364140001700004, "norm_bp8": -0.39364140001700004, "prev_norm_bp8": -0.641187023234, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "DOGE", "raw_bp": -0.130120371309, "norm_bp8": -0.130120371309, "prev_norm_bp8": 0.24376430683, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "DOT", "raw_bp": -0.42212333980500005, "norm_bp8": -0.42212333980500005, "prev_norm_bp8": -1.6344201875159998, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "ETH", "raw_bp": 0.333437978967, "norm_bp8": 0.333437978967, "prev_norm_bp8": 0.19347615855, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "NEAR", "raw_bp": 0.069716630368, "norm_bp8": 0.069716630368, "prev_norm_bp8": 0.534731781887, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "PEPE", "raw_bp": 0.417406032989, "norm_bp8": 0.417406032989, "prev_norm_bp8": 0.459403133746, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "SOL", "raw_bp": 0.521895037598, "norm_bp8": 0.521895037598, "prev_norm_bp8": 0.056010806251999994, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "SUI", "raw_bp": 0.404328065098, "norm_bp8": 0.404328065098, "prev_norm_bp8": 0.905871715481, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "TAO", "raw_bp": 0.8598772605439999, "norm_bp8": 0.8598772605439999, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "UNI", "raw_bp": 0.671626992043, "norm_bp8": 0.671626992043, "prev_norm_bp8": 0.938952540422, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "XRP", "raw_bp": 0.06906347905799999, "norm_bp8": 0.06906347905799999, "prev_norm_bp8": 0.029224170374, "fresh": false, "chronic": false}
+{"ts": 1797897600000, "fundingTime": 1797897600000, "sym": "ZEC", "raw_bp": -0.5101591275390001, "norm_bp8": -0.5101591275390001, "prev_norm_bp8": -0.051461708815, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "ADA", "raw_bp": 0.359567735761, "norm_bp8": 0.359567735761, "prev_norm_bp8": -0.964224485514, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "ALGO", "raw_bp": -0.5968893055, "norm_bp8": -0.5968893055, "prev_norm_bp8": -1.551092415326, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "AVAX", "raw_bp": -0.10688889718599999, "norm_bp8": -0.10688889718599999, "prev_norm_bp8": 0.0052702057779999995, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "BCH", "raw_bp": -1.172806921304, "norm_bp8": -1.172806921304, "prev_norm_bp8": -0.39364140001700004, "fresh": true, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "DOGE", "raw_bp": 0.053802137875, "norm_bp8": 0.053802137875, "prev_norm_bp8": -0.130120371309, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "DOT", "raw_bp": -1.3209721427660002, "norm_bp8": -1.3209721427660002, "prev_norm_bp8": -0.42212333980500005, "fresh": true, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "ETH", "raw_bp": 0.293673618982, "norm_bp8": 0.293673618982, "prev_norm_bp8": 0.333437978967, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "NEAR", "raw_bp": 0.766766830199, "norm_bp8": 0.766766830199, "prev_norm_bp8": 0.069716630368, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "PEPE", "raw_bp": 0.800600141069, "norm_bp8": 0.800600141069, "prev_norm_bp8": 0.417406032989, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "SOL", "raw_bp": 0.850076576075, "norm_bp8": 0.850076576075, "prev_norm_bp8": 0.521895037598, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "SUI", "raw_bp": 0.07300093726199999, "norm_bp8": 0.07300093726199999, "prev_norm_bp8": 0.404328065098, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "TAO", "raw_bp": -0.154974731176, "norm_bp8": -0.154974731176, "prev_norm_bp8": 0.8598772605439999, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.671626992043, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "XRP", "raw_bp": 0.12424960255, "norm_bp8": 0.12424960255, "prev_norm_bp8": 0.06906347905799999, "fresh": false, "chronic": false}
+{"ts": 1797926400000, "fundingTime": 1797926400000, "sym": "ZEC", "raw_bp": -3.640861610788, "norm_bp8": -3.640861610788, "prev_norm_bp8": -0.5101591275390001, "fresh": true, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "ADA", "raw_bp": -0.7800253202519999, "norm_bp8": -0.7800253202519999, "prev_norm_bp8": 0.359567735761, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "ALGO", "raw_bp": 0.044085376567000005, "norm_bp8": 0.044085376567000005, "prev_norm_bp8": -0.5968893055, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "AVAX", "raw_bp": 0.163055536166, "norm_bp8": 0.163055536166, "prev_norm_bp8": -0.10688889718599999, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "BCH", "raw_bp": -0.124336020219, "norm_bp8": -0.124336020219, "prev_norm_bp8": -1.172806921304, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "DOGE", "raw_bp": 0.528568559509, "norm_bp8": 0.528568559509, "prev_norm_bp8": 0.053802137875, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "DOT", "raw_bp": -0.676042054606, "norm_bp8": -0.676042054606, "prev_norm_bp8": -1.3209721427660002, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "ETH", "raw_bp": 0.058084444373, "norm_bp8": 0.058084444373, "prev_norm_bp8": 0.293673618982, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "NEAR", "raw_bp": 0.514790549813, "norm_bp8": 0.514790549813, "prev_norm_bp8": 0.766766830199, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "PEPE", "raw_bp": -0.421835878645, "norm_bp8": -0.421835878645, "prev_norm_bp8": 0.800600141069, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "SOL", "raw_bp": 0.19632533063899998, "norm_bp8": 0.19632533063899998, "prev_norm_bp8": 0.850076576075, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "SUI", "raw_bp": 0.082125072578, "norm_bp8": 0.082125072578, "prev_norm_bp8": 0.07300093726199999, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.154974731176, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "UNI", "raw_bp": 0.7806390290230001, "norm_bp8": 0.7806390290230001, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "XRP", "raw_bp": 0.09957190062499999, "norm_bp8": 0.09957190062499999, "prev_norm_bp8": 0.12424960255, "fresh": false, "chronic": false}
+{"ts": 1797955200000, "fundingTime": 1797955200000, "sym": "ZEC", "raw_bp": -0.547797643753, "norm_bp8": -0.547797643753, "prev_norm_bp8": -3.640861610788, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.7800253202519999, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.044085376567000005, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "AVAX", "raw_bp": 0.567994029205, "norm_bp8": 0.567994029205, "prev_norm_bp8": 0.163055536166, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "BCH", "raw_bp": 0.752686295969, "norm_bp8": 0.752686295969, "prev_norm_bp8": -0.124336020219, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.528568559509, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "DOT", "raw_bp": 0.60004866487, "norm_bp8": 0.60004866487, "prev_norm_bp8": -0.676042054606, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "ETH", "raw_bp": 0.8909821776769999, "norm_bp8": 0.8909821776769999, "prev_norm_bp8": 0.058084444373, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.514790549813, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "PEPE", "raw_bp": 0.8865941529979999, "norm_bp8": 0.8865941529979999, "prev_norm_bp8": -0.421835878645, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.19632533063899998, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.082125072578, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "UNI", "raw_bp": 0.874554111152, "norm_bp8": 0.874554111152, "prev_norm_bp8": 0.7806390290230001, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.09957190062499999, "fresh": false, "chronic": false}
+{"ts": 1797984000000, "fundingTime": 1797984000000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.547797643753, "fresh": false, "chronic": false}
+{"ts": 1797998400000, "fundingTime": 1797998400000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": -0.6611437064619999, "fresh": false, "chronic": false}
+{"ts": 1797998400000, "fundingTime": 1797998400000, "sym": "VVV", "raw_bp": 1.6303919286369999, "norm_bp8": 3.2607838572739998, "prev_norm_bp8": 1.4173649030770001, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "ADA", "raw_bp": -0.43524146955599996, "norm_bp8": -0.43524146955599996, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "AVAX", "raw_bp": -0.39700877390100003, "norm_bp8": -0.39700877390100003, "prev_norm_bp8": 0.567994029205, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "BCH", "raw_bp": -0.818846518788, "norm_bp8": -0.818846518788, "prev_norm_bp8": 0.752686295969, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "DOGE", "raw_bp": 0.450709218574, "norm_bp8": 0.450709218574, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "DOT", "raw_bp": 0.06539377825199999, "norm_bp8": 0.06539377825199999, "prev_norm_bp8": 0.60004866487, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "ETH", "raw_bp": 0.311477186683, "norm_bp8": 0.311477186683, "prev_norm_bp8": 0.8909821776769999, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "LINK", "raw_bp": 0.555248012902, "norm_bp8": 0.555248012902, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "PEPE", "raw_bp": -2.133759687619, "norm_bp8": -2.133759687619, "prev_norm_bp8": 0.8865941529979999, "fresh": true, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "SOL", "raw_bp": 0.921621081233, "norm_bp8": 0.921621081233, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "STRK", "raw_bp": 0.153738335142, "norm_bp8": 0.307476670284, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "SUI", "raw_bp": -0.135093784884, "norm_bp8": -0.135093784884, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "TAO", "raw_bp": -2.072815564985, "norm_bp8": -2.072815564985, "prev_norm_bp8": 1.0, "fresh": true, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "UNI", "raw_bp": -0.045202441653999996, "norm_bp8": -0.045202441653999996, "prev_norm_bp8": 0.874554111152, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "VVV", "raw_bp": 0.613637713268, "norm_bp8": 1.227275426536, "prev_norm_bp8": 3.2607838572739998, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798012800000, "fundingTime": 1798012800000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798027200000, "fundingTime": 1798027200000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 0.307476670284, "fresh": false, "chronic": false}
+{"ts": 1798027200000, "fundingTime": 1798027200000, "sym": "VVV", "raw_bp": 1.265258979101, "norm_bp8": 2.530517958202, "prev_norm_bp8": 1.227275426536, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.43524146955599996, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "AVAX", "raw_bp": 0.374253211506, "norm_bp8": 0.374253211506, "prev_norm_bp8": -0.39700877390100003, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "BCH", "raw_bp": 0.28266096538700003, "norm_bp8": 0.28266096538700003, "prev_norm_bp8": -0.818846518788, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "DOGE", "raw_bp": 0.988704899714, "norm_bp8": 0.988704899714, "prev_norm_bp8": 0.450709218574, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "DOT", "raw_bp": 0.45055304863400003, "norm_bp8": 0.45055304863400003, "prev_norm_bp8": 0.06539377825199999, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "ETH", "raw_bp": 0.391440926201, "norm_bp8": 0.391440926201, "prev_norm_bp8": 0.311477186683, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.555248012902, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "PEPE", "raw_bp": -1.2926922216589998, "norm_bp8": -1.2926922216589998, "prev_norm_bp8": -2.133759687619, "fresh": false, "chronic": true}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "SOL", "raw_bp": 0.471344004071, "norm_bp8": 0.471344004071, "prev_norm_bp8": 0.921621081233, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "SUI", "raw_bp": -0.456115100874, "norm_bp8": -0.456115100874, "prev_norm_bp8": -0.135093784884, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "TAO", "raw_bp": 0.310582863788, "norm_bp8": 0.310582863788, "prev_norm_bp8": -2.072815564985, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "UNI", "raw_bp": 0.078142913588, "norm_bp8": 0.078142913588, "prev_norm_bp8": -0.045202441653999996, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "VVV", "raw_bp": 2.293568530419, "norm_bp8": 4.587137060838, "prev_norm_bp8": 2.530517958202, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798041600000, "fundingTime": 1798041600000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798056000000, "fundingTime": 1798056000000, "sym": "STRK", "raw_bp": 0.487178914065, "norm_bp8": 0.97435782813, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798056000000, "fundingTime": 1798056000000, "sym": "VVV", "raw_bp": 3.298343980973, "norm_bp8": 6.596687961946, "prev_norm_bp8": 4.587137060838, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.374253211506, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "BCH", "raw_bp": 0.6747838615839999, "norm_bp8": 0.6747838615839999, "prev_norm_bp8": 0.28266096538700003, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "DOGE", "raw_bp": 0.701324872939, "norm_bp8": 0.701324872939, "prev_norm_bp8": 0.988704899714, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "DOT", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.45055304863400003, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "ETH", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.391440926201, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "PEPE", "raw_bp": -1.019506860969, "norm_bp8": -1.019506860969, "prev_norm_bp8": -1.2926922216589998, "fresh": false, "chronic": true}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.471344004071, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 0.97435782813, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "SUI", "raw_bp": 0.542425303569, "norm_bp8": 0.542425303569, "prev_norm_bp8": -0.456115100874, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.310582863788, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.078142913588, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "VVV", "raw_bp": 0.568586070681, "norm_bp8": 1.137172141362, "prev_norm_bp8": 6.596687961946, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798070400000, "fundingTime": 1798070400000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798084800000, "fundingTime": 1798084800000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798084800000, "fundingTime": 1798084800000, "sym": "VVV", "raw_bp": -0.758367241333, "norm_bp8": -1.516734482666, "prev_norm_bp8": 1.137172141362, "fresh": true, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "ALGO", "raw_bp": 0.08222929669699999, "norm_bp8": 0.08222929669699999, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "BCH", "raw_bp": -0.590722053532, "norm_bp8": -0.590722053532, "prev_norm_bp8": 0.6747838615839999, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "DOGE", "raw_bp": 0.816103908357, "norm_bp8": 0.816103908357, "prev_norm_bp8": 0.701324872939, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "DOT", "raw_bp": 0.733985569852, "norm_bp8": 0.733985569852, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "ETH", "raw_bp": 0.719159055292, "norm_bp8": 0.719159055292, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "LINK", "raw_bp": 0.756352039869, "norm_bp8": 0.756352039869, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "PEPE", "raw_bp": -0.804137468386, "norm_bp8": -0.804137468386, "prev_norm_bp8": -1.019506860969, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "SOL", "raw_bp": 0.8663575522989999, "norm_bp8": 0.8663575522989999, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "SUI", "raw_bp": 0.830458399017, "norm_bp8": 0.830458399017, "prev_norm_bp8": 0.542425303569, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "TAO", "raw_bp": -1.542143476594, "norm_bp8": -1.542143476594, "prev_norm_bp8": 1.0, "fresh": true, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "VVV", "raw_bp": -0.860722045837, "norm_bp8": -1.721444091674, "prev_norm_bp8": -1.516734482666, "fresh": false, "chronic": true}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798099200000, "fundingTime": 1798099200000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798113600000, "fundingTime": 1798113600000, "sym": "STRK", "raw_bp": 0.113684220781, "norm_bp8": 0.227368441562, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798113600000, "fundingTime": 1798113600000, "sym": "VVV", "raw_bp": -1.268482541315, "norm_bp8": -2.53696508263, "prev_norm_bp8": -1.721444091674, "fresh": false, "chronic": true}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "ALGO", "raw_bp": -0.261263323625, "norm_bp8": -0.261263323625, "prev_norm_bp8": 0.08222929669699999, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "BCH", "raw_bp": 0.7080678692110001, "norm_bp8": 0.7080678692110001, "prev_norm_bp8": -0.590722053532, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.816103908357, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "DOT", "raw_bp": 0.341498326072, "norm_bp8": 0.341498326072, "prev_norm_bp8": 0.733985569852, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "ETH", "raw_bp": 0.7428275297, "norm_bp8": 0.7428275297, "prev_norm_bp8": 0.719159055292, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "LINK", "raw_bp": 0.685764180625, "norm_bp8": 0.685764180625, "prev_norm_bp8": 0.756352039869, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "PEPE", "raw_bp": -2.689167399254, "norm_bp8": -2.689167399254, "prev_norm_bp8": -0.804137468386, "fresh": true, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "SOL", "raw_bp": 0.6041618839890001, "norm_bp8": 0.6041618839890001, "prev_norm_bp8": 0.8663575522989999, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "STRK", "raw_bp": -1.6784379872189998, "norm_bp8": -3.3568759744379997, "prev_norm_bp8": 0.227368441562, "fresh": true, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "SUI", "raw_bp": 0.8151080648569999, "norm_bp8": 0.8151080648569999, "prev_norm_bp8": 0.830458399017, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "TAO", "raw_bp": -2.37711273509, "norm_bp8": -2.37711273509, "prev_norm_bp8": -1.542143476594, "fresh": false, "chronic": true}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "VVV", "raw_bp": -0.094753358968, "norm_bp8": -0.189506717936, "prev_norm_bp8": -2.53696508263, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798128000000, "fundingTime": 1798128000000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798142400000, "fundingTime": 1798142400000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": -3.3568759744379997, "fresh": false, "chronic": false}
+{"ts": 1798142400000, "fundingTime": 1798142400000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": -0.189506717936, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.261263323625, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "AVAX", "raw_bp": 0.9611615568330001, "norm_bp8": 0.9611615568330001, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "BCH", "raw_bp": -0.6703287382490001, "norm_bp8": -0.6703287382490001, "prev_norm_bp8": 0.7080678692110001, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "DOT", "raw_bp": -0.5081640004719999, "norm_bp8": -0.5081640004719999, "prev_norm_bp8": 0.341498326072, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "ETH", "raw_bp": 0.187516280898, "norm_bp8": 0.187516280898, "prev_norm_bp8": 0.7428275297, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "LINK", "raw_bp": 0.603824480868, "norm_bp8": 0.603824480868, "prev_norm_bp8": 0.685764180625, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "LTC", "raw_bp": 0.595716148803, "norm_bp8": 0.595716148803, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "NEAR", "raw_bp": 0.670539999755, "norm_bp8": 0.670539999755, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "PEPE", "raw_bp": -2.32021439477, "norm_bp8": -2.32021439477, "prev_norm_bp8": -2.689167399254, "fresh": false, "chronic": true}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "SOL", "raw_bp": -0.08003563564199999, "norm_bp8": -0.08003563564199999, "prev_norm_bp8": 0.6041618839890001, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "STRK", "raw_bp": -0.454144919872, "norm_bp8": -0.908289839744, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "SUI", "raw_bp": -0.23932849920100002, "norm_bp8": -0.23932849920100002, "prev_norm_bp8": 0.8151080648569999, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "TAO", "raw_bp": 0.17092673917499998, "norm_bp8": 0.17092673917499998, "prev_norm_bp8": -2.37711273509, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798156800000, "fundingTime": 1798156800000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798171200000, "fundingTime": 1798171200000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": -0.908289839744, "fresh": false, "chronic": false}
+{"ts": 1798171200000, "fundingTime": 1798171200000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "ALGO", "raw_bp": 0.34965881380499997, "norm_bp8": 0.34965881380499997, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.9611615568330001, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "BCH", "raw_bp": 0.333971376059, "norm_bp8": 0.333971376059, "prev_norm_bp8": -0.6703287382490001, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "DOT", "raw_bp": 0.014081989054, "norm_bp8": 0.014081989054, "prev_norm_bp8": -0.5081640004719999, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "ETH", "raw_bp": -0.069663758, "norm_bp8": -0.069663758, "prev_norm_bp8": 0.187516280898, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "LINK", "raw_bp": 0.6480689468499999, "norm_bp8": 0.6480689468499999, "prev_norm_bp8": 0.603824480868, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "LTC", "raw_bp": 0.9007878780740001, "norm_bp8": 0.9007878780740001, "prev_norm_bp8": 0.595716148803, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.670539999755, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "PEPE", "raw_bp": -1.454799539662, "norm_bp8": -1.454799539662, "prev_norm_bp8": -2.32021439477, "fresh": false, "chronic": true}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.08003563564199999, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "SUI", "raw_bp": 0.444822371692, "norm_bp8": 0.444822371692, "prev_norm_bp8": -0.23932849920100002, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "TAO", "raw_bp": -0.43598369860900005, "norm_bp8": -0.43598369860900005, "prev_norm_bp8": 0.17092673917499998, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "XRP", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798185600000, "fundingTime": 1798185600000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798200000000, "fundingTime": 1798200000000, "sym": "STRK", "raw_bp": -0.06732387206900001, "norm_bp8": -0.13464774413800001, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798200000000, "fundingTime": 1798200000000, "sym": "VVV", "raw_bp": -0.11006126617, "norm_bp8": -0.22012253234, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "ALGO", "raw_bp": -0.8623264851589999, "norm_bp8": -0.8623264851589999, "prev_norm_bp8": 0.34965881380499997, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "BCH", "raw_bp": -0.38313914060000004, "norm_bp8": -0.38313914060000004, "prev_norm_bp8": 0.333971376059, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "DOT", "raw_bp": 0.875884406665, "norm_bp8": 0.875884406665, "prev_norm_bp8": 0.014081989054, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "ETH", "raw_bp": 0.150032331394, "norm_bp8": 0.150032331394, "prev_norm_bp8": -0.069663758, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "LINK", "raw_bp": 0.8873845225849999, "norm_bp8": 0.8873845225849999, "prev_norm_bp8": 0.6480689468499999, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.9007878780740001, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "PEPE", "raw_bp": -0.281037353752, "norm_bp8": -0.281037353752, "prev_norm_bp8": -1.454799539662, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "SOL", "raw_bp": -0.109366769375, "norm_bp8": -0.109366769375, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "STRK", "raw_bp": 0.047980688868, "norm_bp8": 0.095961377736, "prev_norm_bp8": -0.13464774413800001, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "SUI", "raw_bp": 0.49545482315100003, "norm_bp8": 0.49545482315100003, "prev_norm_bp8": 0.444822371692, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.43598369860900005, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "VVV", "raw_bp": 0.240846568923, "norm_bp8": 0.481693137846, "prev_norm_bp8": -0.22012253234, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "XRP", "raw_bp": 0.9709140604319999, "norm_bp8": 0.9709140604319999, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798214400000, "fundingTime": 1798214400000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798228800000, "fundingTime": 1798228800000, "sym": "STRK", "raw_bp": -1.960186887946, "norm_bp8": -3.920373775892, "prev_norm_bp8": 0.095961377736, "fresh": true, "chronic": false}
+{"ts": 1798228800000, "fundingTime": 1798228800000, "sym": "VVV", "raw_bp": -0.46295373109300003, "norm_bp8": -0.9259074621860001, "prev_norm_bp8": 0.481693137846, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "ALGO", "raw_bp": 0.049939604561, "norm_bp8": 0.049939604561, "prev_norm_bp8": -0.8623264851589999, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "BCH", "raw_bp": -0.81410049824, "norm_bp8": -0.81410049824, "prev_norm_bp8": -0.38313914060000004, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "DOGE", "raw_bp": 0.8170099076239999, "norm_bp8": 0.8170099076239999, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "DOT", "raw_bp": 0.442758938112, "norm_bp8": 0.442758938112, "prev_norm_bp8": 0.875884406665, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "ETH", "raw_bp": -0.060634262157, "norm_bp8": -0.060634262157, "prev_norm_bp8": 0.150032331394, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "LINK", "raw_bp": 0.554275056326, "norm_bp8": 0.554275056326, "prev_norm_bp8": 0.8873845225849999, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "LTC", "raw_bp": 0.8962784739890001, "norm_bp8": 0.8962784739890001, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "NEAR", "raw_bp": -0.46221614360999996, "norm_bp8": -0.46221614360999996, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "PEPE", "raw_bp": -0.925588244503, "norm_bp8": -0.925588244503, "prev_norm_bp8": -0.281037353752, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "SOL", "raw_bp": 0.212818864982, "norm_bp8": 0.212818864982, "prev_norm_bp8": -0.109366769375, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "STRK", "raw_bp": -1.936494714702, "norm_bp8": -3.872989429404, "prev_norm_bp8": -3.920373775892, "fresh": false, "chronic": true}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "SUI", "raw_bp": 0.068376550918, "norm_bp8": 0.068376550918, "prev_norm_bp8": 0.49545482315100003, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "TAO", "raw_bp": -0.503285463272, "norm_bp8": -0.503285463272, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "UNI", "raw_bp": -0.007371885622, "norm_bp8": -0.007371885622, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": -0.9259074621860001, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "XRP", "raw_bp": 0.317993929249, "norm_bp8": 0.317993929249, "prev_norm_bp8": 0.9709140604319999, "fresh": false, "chronic": false}
+{"ts": 1798243200000, "fundingTime": 1798243200000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798257600000, "fundingTime": 1798257600000, "sym": "STRK", "raw_bp": -2.400537267503, "norm_bp8": -4.801074535006, "prev_norm_bp8": -3.872989429404, "fresh": false, "chronic": true}
+{"ts": 1798257600000, "fundingTime": 1798257600000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.049939604561, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "AVAX", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "BCH", "raw_bp": -0.859080361276, "norm_bp8": -0.859080361276, "prev_norm_bp8": -0.81410049824, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "DOGE", "raw_bp": 0.342961636317, "norm_bp8": 0.342961636317, "prev_norm_bp8": 0.8170099076239999, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "DOT", "raw_bp": -1.117633159201, "norm_bp8": -1.117633159201, "prev_norm_bp8": 0.442758938112, "fresh": true, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "ETH", "raw_bp": 0.010025817224, "norm_bp8": 0.010025817224, "prev_norm_bp8": -0.060634262157, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "LINK", "raw_bp": 0.574051179142, "norm_bp8": 0.574051179142, "prev_norm_bp8": 0.554275056326, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "LTC", "raw_bp": 0.655410613339, "norm_bp8": 0.655410613339, "prev_norm_bp8": 0.8962784739890001, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.46221614360999996, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "PEPE", "raw_bp": -0.863026678692, "norm_bp8": -0.863026678692, "prev_norm_bp8": -0.925588244503, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "SOL", "raw_bp": -0.21382191675899997, "norm_bp8": -0.21382191675899997, "prev_norm_bp8": 0.212818864982, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "STRK", "raw_bp": -2.4694360473490002, "norm_bp8": -4.9388720946980005, "prev_norm_bp8": -4.801074535006, "fresh": false, "chronic": true}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "SUI", "raw_bp": -0.230932336982, "norm_bp8": -0.230932336982, "prev_norm_bp8": 0.068376550918, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "TAO", "raw_bp": 0.721112914637, "norm_bp8": 0.721112914637, "prev_norm_bp8": -0.503285463272, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "UNI", "raw_bp": 0.43397651039699997, "norm_bp8": 0.43397651039699997, "prev_norm_bp8": -0.007371885622, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "XRP", "raw_bp": 0.499983837293, "norm_bp8": 0.499983837293, "prev_norm_bp8": 0.317993929249, "fresh": false, "chronic": false}
+{"ts": 1798272000000, "fundingTime": 1798272000000, "sym": "ZEC", "raw_bp": 0.737760161704, "norm_bp8": 0.737760161704, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798286400000, "fundingTime": 1798286400000, "sym": "STRK", "raw_bp": -0.284926411357, "norm_bp8": -0.569852822714, "prev_norm_bp8": -4.9388720946980005, "fresh": false, "chronic": false}
+{"ts": 1798286400000, "fundingTime": 1798286400000, "sym": "VVV", "raw_bp": -0.154145198875, "norm_bp8": -0.30829039775, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "ADA", "raw_bp": -0.760932841054, "norm_bp8": -0.760932841054, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "ALGO", "raw_bp": -0.955127942992, "norm_bp8": -0.955127942992, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "AVAX", "raw_bp": -0.267750529482, "norm_bp8": -0.267750529482, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "BCH", "raw_bp": -0.599593368501, "norm_bp8": -0.599593368501, "prev_norm_bp8": -0.859080361276, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "DOGE", "raw_bp": 0.372464886857, "norm_bp8": 0.372464886857, "prev_norm_bp8": 0.342961636317, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "DOT", "raw_bp": -3.017308778565, "norm_bp8": -3.017308778565, "prev_norm_bp8": -1.117633159201, "fresh": false, "chronic": true}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "ETH", "raw_bp": -0.081984293922, "norm_bp8": -0.081984293922, "prev_norm_bp8": 0.010025817224, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.574051179142, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.655410613339, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "NEAR", "raw_bp": -2.044450110478, "norm_bp8": -2.044450110478, "prev_norm_bp8": 1.0, "fresh": true, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "PEPE", "raw_bp": -3.0507738494370003, "norm_bp8": -3.0507738494370003, "prev_norm_bp8": -0.863026678692, "fresh": true, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "SOL", "raw_bp": -0.7242391729279999, "norm_bp8": -0.7242391729279999, "prev_norm_bp8": -0.21382191675899997, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "STRK", "raw_bp": -1.141108462948, "norm_bp8": -2.282216925896, "prev_norm_bp8": -0.569852822714, "fresh": true, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": -0.230932336982, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "TAO", "raw_bp": 0.723338939809, "norm_bp8": 0.723338939809, "prev_norm_bp8": 0.721112914637, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "UNI", "raw_bp": 0.47271816647299997, "norm_bp8": 0.47271816647299997, "prev_norm_bp8": 0.43397651039699997, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "VVV", "raw_bp": -1.2866851557999999, "norm_bp8": -2.5733703115999997, "prev_norm_bp8": -0.30829039775, "fresh": true, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "XRP", "raw_bp": 0.12219169519, "norm_bp8": 0.12219169519, "prev_norm_bp8": 0.499983837293, "fresh": false, "chronic": false}
+{"ts": 1798300800000, "fundingTime": 1798300800000, "sym": "ZEC", "raw_bp": 0.9713299150879999, "norm_bp8": 0.9713299150879999, "prev_norm_bp8": 0.737760161704, "fresh": false, "chronic": false}
+{"ts": 1798315200000, "fundingTime": 1798315200000, "sym": "STRK", "raw_bp": -1.928751810918, "norm_bp8": -3.857503621836, "prev_norm_bp8": -2.282216925896, "fresh": false, "chronic": true}
+{"ts": 1798315200000, "fundingTime": 1798315200000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "prev_norm_bp8": -2.5733703115999997, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "ADA", "raw_bp": 0.080774451583, "norm_bp8": 0.080774451583, "prev_norm_bp8": -0.760932841054, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "ALGO", "raw_bp": 0.33131213713900004, "norm_bp8": 0.33131213713900004, "prev_norm_bp8": -0.955127942992, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "AVAX", "raw_bp": -0.48057824971799995, "norm_bp8": -0.48057824971799995, "prev_norm_bp8": -0.267750529482, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "BCH", "raw_bp": -0.7005905252479999, "norm_bp8": -0.7005905252479999, "prev_norm_bp8": -0.599593368501, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "DOGE", "raw_bp": 0.022442589022, "norm_bp8": 0.022442589022, "prev_norm_bp8": 0.372464886857, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "DOT", "raw_bp": -2.181603475933, "norm_bp8": -2.181603475933, "prev_norm_bp8": -3.017308778565, "fresh": false, "chronic": true}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "ETH", "raw_bp": -0.00898582056, "norm_bp8": -0.00898582056, "prev_norm_bp8": -0.081984293922, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "LINK", "raw_bp": -0.042212237931, "norm_bp8": -0.042212237931, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "NEAR", "raw_bp": -0.8536235311420001, "norm_bp8": -0.8536235311420001, "prev_norm_bp8": -2.044450110478, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "PEPE", "raw_bp": -3.795845959869, "norm_bp8": -3.795845959869, "prev_norm_bp8": -3.0507738494370003, "fresh": false, "chronic": true}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "SOL", "raw_bp": -0.5962829726659999, "norm_bp8": -0.5962829726659999, "prev_norm_bp8": -0.7242391729279999, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "STRK", "raw_bp": -0.802637115342, "norm_bp8": -1.605274230684, "prev_norm_bp8": -3.857503621836, "fresh": false, "chronic": true}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "SUI", "raw_bp": 0.438705939008, "norm_bp8": 0.438705939008, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.723338939809, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 0.47271816647299997, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "VVV", "raw_bp": -0.067688722395, "norm_bp8": -0.13537744479, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "XRP", "raw_bp": 0.603488960359, "norm_bp8": 0.603488960359, "prev_norm_bp8": 0.12219169519, "fresh": false, "chronic": false}
+{"ts": 1798329600000, "fundingTime": 1798329600000, "sym": "ZEC", "raw_bp": 0.6810790938860001, "norm_bp8": 0.6810790938860001, "prev_norm_bp8": 0.9713299150879999, "fresh": false, "chronic": false}
+{"ts": 1798344000000, "fundingTime": 1798344000000, "sym": "STRK", "raw_bp": -1.015487208998, "norm_bp8": -2.030974417996, "prev_norm_bp8": -1.605274230684, "fresh": false, "chronic": true}
+{"ts": 1798344000000, "fundingTime": 1798344000000, "sym": "VVV", "raw_bp": -0.391994035052, "norm_bp8": -0.783988070104, "prev_norm_bp8": -0.13537744479, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "ADA", "raw_bp": -2.813762206413, "norm_bp8": -2.813762206413, "prev_norm_bp8": 0.080774451583, "fresh": true, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "ALGO", "raw_bp": -0.511512328871, "norm_bp8": -0.511512328871, "prev_norm_bp8": 0.33131213713900004, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "AVAX", "raw_bp": 0.101277162643, "norm_bp8": 0.101277162643, "prev_norm_bp8": -0.48057824971799995, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "BCH", "raw_bp": -0.674092271377, "norm_bp8": -0.674092271377, "prev_norm_bp8": -0.7005905252479999, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "DOGE", "raw_bp": 0.137704409834, "norm_bp8": 0.137704409834, "prev_norm_bp8": 0.022442589022, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "DOT", "raw_bp": -2.3552673431119997, "norm_bp8": -2.3552673431119997, "prev_norm_bp8": -2.181603475933, "fresh": false, "chronic": true}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "ETH", "raw_bp": -0.119654012565, "norm_bp8": -0.119654012565, "prev_norm_bp8": -0.00898582056, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "LINK", "raw_bp": 0.043684927257, "norm_bp8": 0.043684927257, "prev_norm_bp8": -0.042212237931, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "LTC", "raw_bp": -1.3812417534499999, "norm_bp8": -1.3812417534499999, "prev_norm_bp8": 1.0, "fresh": true, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "NEAR", "raw_bp": 0.042670992829000005, "norm_bp8": 0.042670992829000005, "prev_norm_bp8": -0.8536235311420001, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "PEPE", "raw_bp": -3.914785990301, "norm_bp8": -3.914785990301, "prev_norm_bp8": -3.795845959869, "fresh": false, "chronic": true}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "SOL", "raw_bp": -0.07989654720799999, "norm_bp8": -0.07989654720799999, "prev_norm_bp8": -0.5962829726659999, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "STRK", "raw_bp": -1.804027494284, "norm_bp8": -3.608054988568, "prev_norm_bp8": -2.030974417996, "fresh": false, "chronic": true}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "SUI", "raw_bp": -0.642264982325, "norm_bp8": -0.642264982325, "prev_norm_bp8": 0.438705939008, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "UNI", "raw_bp": -0.092411772006, "norm_bp8": -0.092411772006, "prev_norm_bp8": 1.0, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "VVV", "raw_bp": -0.127071442735, "norm_bp8": -0.25414288547, "prev_norm_bp8": -0.783988070104, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "XRP", "raw_bp": 0.522085776883, "norm_bp8": 0.522085776883, "prev_norm_bp8": 0.603488960359, "fresh": false, "chronic": false}
+{"ts": 1798358400000, "fundingTime": 1798358400000, "sym": "ZEC", "raw_bp": -0.056339445344999996, "norm_bp8": -0.056339445344999996, "prev_norm_bp8": 0.6810790938860001, "fresh": false, "chronic": false}
+{"ts": 1798372800000, "fundingTime": 1798372800000, "sym": "STRK", "raw_bp": -0.983503716691, "norm_bp8": -1.967007433382, "prev_norm_bp8": -3.608054988568, "fresh": false, "chronic": true}
+{"ts": 1798372800000, "fundingTime": 1798372800000, "sym": "VVV", "raw_bp": -1.6406406627130001, "norm_bp8": -3.2812813254260003, "prev_norm_bp8": -0.25414288547, "fresh": true, "chronic": false}
+{"ts": 1798387200000, "sym": "ADA", "raw_bp": -1.430070800282, "norm_bp8": -1.430070800282, "fresh": false, "chronic": true, "prev_norm_bp8": -2.813762206413}
+{"ts": 1798387200000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": -0.511512328871}
+{"ts": 1798387200000, "sym": "AVAX", "raw_bp": 0.013730094419, "norm_bp8": 0.013730094419, "fresh": false, "chronic": false, "prev_norm_bp8": 0.101277162643}
+{"ts": 1798387200000, "sym": "BCH", "raw_bp": -0.27873038666600003, "norm_bp8": -0.27873038666600003, "fresh": false, "chronic": false, "prev_norm_bp8": -0.674092271377}
+{"ts": 1798387200000, "sym": "DOGE", "raw_bp": -0.243715694047, "norm_bp8": -0.243715694047, "fresh": false, "chronic": false, "prev_norm_bp8": 0.137704409834}
+{"ts": 1798387200000, "sym": "DOT", "raw_bp": -1.674252887024, "norm_bp8": -1.674252887024, "fresh": false, "chronic": true, "prev_norm_bp8": -2.3552673431119997}
+{"ts": 1798387200000, "sym": "ETH", "raw_bp": 0.019782217177000003, "norm_bp8": 0.019782217177000003, "fresh": false, "chronic": false, "prev_norm_bp8": -0.119654012565}
+{"ts": 1798387200000, "sym": "LINK", "raw_bp": 0.49683487600400006, "norm_bp8": 0.49683487600400006, "fresh": false, "chronic": false, "prev_norm_bp8": 0.043684927257}
+{"ts": 1798387200000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": -1.3812417534499999}
+{"ts": 1798387200000, "sym": "NEAR", "raw_bp": -2.054535903081, "norm_bp8": -2.054535903081, "fresh": true, "chronic": false, "prev_norm_bp8": 0.042670992829000005}
+{"ts": 1798387200000, "sym": "PEPE", "raw_bp": -3.93558418595, "norm_bp8": -3.93558418595, "fresh": false, "chronic": true, "prev_norm_bp8": -3.914785990301}
+{"ts": 1798387200000, "sym": "SOL", "raw_bp": 0.000522913712, "norm_bp8": 0.000522913712, "fresh": false, "chronic": false, "prev_norm_bp8": -0.07989654720799999}
+{"ts": 1798387200000, "fundingTime": 1798387200000, "sym": "STRK", "raw_bp": -2.050330478749, "norm_bp8": -4.100660957498, "prev_norm_bp8": -1.967007433382, "fresh": false, "chronic": true}
+{"ts": 1798387200000, "sym": "SUI", "raw_bp": -0.126640100335, "norm_bp8": -0.126640100335, "fresh": false, "chronic": false, "prev_norm_bp8": -0.642264982325}
+{"ts": 1798387200000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798387200000, "sym": "UNI", "raw_bp": -0.6351507617019999, "norm_bp8": -0.6351507617019999, "fresh": false, "chronic": false, "prev_norm_bp8": -0.092411772006}
+{"ts": 1798387200000, "fundingTime": 1798387200000, "sym": "VVV", "raw_bp": 0.014864371265, "norm_bp8": 0.02972874253, "prev_norm_bp8": -3.2812813254260003, "fresh": false, "chronic": false}
+{"ts": 1798387200000, "sym": "XRP", "raw_bp": -0.029533489104, "norm_bp8": -0.029533489104, "fresh": false, "chronic": false, "prev_norm_bp8": 0.522085776883}
+{"ts": 1798387200000, "sym": "ZEC", "raw_bp": -1.341949400168, "norm_bp8": -1.341949400168, "fresh": true, "chronic": false, "prev_norm_bp8": -0.056339445344999996}
+{"ts": 1798401600000, "sym": "STRK", "raw_bp": -2.273265641283, "norm_bp8": -4.546531282566, "fresh": false, "chronic": true, "prev_norm_bp8": -4.100660957498}
+{"ts": 1798401600000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.02972874253}
+{"ts": 1798416000000, "sym": "ETH", "raw_bp": 0.076020998824, "norm_bp8": 0.076020998824, "fresh": false, "chronic": false, "prev_norm_bp8": 0.019782217177000003}
+{"ts": 1798416000000, "sym": "SOL", "raw_bp": 0.663938703853, "norm_bp8": 0.663938703853, "fresh": false, "chronic": false, "prev_norm_bp8": 0.000522913712}
+{"ts": 1798416000000, "sym": "TAO", "raw_bp": 0.303262895572, "norm_bp8": 0.303262895572, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798416000000, "sym": "NEAR", "raw_bp": 0.058157557988, "norm_bp8": 0.058157557988, "fresh": false, "chronic": false, "prev_norm_bp8": -2.054535903081}
+{"ts": 1798416000000, "sym": "ZEC", "raw_bp": 0.046859809508, "norm_bp8": 0.046859809508, "fresh": false, "chronic": false, "prev_norm_bp8": -1.341949400168}
+{"ts": 1798416000000, "sym": "SUI", "raw_bp": -0.18498343387400001, "norm_bp8": -0.18498343387400001, "fresh": false, "chronic": false, "prev_norm_bp8": -0.126640100335}
+{"ts": 1798416000000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798416000000, "sym": "PEPE", "raw_bp": -2.059058315513, "norm_bp8": -2.059058315513, "fresh": false, "chronic": true, "prev_norm_bp8": -3.93558418595}
+{"ts": 1798416000000, "sym": "ALGO", "raw_bp": 0.364115847519, "norm_bp8": 0.364115847519, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798416000000, "sym": "STRK", "raw_bp": 0.27320885260800004, "norm_bp8": 0.5464177052160001, "fresh": false, "chronic": false, "prev_norm_bp8": -4.546531282566}
+{"ts": 1798416000000, "sym": "DOGE", "raw_bp": 0.078100109466, "norm_bp8": 0.078100109466, "fresh": false, "chronic": false, "prev_norm_bp8": -0.243715694047}
+{"ts": 1798416000000, "sym": "XRP", "raw_bp": -0.12202990006100001, "norm_bp8": -0.12202990006100001, "fresh": false, "chronic": false, "prev_norm_bp8": -0.029533489104}
+{"ts": 1798416000000, "sym": "ADA", "raw_bp": -2.920442958483, "norm_bp8": -2.920442958483, "fresh": false, "chronic": true, "prev_norm_bp8": -1.430070800282}
+{"ts": 1798416000000, "sym": "LINK", "raw_bp": 0.323432360832, "norm_bp8": 0.323432360832, "fresh": false, "chronic": false, "prev_norm_bp8": 0.49683487600400006}
+{"ts": 1798416000000, "sym": "LTC", "raw_bp": 0.574271910001, "norm_bp8": 0.574271910001, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798416000000, "sym": "AVAX", "raw_bp": -0.006787298062, "norm_bp8": -0.006787298062, "fresh": false, "chronic": false, "prev_norm_bp8": 0.013730094419}
+{"ts": 1798416000000, "sym": "UNI", "raw_bp": -0.483822733185, "norm_bp8": -0.483822733185, "fresh": false, "chronic": false, "prev_norm_bp8": -0.6351507617019999}
+{"ts": 1798416000000, "sym": "BCH", "raw_bp": 0.020924213735000002, "norm_bp8": 0.020924213735000002, "fresh": false, "chronic": false, "prev_norm_bp8": -0.27873038666600003}
+{"ts": 1798416000000, "sym": "DOT", "raw_bp": -1.1210876710520001, "norm_bp8": -1.1210876710520001, "fresh": false, "chronic": true, "prev_norm_bp8": -1.674252887024}
+{"ts": 1798430400000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798430400000, "sym": "STRK", "raw_bp": 0.32657488236, "norm_bp8": 0.65314976472, "fresh": false, "chronic": false, "prev_norm_bp8": 0.5464177052160001}
+{"ts": 1798444800000, "sym": "ETH", "raw_bp": 0.506834399073, "norm_bp8": 0.506834399073, "fresh": false, "chronic": false, "prev_norm_bp8": 0.076020998824}
+{"ts": 1798444800000, "sym": "SOL", "raw_bp": -0.203800223619, "norm_bp8": -0.203800223619, "fresh": false, "chronic": false, "prev_norm_bp8": 0.663938703853}
+{"ts": 1798444800000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.303262895572}
+{"ts": 1798444800000, "sym": "NEAR", "raw_bp": -0.803964409456, "norm_bp8": -0.803964409456, "fresh": false, "chronic": false, "prev_norm_bp8": 0.058157557988}
+{"ts": 1798444800000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.046859809508}
+{"ts": 1798444800000, "sym": "SUI", "raw_bp": 0.24920360983, "norm_bp8": 0.24920360983, "fresh": false, "chronic": false, "prev_norm_bp8": -0.18498343387400001}
+{"ts": 1798444800000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798444800000, "sym": "PEPE", "raw_bp": -0.422610463424, "norm_bp8": -0.422610463424, "fresh": false, "chronic": false, "prev_norm_bp8": -2.059058315513}
+{"ts": 1798444800000, "sym": "ALGO", "raw_bp": 0.314357603617, "norm_bp8": 0.314357603617, "fresh": false, "chronic": false, "prev_norm_bp8": 0.364115847519}
+{"ts": 1798444800000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.65314976472}
+{"ts": 1798444800000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.078100109466}
+{"ts": 1798444800000, "sym": "XRP", "raw_bp": 0.40677160229299997, "norm_bp8": 0.40677160229299997, "fresh": false, "chronic": false, "prev_norm_bp8": -0.12202990006100001}
+{"ts": 1798444800000, "sym": "ADA", "raw_bp": -1.441818797258, "norm_bp8": -1.441818797258, "fresh": false, "chronic": true, "prev_norm_bp8": -2.920442958483}
+{"ts": 1798444800000, "sym": "LINK", "raw_bp": 0.33746194968300003, "norm_bp8": 0.33746194968300003, "fresh": false, "chronic": false, "prev_norm_bp8": 0.323432360832}
+{"ts": 1798444800000, "sym": "LTC", "raw_bp": 0.695585147801, "norm_bp8": 0.695585147801, "fresh": false, "chronic": false, "prev_norm_bp8": 0.574271910001}
+{"ts": 1798444800000, "sym": "AVAX", "raw_bp": -0.46630316336000005, "norm_bp8": -0.46630316336000005, "fresh": false, "chronic": false, "prev_norm_bp8": -0.006787298062}
+{"ts": 1798444800000, "sym": "UNI", "raw_bp": -0.39153870672700003, "norm_bp8": -0.39153870672700003, "fresh": false, "chronic": false, "prev_norm_bp8": -0.483822733185}
+{"ts": 1798444800000, "sym": "BCH", "raw_bp": -0.982604245788, "norm_bp8": -0.982604245788, "fresh": false, "chronic": false, "prev_norm_bp8": 0.020924213735000002}
+{"ts": 1798444800000, "sym": "DOT", "raw_bp": -1.6862162790150002, "norm_bp8": -1.6862162790150002, "fresh": false, "chronic": true, "prev_norm_bp8": -1.1210876710520001}
+{"ts": 1798459200000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798459200000, "sym": "STRK", "raw_bp": -0.226847328401, "norm_bp8": -0.453694656802, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798473600000, "sym": "ETH", "raw_bp": 0.22966114133100002, "norm_bp8": 0.22966114133100002, "fresh": false, "chronic": false, "prev_norm_bp8": 0.506834399073}
+{"ts": 1798473600000, "sym": "SOL", "raw_bp": -0.422369896301, "norm_bp8": -0.422369896301, "fresh": false, "chronic": false, "prev_norm_bp8": -0.203800223619}
+{"ts": 1798473600000, "sym": "TAO", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798473600000, "sym": "NEAR", "raw_bp": 0.8874326508329999, "norm_bp8": 0.8874326508329999, "fresh": false, "chronic": false, "prev_norm_bp8": -0.803964409456}
+{"ts": 1798473600000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798473600000, "sym": "SUI", "raw_bp": -0.555195479666, "norm_bp8": -0.555195479666, "fresh": false, "chronic": false, "prev_norm_bp8": 0.24920360983}
+{"ts": 1798473600000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798473600000, "sym": "PEPE", "raw_bp": -1.2561768035729999, "norm_bp8": -1.2561768035729999, "fresh": true, "chronic": false, "prev_norm_bp8": -0.422610463424}
+{"ts": 1798473600000, "sym": "ALGO", "raw_bp": -0.336437423233, "norm_bp8": -0.336437423233, "fresh": false, "chronic": false, "prev_norm_bp8": 0.314357603617}
+{"ts": 1798473600000, "sym": "STRK", "raw_bp": -1.9188917974839999, "norm_bp8": -3.8377835949679997, "fresh": true, "chronic": false, "prev_norm_bp8": -0.453694656802}
+{"ts": 1798473600000, "sym": "DOGE", "raw_bp": 0.45197583909499994, "norm_bp8": 0.45197583909499994, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798473600000, "sym": "XRP", "raw_bp": 0.029566988882, "norm_bp8": 0.029566988882, "fresh": false, "chronic": false, "prev_norm_bp8": 0.40677160229299997}
+{"ts": 1798473600000, "sym": "ADA", "raw_bp": 0.456864953253, "norm_bp8": 0.456864953253, "fresh": false, "chronic": false, "prev_norm_bp8": -1.441818797258}
+{"ts": 1798473600000, "sym": "LINK", "raw_bp": -0.045638089741999996, "norm_bp8": -0.045638089741999996, "fresh": false, "chronic": false, "prev_norm_bp8": 0.33746194968300003}
+{"ts": 1798473600000, "sym": "LTC", "raw_bp": 0.930081176896, "norm_bp8": 0.930081176896, "fresh": false, "chronic": false, "prev_norm_bp8": 0.695585147801}
+{"ts": 1798473600000, "sym": "AVAX", "raw_bp": -0.984000060104, "norm_bp8": -0.984000060104, "fresh": false, "chronic": false, "prev_norm_bp8": -0.46630316336000005}
+{"ts": 1798473600000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": -0.39153870672700003}
+{"ts": 1798473600000, "sym": "BCH", "raw_bp": 0.23675467976200001, "norm_bp8": 0.23675467976200001, "fresh": false, "chronic": false, "prev_norm_bp8": -0.982604245788}
+{"ts": 1798473600000, "sym": "DOT", "raw_bp": -2.596009510929, "norm_bp8": -2.596009510929, "fresh": false, "chronic": true, "prev_norm_bp8": -1.6862162790150002}
+{"ts": 1798488000000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798488000000, "sym": "STRK", "raw_bp": -0.566024680435, "norm_bp8": -1.13204936087, "fresh": false, "chronic": true, "prev_norm_bp8": -3.8377835949679997}
+{"ts": 1798502400000, "sym": "ETH", "raw_bp": -0.13175425226, "norm_bp8": -0.13175425226, "fresh": false, "chronic": false, "prev_norm_bp8": 0.22966114133100002}
+{"ts": 1798502400000, "sym": "SOL", "raw_bp": 0.200405317545, "norm_bp8": 0.200405317545, "fresh": false, "chronic": false, "prev_norm_bp8": -0.422369896301}
+{"ts": 1798502400000, "sym": "TAO", "raw_bp": -1.4796582486779999, "norm_bp8": -1.4796582486779999, "fresh": true, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798502400000, "sym": "NEAR", "raw_bp": 0.691787654915, "norm_bp8": 0.691787654915, "fresh": false, "chronic": false, "prev_norm_bp8": 0.8874326508329999}
+{"ts": 1798502400000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798502400000, "sym": "SUI", "raw_bp": 0.198596865447, "norm_bp8": 0.198596865447, "fresh": false, "chronic": false, "prev_norm_bp8": -0.555195479666}
+{"ts": 1798502400000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798502400000, "sym": "PEPE", "raw_bp": -1.877721338802, "norm_bp8": -1.877721338802, "fresh": false, "chronic": true, "prev_norm_bp8": -1.2561768035729999}
+{"ts": 1798502400000, "sym": "ALGO", "raw_bp": 0.300165598075, "norm_bp8": 0.300165598075, "fresh": false, "chronic": false, "prev_norm_bp8": -0.336437423233}
+{"ts": 1798502400000, "sym": "STRK", "raw_bp": -1.9282313324109999, "norm_bp8": -3.8564626648219997, "fresh": false, "chronic": true, "prev_norm_bp8": -1.13204936087}
+{"ts": 1798502400000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.45197583909499994}
+{"ts": 1798502400000, "sym": "XRP", "raw_bp": -0.17436511560999998, "norm_bp8": -0.17436511560999998, "fresh": false, "chronic": false, "prev_norm_bp8": 0.029566988882}
+{"ts": 1798502400000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.456864953253}
+{"ts": 1798502400000, "sym": "LINK", "raw_bp": 0.717808288043, "norm_bp8": 0.717808288043, "fresh": false, "chronic": false, "prev_norm_bp8": -0.045638089741999996}
+{"ts": 1798502400000, "sym": "LTC", "raw_bp": -0.269033778411, "norm_bp8": -0.269033778411, "fresh": false, "chronic": false, "prev_norm_bp8": 0.930081176896}
+{"ts": 1798502400000, "sym": "AVAX", "raw_bp": -0.223574913552, "norm_bp8": -0.223574913552, "fresh": false, "chronic": false, "prev_norm_bp8": -0.984000060104}
+{"ts": 1798502400000, "sym": "UNI", "raw_bp": 0.597718164467, "norm_bp8": 0.597718164467, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798502400000, "sym": "BCH", "raw_bp": 0.540360767105, "norm_bp8": 0.540360767105, "fresh": false, "chronic": false, "prev_norm_bp8": 0.23675467976200001}
+{"ts": 1798502400000, "sym": "DOT", "raw_bp": -1.2362379350430002, "norm_bp8": -1.2362379350430002, "fresh": false, "chronic": true, "prev_norm_bp8": -2.596009510929}
+{"ts": 1798516800000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798516800000, "sym": "STRK", "raw_bp": -4.4823369091170004, "norm_bp8": -8.964673818234001, "fresh": false, "chronic": true, "prev_norm_bp8": -3.8564626648219997}
+{"ts": 1798531200000, "sym": "ETH", "raw_bp": 0.057085918934, "norm_bp8": 0.057085918934, "fresh": false, "chronic": false, "prev_norm_bp8": -0.13175425226}
+{"ts": 1798531200000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.200405317545}
+{"ts": 1798531200000, "sym": "TAO", "raw_bp": -0.25918073267499997, "norm_bp8": -0.25918073267499997, "fresh": false, "chronic": false, "prev_norm_bp8": -1.4796582486779999}
+{"ts": 1798531200000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.691787654915}
+{"ts": 1798531200000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798531200000, "sym": "SUI", "raw_bp": 0.404960724053, "norm_bp8": 0.404960724053, "fresh": false, "chronic": false, "prev_norm_bp8": 0.198596865447}
+{"ts": 1798531200000, "sym": "VVV", "raw_bp": -0.614890209904, "norm_bp8": -1.229780419808, "fresh": true, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798531200000, "sym": "PEPE", "raw_bp": -2.008551716228, "norm_bp8": -2.008551716228, "fresh": false, "chronic": true, "prev_norm_bp8": -1.877721338802}
+{"ts": 1798531200000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.300165598075}
+{"ts": 1798531200000, "sym": "STRK", "raw_bp": -1.218879304688, "norm_bp8": -2.437758609376, "fresh": false, "chronic": true, "prev_norm_bp8": -8.964673818234001}
+{"ts": 1798531200000, "sym": "DOGE", "raw_bp": 0.7351211151770001, "norm_bp8": 0.7351211151770001, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798531200000, "sym": "XRP", "raw_bp": -0.124032725565, "norm_bp8": -0.124032725565, "fresh": false, "chronic": false, "prev_norm_bp8": -0.17436511560999998}
+{"ts": 1798531200000, "sym": "ADA", "raw_bp": 0.37766685483499995, "norm_bp8": 0.37766685483499995, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798531200000, "sym": "LINK", "raw_bp": 0.7532126045069999, "norm_bp8": 0.7532126045069999, "fresh": false, "chronic": false, "prev_norm_bp8": 0.717808288043}
+{"ts": 1798531200000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": -0.269033778411}
+{"ts": 1798531200000, "sym": "AVAX", "raw_bp": -0.148182723709, "norm_bp8": -0.148182723709, "fresh": false, "chronic": false, "prev_norm_bp8": -0.223574913552}
+{"ts": 1798531200000, "sym": "UNI", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.597718164467}
+{"ts": 1798531200000, "sym": "BCH", "raw_bp": 0.010256829112000002, "norm_bp8": 0.010256829112000002, "fresh": false, "chronic": false, "prev_norm_bp8": 0.540360767105}
+{"ts": 1798531200000, "sym": "DOT", "raw_bp": -2.604903745648, "norm_bp8": -2.604903745648, "fresh": false, "chronic": true, "prev_norm_bp8": -1.2362379350430002}
+{"ts": 1798545600000, "sym": "VVV", "raw_bp": 0.037939457838, "norm_bp8": 0.075878915676, "fresh": false, "chronic": false, "prev_norm_bp8": -1.229780419808}
+{"ts": 1798545600000, "sym": "STRK", "raw_bp": -0.264237161439, "norm_bp8": -0.528474322878, "fresh": false, "chronic": false, "prev_norm_bp8": -2.437758609376}
+{"ts": 1798560000000, "sym": "ETH", "raw_bp": 0.419521230918, "norm_bp8": 0.419521230918, "fresh": false, "chronic": false, "prev_norm_bp8": 0.057085918934}
+{"ts": 1798560000000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798560000000, "sym": "TAO", "raw_bp": -0.8842232183200001, "norm_bp8": -0.8842232183200001, "fresh": false, "chronic": false, "prev_norm_bp8": -0.25918073267499997}
+{"ts": 1798560000000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798560000000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798560000000, "sym": "SUI", "raw_bp": 0.586539076963, "norm_bp8": 0.586539076963, "fresh": false, "chronic": false, "prev_norm_bp8": 0.404960724053}
+{"ts": 1798560000000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.075878915676}
+{"ts": 1798560000000, "sym": "PEPE", "raw_bp": 0.028615348085, "norm_bp8": 0.028615348085, "fresh": false, "chronic": false, "prev_norm_bp8": -2.008551716228}
+{"ts": 1798560000000, "sym": "ALGO", "raw_bp": 0.507256640971, "norm_bp8": 0.507256640971, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798560000000, "sym": "STRK", "raw_bp": -3.870961572613, "norm_bp8": -7.741923145226, "fresh": true, "chronic": false, "prev_norm_bp8": -0.528474322878}
+{"ts": 1798560000000, "sym": "DOGE", "raw_bp": 0.9356628253629999, "norm_bp8": 0.9356628253629999, "fresh": false, "chronic": false, "prev_norm_bp8": 0.7351211151770001}
+{"ts": 1798560000000, "sym": "XRP", "raw_bp": 0.23470602675600002, "norm_bp8": 0.23470602675600002, "fresh": false, "chronic": false, "prev_norm_bp8": -0.124032725565}
+{"ts": 1798560000000, "sym": "ADA", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.37766685483499995}
+{"ts": 1798560000000, "sym": "LINK", "raw_bp": -0.260901074622, "norm_bp8": -0.260901074622, "fresh": false, "chronic": false, "prev_norm_bp8": 0.7532126045069999}
+{"ts": 1798560000000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798560000000, "sym": "AVAX", "raw_bp": 0.884522861374, "norm_bp8": 0.884522861374, "fresh": false, "chronic": false, "prev_norm_bp8": -0.148182723709}
+{"ts": 1798560000000, "sym": "UNI", "raw_bp": -0.154928715537, "norm_bp8": -0.154928715537, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798560000000, "sym": "BCH", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.010256829112000002}
+{"ts": 1798560000000, "sym": "DOT", "raw_bp": -0.643897344169, "norm_bp8": -0.643897344169, "fresh": false, "chronic": false, "prev_norm_bp8": -2.604903745648}
+{"ts": 1798574400000, "sym": "VVV", "raw_bp": 0.20239177417, "norm_bp8": 0.40478354834, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798574400000, "sym": "STRK", "raw_bp": -1.015415241568, "norm_bp8": -2.030830483136, "fresh": false, "chronic": true, "prev_norm_bp8": -7.741923145226}
+{"ts": 1798588800000, "sym": "ETH", "raw_bp": 0.640709876064, "norm_bp8": 0.640709876064, "fresh": false, "chronic": false, "prev_norm_bp8": 0.419521230918}
+{"ts": 1798588800000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798588800000, "sym": "TAO", "raw_bp": 0.137277320339, "norm_bp8": 0.137277320339, "fresh": false, "chronic": false, "prev_norm_bp8": -0.8842232183200001}
+{"ts": 1798588800000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798588800000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798588800000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.586539076963}
+{"ts": 1798588800000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.40478354834}
+{"ts": 1798588800000, "sym": "PEPE", "raw_bp": -0.022078766785000002, "norm_bp8": -0.022078766785000002, "fresh": false, "chronic": false, "prev_norm_bp8": 0.028615348085}
+{"ts": 1798588800000, "sym": "ALGO", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.507256640971}
+{"ts": 1798588800000, "sym": "STRK", "raw_bp": 0.32925266822399996, "norm_bp8": 0.6585053364479999, "fresh": false, "chronic": false, "prev_norm_bp8": -2.030830483136}
+{"ts": 1798588800000, "sym": "DOGE", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.9356628253629999}
+{"ts": 1798588800000, "sym": "XRP", "raw_bp": 0.345876389324, "norm_bp8": 0.345876389324, "fresh": false, "chronic": false, "prev_norm_bp8": 0.23470602675600002}
+{"ts": 1798588800000, "sym": "ADA", "raw_bp": -2.662759209963, "norm_bp8": -2.662759209963, "fresh": true, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798588800000, "sym": "LINK", "raw_bp": 0.6396910902409999, "norm_bp8": 0.6396910902409999, "fresh": false, "chronic": false, "prev_norm_bp8": -0.260901074622}
+{"ts": 1798588800000, "sym": "LTC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798588800000, "sym": "AVAX", "raw_bp": 0.065319166233, "norm_bp8": 0.065319166233, "fresh": false, "chronic": false, "prev_norm_bp8": 0.884522861374}
+{"ts": 1798588800000, "sym": "UNI", "raw_bp": -0.008652279766, "norm_bp8": -0.008652279766, "fresh": false, "chronic": false, "prev_norm_bp8": -0.154928715537}
+{"ts": 1798588800000, "sym": "BCH", "raw_bp": 0.39402562991699996, "norm_bp8": 0.39402562991699996, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798588800000, "sym": "DOT", "raw_bp": -1.227473423314, "norm_bp8": -1.227473423314, "fresh": true, "chronic": false, "prev_norm_bp8": -0.643897344169}
+{"ts": 1798603200000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798603200000, "sym": "STRK", "raw_bp": -0.342850012405, "norm_bp8": -0.68570002481, "fresh": false, "chronic": false, "prev_norm_bp8": 0.6585053364479999}
+{"ts": 1798617600000, "sym": "ETH", "raw_bp": 0.077021569624, "norm_bp8": 0.077021569624, "fresh": false, "chronic": false, "prev_norm_bp8": 0.640709876064}
+{"ts": 1798617600000, "sym": "SOL", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798617600000, "sym": "TAO", "raw_bp": -10.11145211979, "norm_bp8": -10.11145211979, "fresh": true, "chronic": false, "prev_norm_bp8": 0.137277320339}
+{"ts": 1798617600000, "sym": "NEAR", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798617600000, "sym": "ZEC", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798617600000, "sym": "SUI", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798617600000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798617600000, "sym": "PEPE", "raw_bp": 0.209633867478, "norm_bp8": 0.209633867478, "fresh": false, "chronic": false, "prev_norm_bp8": -0.022078766785000002}
+{"ts": 1798617600000, "sym": "ALGO", "raw_bp": 0.465369835013, "norm_bp8": 0.465369835013, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798617600000, "sym": "STRK", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": -0.68570002481}
+{"ts": 1798617600000, "sym": "DOGE", "raw_bp": 0.751780745489, "norm_bp8": 0.751780745489, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798617600000, "sym": "XRP", "raw_bp": 0.272050133412, "norm_bp8": 0.272050133412, "fresh": false, "chronic": false, "prev_norm_bp8": 0.345876389324}
+{"ts": 1798617600000, "sym": "ADA", "raw_bp": -1.9735563984070001, "norm_bp8": -1.9735563984070001, "fresh": false, "chronic": true, "prev_norm_bp8": -2.662759209963}
+{"ts": 1798617600000, "sym": "LINK", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 0.6396910902409999}
+{"ts": 1798617600000, "sym": "LTC", "raw_bp": -0.016443891229, "norm_bp8": -0.016443891229, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798617600000, "sym": "AVAX", "raw_bp": -0.362594326287, "norm_bp8": -0.362594326287, "fresh": false, "chronic": false, "prev_norm_bp8": 0.065319166233}
+{"ts": 1798617600000, "sym": "UNI", "raw_bp": 0.5271833490060001, "norm_bp8": 0.5271833490060001, "fresh": false, "chronic": false, "prev_norm_bp8": -0.008652279766}
+{"ts": 1798617600000, "sym": "BCH", "raw_bp": -0.27759553625600003, "norm_bp8": -0.27759553625600003, "fresh": false, "chronic": false, "prev_norm_bp8": 0.39402562991699996}
+{"ts": 1798617600000, "sym": "DOT", "raw_bp": 0.898337886892, "norm_bp8": 0.898337886892, "fresh": false, "chronic": false, "prev_norm_bp8": -1.227473423314}
+{"ts": 1798632000000, "sym": "VVV", "raw_bp": 0.5, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798632000000, "sym": "STRK", "raw_bp": -0.663447789012, "norm_bp8": -1.326895578024, "fresh": true, "chronic": false, "prev_norm_bp8": 1.0}

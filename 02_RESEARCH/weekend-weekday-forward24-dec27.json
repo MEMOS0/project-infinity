@@ -1,0 +1,486 @@
+{
+ "TAO": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 0.747,
+    "median": 0.573,
+    "win": 0.58
+   },
+   "weekday": {
+    "n": 840,
+    "mean": -0.628,
+    "median": -0.312,
+    "win": 0.462
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 117,
+    "mean": -0.2,
+    "median": 0.155,
+    "win": 0.504
+   },
+   "weekday": {
+    "n": 185,
+    "mean": -0.593,
+    "median": -0.564,
+    "win": 0.416
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 106,
+    "mean": 2.064,
+    "median": 2.148,
+    "win": 0.632
+   },
+   "weekday": {
+    "n": 261,
+    "mean": -0.535,
+    "median": 0.674,
+    "win": 0.552
+   }
+  }
+ },
+ "NEAR": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": -0.069,
+    "median": -0.235,
+    "win": 0.471
+   },
+   "weekday": {
+    "n": 840,
+    "mean": -1.112,
+    "median": -0.455,
+    "win": 0.462
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 72,
+    "mean": -0.773,
+    "median": -0.752,
+    "win": 0.417
+   },
+   "weekday": {
+    "n": 241,
+    "mean": -2.493,
+    "median": -1.042,
+    "win": 0.386
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 140,
+    "mean": 1.238,
+    "median": 1.11,
+    "win": 0.643
+   },
+   "weekday": {
+    "n": 303,
+    "mean": -0.216,
+    "median": 0.172,
+    "win": 0.518
+   }
+  }
+ },
+ "ZEC": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": -0.386,
+    "median": -0.685,
+    "win": 0.429
+   },
+   "weekday": {
+    "n": 840,
+    "mean": -0.684,
+    "median": -1.419,
+    "win": 0.413
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 79,
+    "mean": -0.877,
+    "median": -0.671,
+    "win": 0.418
+   },
+   "weekday": {
+    "n": 262,
+    "mean": -1.138,
+    "median": -1.419,
+    "win": 0.389
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 122,
+    "mean": 1.329,
+    "median": 0.904,
+    "win": 0.582
+   },
+   "weekday": {
+    "n": 390,
+    "mean": 0.356,
+    "median": -1.362,
+    "win": 0.438
+   }
+  }
+ },
+ "ALGO": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 0.438,
+    "median": 0.344,
+    "win": 0.551
+   },
+   "weekday": {
+    "n": 840,
+    "mean": 0.586,
+    "median": -0.617,
+    "win": 0.437
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 87,
+    "mean": 0.038,
+    "median": -0.285,
+    "win": 0.494
+   },
+   "weekday": {
+    "n": 276,
+    "mean": -0.697,
+    "median": -0.74,
+    "win": 0.388
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 125,
+    "mean": 0.313,
+    "median": 0.391,
+    "win": 0.592
+   },
+   "weekday": {
+    "n": 273,
+    "mean": 1.144,
+    "median": 0.289,
+    "win": 0.513
+   }
+  }
+ },
+ "STRK": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 4.172,
+    "median": 0.795,
+    "win": 0.551
+   },
+   "weekday": {
+    "n": 840,
+    "mean": 0.845,
+    "median": -1.542,
+    "win": 0.415
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 119,
+    "mean": 7.624,
+    "median": 2.56,
+    "win": 0.622
+   },
+   "weekday": {
+    "n": 259,
+    "mean": -0.883,
+    "median": -1.828,
+    "win": 0.413
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 139,
+    "mean": 0.462,
+    "median": -0.363,
+    "win": 0.489
+   },
+   "weekday": {
+    "n": 368,
+    "mean": 3.449,
+    "median": 0.233,
+    "win": 0.514
+   }
+  }
+ },
+ "VVV": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 2.876,
+    "median": 2.529,
+    "win": 0.66
+   },
+   "weekday": {
+    "n": 840,
+    "mean": 0.618,
+    "median": 0.573,
+    "win": 0.532
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 166,
+    "mean": 2.2,
+    "median": 2.472,
+    "win": 0.657
+   },
+   "weekday": {
+    "n": 346,
+    "mean": -1.413,
+    "median": -1.684,
+    "win": 0.413
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 64,
+    "mean": 5.589,
+    "median": 5.789,
+    "win": 0.672
+   },
+   "weekday": {
+    "n": 298,
+    "mean": 2.479,
+    "median": 1.845,
+    "win": 0.648
+   }
+  }
+ },
+ "SUI": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 0.021,
+    "median": -0.007,
+    "win": 0.497
+   },
+   "weekday": {
+    "n": 840,
+    "mean": -0.962,
+    "median": -0.621,
+    "win": 0.437
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 63,
+    "mean": -0.394,
+    "median": -0.941,
+    "win": 0.397
+   },
+   "weekday": {
+    "n": 195,
+    "mean": -0.889,
+    "median": -0.634,
+    "win": 0.426
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 125,
+    "mean": 0.867,
+    "median": 0.485,
+    "win": 0.608
+   },
+   "weekday": {
+    "n": 248,
+    "mean": -0.234,
+    "median": 0.416,
+    "win": 0.524
+   }
+  }
+ },
+ "SOL": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 0.448,
+    "median": 0.044,
+    "win": 0.506
+   },
+   "weekday": {
+    "n": 840,
+    "mean": -1.106,
+    "median": -0.821,
+    "win": 0.424
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 74,
+    "mean": 0.381,
+    "median": -0.164,
+    "win": 0.473
+   },
+   "weekday": {
+    "n": 202,
+    "mean": -1.388,
+    "median": -1.395,
+    "win": 0.332
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 108,
+    "mean": 1.193,
+    "median": 1.033,
+    "win": 0.648
+   },
+   "weekday": {
+    "n": 283,
+    "mean": -1.069,
+    "median": -0.344,
+    "win": 0.466
+   }
+  }
+ },
+ "PEPE": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 1.401,
+    "median": -0.122,
+    "win": 0.487
+   },
+   "weekday": {
+    "n": 840,
+    "mean": -1.106,
+    "median": -0.717,
+    "win": 0.426
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 86,
+    "mean": 2.768,
+    "median": 0.903,
+    "win": 0.547
+   },
+   "weekday": {
+    "n": 234,
+    "mean": -1.404,
+    "median": -1.33,
+    "win": 0.415
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 128,
+    "mean": 1.745,
+    "median": -0.543,
+    "win": 0.469
+   },
+   "weekday": {
+    "n": 249,
+    "mean": -1.129,
+    "median": -0.586,
+    "win": 0.426
+   }
+  }
+ },
+ "BTC": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 0.41,
+    "median": 0.16,
+    "win": 0.522
+   },
+   "weekday": {
+    "n": 840,
+    "mean": -1.22,
+    "median": -0.876,
+    "win": 0.377
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 65,
+    "mean": 0.477,
+    "median": 0.149,
+    "win": 0.554
+   },
+   "weekday": {
+    "n": 151,
+    "mean": -0.667,
+    "median": -0.645,
+    "win": 0.371
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 98,
+    "mean": 0.984,
+    "median": 0.319,
+    "win": 0.52
+   },
+   "weekday": {
+    "n": 261,
+    "mean": -2.137,
+    "median": -1.722,
+    "win": 0.387
+   }
+  }
+ },
+ "ETH": {
+  "all": {
+   "weekend": {
+    "n": 312,
+    "mean": 0.426,
+    "median": 0.412,
+    "win": 0.571
+   },
+   "weekday": {
+    "n": 840,
+    "mean": -0.925,
+    "median": -0.961,
+    "win": 0.387
+   }
+  },
+  "prior_up2": {
+   "weekend": {
+    "n": 68,
+    "mean": 0.593,
+    "median": 0.519,
+    "win": 0.632
+   },
+   "weekday": {
+    "n": 168,
+    "mean": -0.446,
+    "median": -0.708,
+    "win": 0.423
+   }
+  },
+  "prior_down2": {
+   "weekend": {
+    "n": 95,
+    "mean": 1.309,
+    "median": 0.36,
+    "win": 0.558
+   },
+   "weekday": {
+    "n": 270,
+    "mean": -1.054,
+    "median": -0.979,
+    "win": 0.363
+   }
+  }
+ }
+}

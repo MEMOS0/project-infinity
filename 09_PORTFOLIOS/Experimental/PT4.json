@@ -1,0 +1,9 @@
+{
+ "id": "PT4",
+ "name": "breakout-rules-SUSPENDED",
+ "cash": 196.97,
+ "positions": [],
+ "trades": [],
+ "realized": -3.03,
+ "note": "RECONSTRUCTED Dec-29 06:30 after VM-restart null-byte corruption. PT4 suspended after backward validation showed negative expectancy; realized -3.03 documented in reports. Flat, no reactivation planned."
+}

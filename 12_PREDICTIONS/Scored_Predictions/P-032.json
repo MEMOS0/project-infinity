@@ -1,0 +1,12 @@
+{
+ "id": "P-032",
+ "hit": false,
+ "scored_utc": "2026-12-28T13:00:00+00:00",
+ "note": "STRK depth counterfactual DECISIVE MISS: absolute -3.62% AND excess -1.66pp vs BTC. Buying the STRK depth would have lost both absolutely and relatively. The mid-vacuum distributed-bleed anatomy (no violence, vz 0.25-0.34) kept bleeding through the whole window. Doctrine + graveyard both vindicated: the discipline machinery correctly refused this entry all night while the counterfactual proved the refusal right. Nuance: early window showed excess +1.07pp before decaying \u2014 the excess edge does not survive sustained distribution cascades, only completed capitulation.",
+ "evidence": {
+  "strk_abs_pct": -3.62,
+  "btc_abs_pct": -1.96,
+  "excess_pp": -1.66,
+  "anatomy": "distributed-bleed vz 0.25-0.34 no violence"
+ }
+}

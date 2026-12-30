@@ -1,0 +1,16 @@
+{
+ "id": "PT2",
+ "name": "passive-btc",
+ "cash": 0.0,
+ "positions": [
+  {
+   "sym": "BTC",
+   "qty": 0.004056795131845842,
+   "entry": 49300.0,
+   "cost": 200.0
+  }
+ ],
+ "started": "2026-12-26T23:45Z",
+ "realized": 0.0,
+ "trades": []
+}

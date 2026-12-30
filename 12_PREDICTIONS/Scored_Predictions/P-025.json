@@ -1,0 +1,21 @@
+{
+ "prediction": {
+  "id": "P-025",
+  "ts": "2026-12-27T18:06:33.039363+00:00",
+  "statement": "TAO will underperform BTC over the next 4h from the 17:57 pre-impulse close because the impulse is rotating away from crowded TAO leadership.",
+  "confidence": 0.6,
+  "horizon": "4h",
+  "basis": "immediately after impulse TAO -0.49% while BTC +0.24%, ETH/privacy/laggards positive; prior TAO leadership crowded/confounded",
+  "status": "hit",
+  "auto": "TAO_underperforms_BTC_4h_from_1798394220000",
+  "resolution": "TAO -0.92% vs BTC -0.65% from 17:57 pre-impulse close; exact 21:57 minute close used",
+  "resolved_ts": "2026-12-27T21:58:35.676311+00:00",
+  "resolution_market_ts": 1798408620000,
+  "resolution_px": 183.48,
+  "effect_size_pp": -0.27417075379574385,
+  "effect_interpretation": "correct sign, small magnitude; broad market beta dominated"
+ },
+ "hit": false,
+ "detail": "TAO -0.68% vs BTC -1.04% over window \u2014 TAO OUTperformed; rotation-away-from-leadership call wrong; another directional-family miss",
+ "scored_utc": "2026-12-28T04:50:28.146344+00:00"
+}

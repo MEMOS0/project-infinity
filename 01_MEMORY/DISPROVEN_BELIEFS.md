@@ -1,0 +1,16 @@
+# DISPROVEN BELIEFS — falsified hypotheses registry
+
+## M8 funding-sign edge — DISPROVEN (2026-12-27, 20:30 UTC)
+Initial small-n study suggested negative funding → positive fwd-24h returns (TAO +2.11%, NEAR +1.75%, ZEC +8.22%). RIGOROUS 33-day validation FAILS: TAO neg-funding fwd -3.63% vs pos -2.97%; NEAR -5.45% vs -3.88% (winrate 4%!); ZEC -5.27% vs -6.55%. No edge — original result was small-n noise in one trending window. LESSON L6: small-n pattern studies in trending regimes produce artifacts; validate against full available history before ANY belief adoption. Funding sign remains useful as positioning CONTEXT (squeeze potential) but is NOT a directional signal.
+
+## Weekend-pump-Monday-retrace — WEAKENED/REFINED (20:45 UTC)
+Original claim 7/10 retrace. Rigorous 120-day test: TAO 3/5 (60%, avg -1.6%), NEAR 1/5 (20%, avg +1.9% CONTINUES!), ZEC 1/4 (25%). Combined 5/14 = 36% ≈ noise. The 7/10 was episode-window cherry-picking. TAO weak genuine tendency; NEAR/ZEC none. IMPLICATION for Monday: shelf-rule stands (structure-based) but retrace-fear unjustified for NEAR. Same lesson class as L6 — episode-derived patterns need full-history validation.
+
+## Systematic vulnerability-repricing — NOT SUPPORTED (03:45 UTC)
+Tested: vulnerable basket (BTC/XMR/DOGE/LTC/BCH) 7d avg -0.1% vs resistant basket (ZEC/TAO/NEAR/XLM/ALGO/SUI) +0.5% — no systematic differential. BTC +5% despite vulnerability — market does NOT price quantum risk systematically. The repricing is concentrated ONLY where threat is existential (XMR scarcity-forgery) + narrative-stacked winners. LESSON: theme alpha is narrative/momentum-specific, not fundamental-repricing-broad. Don't overextend the vulnerability framework — trade the narrative not the ideology.
+
+## Violence-hour exhaustion base rate — FAILED FIRST FORWARD TEST (Dec-29 06:37 UTC)
+Backward-derived claim: after violence hours (r1 -2%, volume 3.5x), price resolves quiet within ±2.5% over next 10h in 89% of cases. FIRST LIVE TEST (P-033, STRK Dec-28): broke the floor, continued to 0.0549. MISS. Confirmed by independent backward rescan Dec-29: raw violence hours (r1<=-2, vz>=2, n=25) show 40% continuation rate, end6h xs median -0.85pp, max6h xs -0.07pp — violence in mid-decline is continued-WEAKNESS signal, not exhaustion. The 89% figure was definitional-window artifact. LESSON L8: backward base rates with loose episode definitions survive only until forward contact. Violence+volume needs the FULL stack (deep prior decline + breadth + session context) and even then forward-unproven — PT14/15 forward protocols are the judges now.
+
+## Composite intuition models v02-v06 — ALL REFUTED by rigorous forward validation (Dec-29)
+Five independent model versions ran forward simultaneously. fwd1h corr -0.03..-0.15, fwd4h all anti-predictive (-0.13..-0.29). Zero of five versions showed any predictive value. The composite-scoring approach as implemented adds noise, not signal. ML-001 shadow likewise anti-predictive and degrading. LESSON L9: feature-composite scoring without validated edge components is a noise amplifier. Components must earn inclusion individually (Grade A/B evidence) before composition. The null composite remains correct. ML-002 design pre-registered with strict anti-fishing rules — validation window opens in 2-3 days.

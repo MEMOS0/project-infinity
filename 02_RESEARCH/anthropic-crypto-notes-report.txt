@@ -1,0 +1,1163 @@
+                Anthropic's crypto-notes:
+                       a reader's report
+
+                      Notes prepared 24 December 2026,
+                on the repository released 22 December 2026.
+
+                                                     Abstract
+
+On 22 December 2026 Anthropic released 223 numbered folders of research notes on
+cryptography, computational complexity and adjacent mathematics, in a single commit,
+with 20.6 million lines of Lean beside them. This report says what is in the repository, how
+it is organised, and where a reader with a given interest should go. Section 7 treats in detail
+what bears on discrete logarithms, the elliptic-curve discrete logarithm problem, integer
+factoring and the Riemann hypothesis; Section 8 sets out what the formal proofs do and do
+not establish. Nothing here has been independently verified.
+
+A companion page indexing all 223 notes, with a link to each folder and paper and an
+abstract that unfolds where the note has one, accompanies this report at
+
+         https://www.math.uwaterloo.ca/~mrubinst/anthropic_crypto_notes/
+
+Contents
+
+1 Introduction                                                                                   2
+
+1.1 What the repository is . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
+1.2 How a note is laid out . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+
+1.3 What this report does . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+
+2 The shape of the collection                                                                    4
+
+3 Strand I: engineering, standards and verified code                                             4
+
+3.1 Threshold signatures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+
+3.2 Fast implementations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+
+3.3 Protocol design . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+
+3.4 Specifications and the machine . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+
+4 Strand II: what public-key encryption needs                                                    6
+
+4.1 The question . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+
+4.2 The four notes the authors put first . . . . . . . . . . . . . . . . . . . . . . . . . 6
+
+4.3 The groups within the strand . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+
+5 Strand III: proofs about the standard tools                                                    8
+
+                               1
+6 Strand IV: complexity, algorithms and mathematics  8
+
+7 Number theory in the collection                    9
+
+7.1 Note 000182: factoring polynomials under GRH . . . . . . . . . . . . . . . . . . 9
+
+7.2 What the algorithm consumes, measured against what is available . . . . . . . 12
+
+7.3 The caveats note 000182 raises against itself . . . . . . . . . . . . . . . . . . . . 13
+
+7.4 The elliptic-curve discrete logarithm . . . . . . . . . . . . . . . . . . . . . . . . 14
+
+7.5 The discrete logarithm, and integer factoring . . . . . . . . . . . . . . . . . . . 14
+
+7.6 The Riemann hypothesis, and half-planes, elsewhere . . . . . . . . . . . . . . . 14
+
+7.7 Other number theory in the collection . . . . . . . . . . . . . . . . . . . . . . . 15
+
+8 What the formal proofs do and do not establish     16
+
+8.1 What is claimed . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+
+8.2 What is not established . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+
+8.3 What checking would take . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+
+9 An outside reading of the collection               18
+
+10 How to read the collection                        20
+
+References                                           20
+
+1 Introduction
+
+1.1 What the repository is
+
+On 22 December 2026, Anthropic published a public repository at
+
+                            https://github.com/anthropics/crypto-notes
+
+containing 223 numbered folders of research notes on cryptography, computational complexity
+and adjacent mathematics. Every note names Claude as its author. The repository's own
+README describes the contents as "rough notes and working ideas", offered "as is", and states
+that pull requests and issues will not be accepted. The material is dual-licensed under MIT or
+CC0 1.0, with third-party material such as published test vectors keeping its own license.
+
+    There is a single commit, a9d52cd, dated 22 December 2026, titled "Initial release". There
+is therefore no development history to inspect: the repository arrived whole.
+
+    The folders run from 000000 to 000222 with no gaps, which is 223 of them. Counts of 222
+will also be met, and are the better count of the research: folder 000000-readme holds a single
+file, a copy of the repository's root README without its licence paragraph, and is not a note.
+Table 1 and this report count folders; where the distinction matters, 000000 and the authors'
+index 000017 are treated as front matter.
+
+    The scale is unusual, and worth stating plainly before anything else.
+    Twenty million lines of Lean is the figure that should arrest a reader. For comparison,
+Mathlib--the community's mathematical library, built over a decade--passed two million
+lines in October 2025, of which some 1.25 million are code and the rest comments and blank
+lines [Mat25]. The claim implicit in Table 1 is that essentially every result in the collection has
+been formally stated and, in whole or in part, formally proved.
+
+                                                             2
+Table 1: The contents of the repository, as measured on the released commit.
+
+Quantity                          Count
+
+Numbered note folders                      223
+Files, excluding the git history     193,143
+Lean 4 source files                  139,373
+Lines of Lean                     20,574,765
+Rust source files
+Python source files                     7,885
+Typeset papers (PDF)                    9,166
+Notes carrying a lean/ folder
+Notes carrying a tex/ folder               212
+Notes carrying a code/ folder              220
+Size on disk                               205
+                                            97
+                                      3.3 GB
+
+1.2 How a note is laid out
+
+The layout is uniform, and learning it once makes all 223 folders navigable.
+
+   · README.md is the front page. It states the result and its limitations in a few minutes'
+       reading, in plain English, usually with a worked example and often a figure. These pages
+       are unusually well written, and a reader who wants only the idea should stop there.
+
+   · A PDF beside the README, named after the folder, is the paper with the proofs.
+
+   · tex/ holds that paper's source.
+
+   · lean/ holds the formal proofs, with its own README saying how much of the paper
+       they cover--a question the notes answer explicitly rather than leaving to the reader.
+
+   · code/ holds programs, where there are any: implementations, benchmarks, or the script
+       that drew a figure.
+
+    Folder 000017-index-of-encryption-and-complexity-notes is the authors' own curated
+index of notes 000018 to 000221, organised into three thematic essays: encryption.md,
+cryptography.md and mathematics.md. It is the best entry point into the collection af-
+ter this report, and the summaries in Sections 4 to 6 below follow its arrangement, since that
+arrangement is the authors' own and is sound.
+
+1.3 What this report does
+
+This report is a map, not a verification. It says what is in the repository, how the material is
+organised, and where a reader with a given interest should go. Section 7 treats in detail the
+question that prompted it: what in the collection bears on discrete logarithms, the elliptic-curve
+discrete logarithm problem, integer factoring and the Riemann hypothesis. Section 8 sets out,
+honestly, what is and is not established by the formal proofs, and what checking them would
+take.
+
+    Nothing here has been independently verified. No Lean proof was compiled, no paper was
+read line by line, and no claim below should be read as endorsed. Where a note states a
+
+          3
+theorem, this report reports that it states it.
+
+2 The shape of the collection
+
+The 223 folders fall into four strands, which differ in kind and not merely in subject. The first is
+engineering: specifications, implementations, benchmarks and machine-checked security proofs
+for cryptography that is deployed or being standardised today. The other three are theory, and
+are the three essays of the authors' own index.
+
+Strand  Numbers  Table 2: The four strands.
+I                        Notes Subject
+
+II      000001­000016, 000222  17 Protocols, implementations, standards, veri-
+III                                  fied machine code
+        000018­000093
+IV      000094­000138          76 What public-key encryption needs
+                               45 Proofs about the standard tools of cryptog-
+        000139­000221
+                                     raphy
+                               83 Complexity, algorithms, and the mathemat-
+
+                                     ics around them
+
+    Folders 000000-readme and 000017-index-of-encryption-and-complexity-notes are
+front matter. Note 000222 is apparatus: it reconciles the security games that the other notes
+define with VCVio [VCV], a published Lean library for cryptographic games, so that a reader
+who knows VCVio's definitions can read several of the notes' bounds as bounds on VCVio's
+experiments.
+
+    The strands differ sharply in what they would cost to check. Strand I is checkable in the
+ordinary way--the code runs, the benchmarks reproduce, the formal statements are about
+byte strings. Strands II to IV are mathematics, and checking them means reading proofs or
+compiling Lean.
+
+    A second difference matters for anyone judging the collection. Strand I is addressed to
+practice, and its claims are concrete: so many bytes, so many cycles, such a bound at such a
+parameter set. Strands II to IV are mostly addressed to theory, and the notes say so themselves,
+repeatedly and without being asked. Nearly every construction in Strand II is described by
+its own front page as far too large ever to run; several have public keys longer than could be
+written down. This candour is a mark in the collection's favour, and it recurs: see Section 7.3,
+where a note volunteers that its own main theorem is useless for any polynomial a reader could
+write down.
+
+3 Strand I: engineering, standards and verified code
+
+Seventeen notes, and by far the greater part of the repository by volume: note 000001 alone
+holds 110,162 files, and the first sixteen notes together hold most of the 20 million lines of Lean.
+
+3.1 Threshold signatures
+
+000001, Threshold ML-DSA is the largest note in the collection. It maps the design space
+for threshold signing that produces an ordinary ML-DSA signature, with the verifier held fixed
+
+                                                             4
+as unmodified FIPS 204 at ML-DSA-65. The difficulty it addresses is rejection sampling: an
+ML-DSA signer discards about four candidate responses in five, because releasing them would
+leak the key, and in the threshold setting no party knows the inputs to that decision. The note
+covers the published schemes and 35 fully worked designs, with specifications, proofs, Rust
+implementations, benchmarks, lower bounds and open problems.
+
+    000006, FAEST proposes one change to the third-round NIST candidate FAEST: hash
+the message into the last Fiat­Shamir challenge rather than the IV and the first. Most of the
+signer's work then becomes independent of the message and can be done in advance, which
+makes fast threshold signing possible. The note reports 0.1 s for a 2-of-3 threshold signature on
+an emulated wide-area network, against 3.9 to 5.2 s for the unmodified signer run in multi-party
+computation. It also supplies a security proof for FAEST v3 itself.
+
+    000008 carries the same threshold protocol, Potluck, to MQOM and SDitH, two further
+third-round candidates, leaving verifiers and formats unchanged. 000010 abstracts what these
+protocols have in common--preprocessed shares, and an online phase that alternates public
+computation with openings of linear maps--and proves each piece of the security argument
+once, generically.
+
+3.2 Fast implementations
+
+000002, Fast P-384 and P-521 is the note a number theorist will find most familiar in
+texture. It gives constant-time scalar multiplication on prime-order short Weierstrass curves,
+with implementations on x86-64 and AArch64. Its results include a doubling formula costing
+4M + 3S for arbitrary curve coefficients, obtained by carrying the numerator of the tangent
+slope as a fourth coordinate; a representation in which a doubling takes the shape of an Edwards
+doubling, two rounds of four independent multiplications each, suited to vector hardware; and
+a method for summing eight affine points in 50 multiplications rather than 72 by sharing a
+denominator and inverting once. Lower bounds on formula cost are proved by genuine curve
+theory--isogenies, Jacobians, Riemann­Hurwitz, coverings.
+
+    000003 treats ML-KEM, ML-DSA and SHA-3 on vector hardware; 000004 treats FrodoKEM,
+whose conservative lack of ring structure forces every operation to expand a public matrix of
+about a million entries from a seed, which the note fuses with the matrix product so that the
+matrix is never stored.
+
+    000016, Fast hash to group for P-384 and P-521 gives two maps from uniform bytes
+to a uniform curve point using one field exponentiation instead of RFC 9380's two. Its analysis
+uses the Hasse­Weil bound and Chebotarev's density theorem.
+
+3.3 Protocol design
+
+000005, Sylvanite is a two-message post-quantum oblivious PRF with the interface of RFC
+9497, built on the power-residue PRF evaluated under additively homomorphic Module-LWE
+encryption. 000009 asks how many rounds password-protected secret sharing needs from a
+hash function alone, and proves a lower bound. 000013 builds verifiable random functions
+from hashes, ciphers and module lattices.
+
+    000011, Bitcoin cryptography upgrade and 000012, Post-quantum Zcash are
+design reviews of real systems facing the end of elliptic-curve cryptography. Both are discussed
+in Section 7.4.
+
+                                                             5
+3.4 Specifications and the machine
+
+Three notes are infrastructure for the rest, and they are the most interesting methodological
+contribution in the collection.
+
+    000014, Cryptographic standards in Lean, clause by clause transcribes standards
+into Lean definitions that keep the order, names and step numbers of the original text, so that
+a reader can set each file beside its document and compare. The point is stated in one sentence:
+a proof about cryptographic code is worth no more than the specification it is stated against.
+
+    000015, A model of x86-64 and AArch64 gives one Lean model of the instructions that
+cryptographic routines use. It must be light enough for Lean's kernel to execute long routines
+and it must be correct, so it is a small machine common to both architectures, on which each
+instruction is a single micro-operation. Two public Sail models are proved to agree with it on
+the same bytes, and it is tested against real processors. Because neither public model describes
+timing, the model separates what time may depend on from the meaning of instructions, as
+named rules from which an observer is built.
+
+    000007, ML-DSA with a security proof on the machine code is what the previous
+two are for. It implements ML-DSA-44, -65 and -87 and gives a Lean security proof stated for
+the bytes of the x86-64 and AArch64 binaries. The forgery game executes those binaries on the
+model of note 000015. The adversary sees the addresses and branches taken outside hash calls,
+and the values the code deliberately declassifies, and the reductions simulate all of it.
+
+    A security theorem about compiled machine code, as against a paper specification, is a
+genuinely high bar, and the three notes together are a coherent attempt at it.
+
+4 Strand II: what public-key encryption needs
+
+Seventy-six notes, 000018 to 000093, pursuing one question.
+
+4.1 The question
+
+A block cipher aims for as little structure as possible. Public-key encryption has always seemed
+to want the opposite: a hard problem with enough algebra to admit a trapdoor, or two secrets
+that commute. Such algebra is found in few problems, and it gives an attacker something to
+work with.
+
+    The thesis of this strand is that the hard problem needs neither a trapdoor nor
+commuting secrets. Since Impagliazzo and Rudich [IR89] proved that a one-way function
+used as a black box cannot yield public keys, every such proof must look inside its hard problem;
+these do.
+
+4.2 The four notes the authors put first
+
+000018, Public-key encryption from three XORs and an AND gate. Goldreich's
+function computes each output from five bits of an n-bit secret using three XORs and an AND
+gate. The note proves that public-key encryption exists if that function is hard for circuits to
+invert from about n1.1 outputs. The scheme brings its own algebra and never evaluates the
+function, which appears only in the security proof--and that proof is verified in Lean.
+
+    000019, Walking Out of Minicrypt. Scramble a random linear code by secretly
+permuting and rescaling its columns; undoing the scramble is the code equivalence problem.
+
+                                                             6
+Two such scrambles do not commute, yet two parties who pass scrambled codes back and forth
+many times can still agree on a key. Diffie­Hellman appears as the special case that finishes in
+one step.
+
+    000020, Unconditional fine-grained public-key encryption removes every assumption
+and offers correspondingly little: breaking it provably takes more gates than using it, by a
+circuit lower bound, but the gap grows far too slowly to protect anything and vanishes on a
+machine with random-access memory.
+
+    000021, ShannonKEM asks how little can be assumed in a scheme that actually runs.
+The design is Alekhnovich's, from 2003 [Ale03], assuming only an ideal hash and the hardness
+of decoding a random binary code--no ring, no hidden code. The note adds a security proof
+tight enough to apply at real parameters. A public key plus ciphertext is 1.3 MB, about 800
+times ML-KEM's figure, or 2.9 MB to match AES-128.
+
+4.3 The groups within the strand
+
+The remaining notes divide as the authors' index divides them.
+
+   · Schemes that have been run (000024­000028): EitherKEM, secure if decoding or
+       LWE is hard; key encapsulation from constant-noise LPN in 18 MB; eKEX, a key exchange
+       from code equivalence that sends 321 GB; eKEM, 37 MB under a stronger assumption.
+
+   · Sparse equations (000029­000037): encryption and levelled fully homomorphic encryp-
+       tion from sparse LPN, Goldreich's function with fewer outputs, and the negative result
+       that expansion alone does not make sparse equations hard.
+
+   · Ciphers and keyed functions (000023, 000038­000045): public keys from shallow block
+       ciphers, from large secret S-boxes, from published keyed functions, and from white-box
+       programs that tolerate leakage.
+
+   · Code equivalence and group actions (000046­000052): search-to-decision for code
+       equivalence; key agreement from any one hard code, from tensor isomorphism, from a
+       cipher whose keys compose like permutations; and the separation that a one-way group
+       action is not by itself enough.
+
+   · LPN, decoding and LWE (000053­000063): reductions among the three noisy linear
+       assumptions, including LPN implies LWE, MinRank implies LPN, one hard code suffices,
+       and a Lean toolkit of further reductions.
+
+   · Other random problems (000064­000068): planted clique, planted XOR, number
+       partitioning, oil and vinegar, MinRank.
+
+   · Hard instances nobody has to find (000069­000080): since only the proof refers
+       to the hard problem, these notes build on worst-case hardness--lattice decoding with
+       a sublinear gap, DNF learning, 3-SAT refutation, circuit minimisation, 3SUM, triangle
+       detection, NC = NC1, Max-Cut.
+
+   · An ideal hash alone (000081­000087): Merkle's quadratic gap survives quantum
+       computers; his public key is nearly as short as possible; and the Impagliazzo­Rudich
+       barrier is extended to garbled circuits, to one quantum party, and to quantum encryption
+       under a classical public key.
+
+                                                             7
+    · No assumption (000088­000089): key agreement that takes 7% more gates to break
+       than to run, at a concrete size; encryption by and against constant-depth circuits.
+
+    · Choosing an assumption (000090­000093): which public-key designs get broken;
+       whether a break of decoding would be visible in advance; why encryption from random
+       codes is so large; and a proof of the regularity that estimates of algebraic attacks assume.
+
+5 Strand III: proofs about the standard tools
+
+Forty-five notes, 000094 to 000138. Much of what is believed about hash functions, ciphers
+and secret sharing rests on experience: we go by the best known attack, which nobody has
+improved. The proofs often fall far short of that attack even when the primitive's parts are
+idealised. This strand closes a number of those gaps, and mostly finds that experience was
+right.
+
+     The four the authors put first:
+
+    · 000094. SHA-3 is a sponge, stirring the message with a public permutation. If that
+       permutation is random, the sponge passes for a random hash up to about 2167 queries at
+       the size of SHA3-256--against 2171 for the best known quantum attack, and 257 for the
+       previous proof.
+
+    · 000095. The known quantum speed-up for collisions stores an enormous table. No attack
+       makes much better use of memory, counting bits and qubits together.
+
+    · 000096. Shamir's secret sharing over a prime field survives one adaptively chosen bit
+       leaked from every share, for every reconstruction threshold, as Benhamouda, Degwekar,
+       Ishai and Rabin conjectured [BDIR18] --though only for an astronomical number of
+       parties.
+
+    · 000097. A two-page security proof for a keyed function that outputs the weighted
+       majority of many secret parities, under constant-noise LPN.
+
+     The rest divide into hash functions (000098­000103), how many rounds a cipher needs
+(000104­000112: six Feistel rounds make an ideal cipher classically, thirteen quantumly; one
+repeated Even­Mansour key is nearly as good as independent ones; a short proof of Patarin's
+mirror theorem), ciphers without ideal parts (000113­000117, including AES with independent
+round keys being almost t-wise independent when run for many more rounds than it has), secret
+sharing and assumption-free privacy (000118­000122), two-party computation (000123­000126),
+obfuscation (000127­000131), and what assumptions can and cannot give (000132­000138).
+
+     Two results in this strand stand out for being refutations. 000131 shows the black-box
+hypothesis is false under standard assumptions: some property of functions is much quicker to
+decide by reading a circuit than by running it. 000138 refutes the general permuted codes
+conjecture, while noting that the cases underlying a proposed watermark for AI-generated text
+remain open.
+
+6 Strand IV: complexity, algorithms and mathematics
+
+Eighty-three notes, 000139 to 000221, and the strand with the widest reach. The authors' index
+begins with four:
+
+                                                             8
+    · 000139. A problem in P that needs more than any constant times n logic gates, where
+       the best bound had stood near 3n for thirty years before recently passing 4n and then 5n.
+       Its hard part is just putting a list in a given order.
+
+    · 000140. A proof of the Aaronson­Ambainis conjecture, in about four pages: for yes-or-no
+       questions, an exponential quantum saving in lookups requires special inputs.
+
+    · 000141. One simple algorithm--repeatedly deleting the partial solutions that Gaussian
+       elimination refutes--solves every tractable finite-domain constraint satisfaction problem,
+       and yields a short proof of the Bulatov­Zhuk theorem.
+
+    · 000142. No algorithm recognises the 4-sphere, topologically or smoothly; the cases up to
+       dimension three and from five on were already settled.
+
+     The subjects, in the order the authors list them, are: circuit lower bounds (000143­000159);
+time, memory and depth (000160­000168); proof complexity (000169­000177); algorithms
+(000178­000183); hardness by reduction (000184­000188); undecidability (000189­000192);
+groups (000193­000196); codes and randomness (000197­000206); polynomials (000207­000212);
+combinatorics and geometry (000213­000219); and quantum information (000220­000221).
+
+     Results a number theorist may want to know about: the symmetric group has diameter
+exp O(log3 n/ log log n) (000196); the Gowers U 4 norm has a polynomial inverse theorem over
+a fixed prime field, and partition rank is linear in analytic rank over every finite field (000210,
+000211); Fröberg's series is a lower bound in every degree (000212); the additive basis conjecture
+and the List 1-2-3 conjecture are proved (000213, 000214); and a polyhedron with n facets in
+dimension d has diameter nO( log d) (000219).
+
+     A recurring feature of this strand is worth noting: the front pages name others who reached
+the same result independently, often by a different route, and frequently name OpenAI among
+them. A reader assessing priority will find the notes themselves have done some of that work.
+
+7 Number theory in the collection
+
+This section answers the question that occasioned the report: what bears on the discrete
+logarithm problem, on its elliptic-curve form, on integer factoring, and on the Riemann
+hypothesis. The method was a keyword sweep of all 223 notes over every .md, .tex and
+.lean file, followed by reading the context of each hit and discarding the false positives. The
+conclusion is concentrated.
+
+7.1 Note 000182: factoring polynomials under GRH
+
+This is the one note squarely on the subject. Its claim:
+
+Theorem A (note 000182). Assume GRH. There is a deterministic algorithm that, given a
+
+finite field Fq and a polynomial f  Fq[x] of degree n  3, finds the irreducible factors of f in
+
+time
+
+      nO(log log n) (log q)O(1).                          (1)
+
+    The background is this. With random bits, factoring a polynomial over a finite field is
+
+easy, by Berlekamp [Ber70] and by Cantor­Zassenhaus [CZ81]. Deterministically it is stubborn:
+even solving x2 = c modulo a large prime needs a quadratic nonresidue, and proving that a
+
+      9
+Topic  Table 3: What the collection contains on each of the four topics.
+                             Verdict
+
+Polynomial factoring + One note, central: 000182
+
+GRH
+
+A zero-free half-plane do- One further note: 000052, where Zhou's smooth numbers
+
+ing arithmetic work else- in short intervals come from a zero-free half-plane for the
+
+where               zeta function of a genus-two curve
+
+Riemann hypothesis else- Two genuine further uses, both in 000001 (ERH via Pollack­
+
+where               Schorn; Yu's theorem under GRH); other hits are Rie-
+
+                    mann sums, Riemann­Roch, Riemann surfaces or Riemann­
+
+                    Hurwitz
+
+ECDLP               Never attacked; the premise of 000011, 000012, and the
+
+                    setting of 000002, 000016
+
+Discrete logarithm  Never attacked. A hypothesis in a dozen notes, and the ob-
+
+                    ject of a few hardness results: generic-group bounds (000001),
+
+                    a wall showing simulators must compute discrete logarithms
+
+                    (000010), Maurer's DH-to-DL reduction made unconditional-
+
+                    but-for-a-half-plane (000052)
+
+Integer factoring   No factoring algorithm anywhere. Present only as a
+
+                    hypothesis--RSA in the standards of 000014, an assumption
+
+                    in 000005, 000090, 000175--and Shor as the reason compact
+
+                    homomorphic commitments fall (000012)
+
+                             10
+fast search finds one takes deep number theory. GRH removes that obstacle, and under it
+Rónyai [Ron88] factored in polynomial time for every bounded degree. The question is then
+how the running time depends on the degree, and Evdokimov [Evd94] gave
+
+nO(log n).                                (2)
+
+Later work found the combinatorics behind (2), lowered the constant in its exponent, and went
+further for special degrees and special Galois groups. Cheng and Huang [CH00] foresaw the
+exponent O(log log n) of (1), deriving it from GRH together with a conjecture on tournaments;
+this note obtains it from GRH alone.
+
+The idea, in the note's own framing
+
+Evdokimov's log n in (2) counts how many times a set of n roots can be halved; this note's
+log log n in (1) counts how many times 2 can be squared before it passes n.
+
+    One cannot list the roots, but computing modulo the polynomial puts one question to all of
+them at once, and if some answer yes and others no, a greatest common divisor yields a factor.
+So factoring is entirely a matter of telling the roots apart. Questions about pairs go further: if
+-1 is not a square in the field, then for roots a and b exactly one of a - b and b - a is a square,
+and recording which gives a matrix of signs. Counting plus signs in each row tells roots apart
+unless every row is half plus and half minus.
+
+    In that case one fixes a root--computing with a symbol standing for any of them, at the
+cost of a factor of a power of n--and its row sorts the others into classes. Evdokimov halves a
+class at each step, reaching a single root in log n steps. The improvement comes from extracting
+more than one bit per fixed root: comparing row y with row a and counting agreements within
+the columns of each class attaches D numbers to each y when there are D classes, and if those
+counts are linearly independent as y ranges over a class, the classes go from D to D2. Then
+2, 4, 16, 256, and after log log n rounds the classes are single roots.
+
+    Two structures can defeat the counts. The roots may come in blocks whose members look
+identical from outside, which recursion handles by passing to a smaller problem. The deeper
+obstruction is a hidden vector space: if the roots were labelled by bit vectors and each sign
+were the parity of a dot product, one would have the Hadamard matrix, nearly all of whose
+counts are equal. The main step of the proof is that this much structure is detectable--the
+entrywise product of two columns is the column of the sum of their labels, so the addition
+can be recovered from the signs alone--and that if the counts, the recursion and the known
+methods are all stuck, then such a space is present and the counts reveal its addition. Inside
+the space one squares something else: either the density of a set, by asking whether x + t stays
+in the class, until the class is small enough for recursion; or the number of bilinear forms the
+classes define. Either way O(log log n) adjoined roots suffice. The algorithm never looks for the
+space: it applies three rules refining a colouring of tuples of roots, and the theorem is that with
+tuples of length O(log log n) they cannot get stuck.
+
+Where GRH enters, and how little is used
+
+The form assumed is the Riemann hypothesis for the Dedekind zeta functions of number
+fields, and it is used only to find roots of unity and to extract rth roots in finite fields, by
+Huang's construction of nonresidues [Hua91]. The proof needs less: one zero-free half-plane
+
+Re s > 1 - ,                              (3)
+
+11
+for a single fixed  > 0 that serves every number field at once, and the Lean development
+states Theorem A in that weaker form as well. The uniformity matters: a reader who hears
+"zero-free half-plane" and pictures a region that may shrink from field to field is picturing
+something much weaker than what is assumed, and much weaker than what is available.
+
+     The note is precise about why the weaker hypothesis suffices, in the section "From the
+combinatorial theorem to factoring"--Section 9 in the compiled paper, the section that turns the
+colouring theorem into an algorithm, and the only place where the proof uses GRH. Suppose no
+Dedekind zeta function vanishes in (3) for some fixed  > 0. Applying the effective Chebotarev
+theorem of Frei, Sofos and Widmer [FSW26] to the field Q(r, p1/r) produces a prime
+
+                                                     1 (mod r),
+
+of size polynomial in r and log p, modulo which p is not an rth power. The Gaussian periods of
+degree r for  then give Fpr ; its compositum with Fp(r) is cyclic of degree r over Fp(r); and
+the rth power of a nonzero Lagrange resolvent is the nonresidue wanted. So the arithmetic
+input is not GRH as such but an effective Chebotarev statement, and the half-plane (3) is what
+feeds it.
+
+The note's own account of the surrounding literature
+
+This bears directly on work on this shelf.
+
+    · Cureton and Thorner [CT26] state that for every number field K, the Dedekind
+        zeta function K(s) does not vanish in Re s > 31/32, with the proof formalised in Lean;
+        a corollary extends it to finite-order Hecke L-functions. Note 000182 cites this as an
+        announcement, but the preprint is on this shelf and claims the theorem outright. Its
+        half-plane is exactly the shape the algorithm consumes, with  = 1/32. See Section 7.2.
+
+    · OpenAI [Ope26b] and Baiying Liu [Liu26] have each announced a proof of the hypoth-
+        esis itself.
+
+    · An OpenAI preprint [Ope26a] announces a stronger result-- deterministic polynomial
+        time over prime fields, given small auxiliary primes--by splitting polynomials with
+       Jacobians of cyclic covers of the line, drawing the small auxiliary primes it needs from
+        a zero-free region for Hecke L-functions, which GRH would also supply. Tang [Tan26]
+        extends that from prime fields to all finite fields, taking the primes from the Cureton­
+       Thorner half-plane. Spaenlehauer's root-finding algorithm [Spa26] is also curve-based,
+        and is fast when given an elliptic curve such that both it and its twist have smooth order.
+
+    · The note states that its argument was found independently of these, and that it is different
+        in kind: it stays inside Evdokimov's combinatorial approach, and its main ingredient is a
+        theorem on colourings of finite sets that says nothing about polynomials.
+
+7.2 What the algorithm consumes, measured against what is available
+
+This comparison is the one piece of real work this shelf wanted, and the Lean development
+makes it answerable without reading the paper's proof, because the hypothesis is a definition
+one can simply read. In lean/PolynomialFactoring/Definitions.lean it is
+
+        ZeroFreeHalfPlane : Prop :=   > 0,  (K : Type) [Field K] [NumberField
+        K] ...  s = 0  s.re  1 - 
+
+                                                            12
+--one , chosen once, good for the Dedekind zeta function of every number field, and independent
+of n, q, p and r. The theorem that consumes it is
+
+         FactoringFromHalfPlane : ZeroFreeHalfPlane  FactorsInTime (n ^ loglog n)
+
+and the file's own docstring calls this "the weaker hypothesis of Section 9", which settles the
+numbering question: the section named above is Section 9 of the compiled paper.
+
+     Cureton and Thorner prove exactly a statement of that form, with  = 1/32. So the
+comparison comes out as follows, and it is worth stating plainly.
+
+        If [CT26] is correct, then FactoringFromHalfPlane makes Theorem A
+        unconditional.
+
+     Nothing is missing in between--no gap between the strength the algorithm needs and the
+strength the half-plane supplies. The note says as much itself ("any one of these results would
+make Theorem 1.1 unconditional"), but it says so about an announcement, where the preprint
+on this shelf states the theorem and reports it formalised in Lean.
+
+     Two things do remain open. The first is whether [CT26] is correct; this report has not read
+its proof, and its own formalisation is by AxiomProver, which is itself a machine. The second
+applies only to the paper's route and not to the Lean one: the paper obtains its prime through
+the effective Chebotarev theorem of [FSW26], and does not say what quality of half-plane that
+theorem needs, so the paper's chain has one link this report has not sized. The Lean route
+avoids the question by proving its own small-prime theorem in Zeta/, over the three fields
+Q(p1/r), Q(r) and Q, with the exponent of  depending on .
+
+7.3 The caveats note 000182 raises against itself
+
+Two, both volunteered on its front page.
+     First, the speedup is only asymptotic, and the constant is enormous. One round
+
+of squaring alone fixes 82 roots, and 82 log log n stays above log n until n is about 2790. For any
+polynomial a reader could write down, Evdokimov's bound (2) is the better one.
+
+     Second, polynomial time remains open. A positive answer would follow from the
+conjecture of Ivanyos, Karpinski and Saxena [IKS09] that a bounded number of fixed roots
+always suffices for the underlying algorithm--in the note's own terms, that the colouring
+theorem holds at constant width.
+
+     The Lean development is the most number-theoretic this report found in the repository. It
+proves Theorem A from the statement of GRH down to the steps of a Turing machine, on Lean
+4.34.1 and Mathlib, using no axioms beyond propext, Classical.choice and Quot.sound. Its
+Zeta/ folder builds the analysis itself--Mellin transforms, Poisson summation, theta functions,
+von Mangoldt's function, prime ideals, analytic continuation--and proves a smoothed, uniform
+form of the prime ideal theorem, conditional on the half-plane (3), and from it the existence
+of a small prime. The note records that this proof bounds the zeta function on a single disc
+and so does without the functional equation, and that it takes a Gauss sum where the paper
+takes Gaussian periods. Over the rationals, the hypothesis is checked against Mathlib's own
+RiemannHypothesis.
+
+                                                             13
+7.4 The elliptic-curve discrete logarithm
+
+No note attacks ECDLP. Several take its eventual fall as their premise.
+     000011 reviews a real proposal, by Antoine Poinsot and nine collaborators, for a new
+
+kind of Bitcoin output with an everyday ECC leaf on P-521 and a permanent post-quantum
+backup leaf built from SHA-256, so that a later soft fork could disable the ECC leaves "without
+confiscation". The note asks what the design's mechanisms actually require: it formulates a
+cover condition, that whatever a party relies on doing through an ECC leaf it must also be
+able to do through the post-quantum leaf unaided; it shows that two parties sharing a payment
+channel can otherwise freeze each other's money; and it analyses the Tripwire, a rule disabling
+ECC leaves as soon as anyone spends from a public P-521 key whose secret nobody knows--in
+effect a canary for ECDLP having been broken.
+
+     000012 performs the same exercise for Zcash and its proposed Tachyon protocol, asking
+whether hashes and lattices can support shielded payments, forgetful validators and recursive
+proof merging, all of which are currently built on curves.
+
+     000002 and 000016 are implementation notes on P-384 and P-521, both prompted by
+NSA's advisory of December 2026 on the move to post-quantum cryptography [NSA26]. Their
+curve theory--isogenies, Riemann­Hurwitz, Hasse­Weil, Chebotarev--serves operation-count
+lower bounds and the uniformity of a hash, never the discrete logarithm.
+
+7.5 The discrete logarithm, and integer factoring
+
+Discrete logarithm appears only as an assumption. Notes 000019, 000050, 000051 and 000052
+use decisional Diffie­Hellman, generally in the setting of group actions, and cite the known
+quantum equivalences of group-action DLog and CDH [GPSV18, MZ22]. Note 000052 is explicit
+that its separation method "says nothing about basing encryption on discrete logarithms alone",
+since a group of prime order has no proper subgroups to quotient by. There is no index
+calculus, no number field sieve, no Pollard rho--no attack work of any kind.
+
+     For integer factoring the finding is simply negative: there is nothing. Every occurrence
+of "factoring" in the collection is polynomial factoring, matrix factorisation, or the word used
+loosely. Shor's algorithm [Sho94] is cited only as the standard example of a generic problem
+whose fall takes every scheme built on it.
+
+7.6 The Riemann hypothesis, and half-planes, elsewhere
+
+Every other occurrence of "Riemann" was checked by hand. Almost all are false positives:
+Riemann sums in Gaussian-tail estimates (000064, 000088, 000096, 000216), Riemann­Roch
+(000012, 000138, 000157, 000184), the Riemann sphere (000001, 000179, 000201), Riemann­
+Hurwitz (000002). The Hasse­Weil bound--the Riemann hypothesis for curves over finite fields,
+long a theorem--is used in 000016 and 000157.
+
+     One genuine further use. In note 000001, the file proofs/pingo-fixed.md cites Pollack
+and Schorn [PS19]: an integer 4x + 1 is a sum of three squares exactly when x  0, and the
+fast methods for finding the representation search for a prime among values depending on x,
+with expected running time proved polynomial under the extended Riemann hypothesis, or
+given the factorisation of 4x + 1. The section is titled "Squares in fixed time" and its business
+is to engineer around that conditionality.
+
+                                                            14
+7.7 Other number theory in the collection
+
+The four topics above were the ones asked about, but they are not the whole of the collection's
+contact with number theory. A second sweep, over a wider list of subjects, found the following.
+It is organised by what a number theorist would call the area, not by the authors' arrangement.
+
+Undecidability, and Hilbert's tenth problem
+
+The cluster 000189 to 000192 is the most surprising find, because nothing in its titles says
+number theory.
+
+   · 000192, Word equations with length constraints are undecidable, reduces from
+       Hilbert's tenth problem. Any polynomial equation can be rewritten with sums and squares,
+       and lengths express sums, so the whole difficulty is forcing one length v to be the square
+       of another, u. The note does it by requiring v + ju to be divisible by u + j for j = 0, 1, 2, 3,
+       which u2 passes because u2 + ju = u(u + j); the next value that passes is of order u4,
+       and the gap is closed from the structure of words, since divisibility cannot supply the
+       bound--the existential theory of addition and divisibility being decidable.
+
+   · 000191, Mortality of 2 × 2 integer matrices is undecidable, is number theory
+       in all but name. An invertible 2 × 2 integer matrix acts on slopes by the Möbius map
+       x  (ax + b)/(cx + d), so a set of matrices becomes a calculator holding one rational; the
+       computation simulated is a Minsky­Conway register machine, which multiplies an integer
+       by fixed fractions and branches on its remainder, "rather like the Collatz iteration"; and
+       the state is recorded as a sum of marks weighted 1/(2i3j), so that a wrong guess can
+       never cancel by accident. Paterson settled 3 × 3 in 1970; 2 × 2 has too little room for his
+       method.
+
+   · 000190 proves subgroup membership undecidable in a one-relator group and in the braid
+       group on four strands, and 000189 gets undecidability from two relators.
+
+Additive number theory and additive combinatorics
+
+The heaviest concentration in the whole repository.
+
+   · 000213 proves the additive basis conjecture of Jaeger, Linial, Payan and Tarsi (1992):
+       pool the vectors of several bases of Znp ; the number of bases needed before every vector is
+       a subset sum stays bounded as n grows. Alon, Linial and Meshulam had O(p log n); Yu
+       had settled p = 3; this note does every prime.
+
+   · 000210 gives a polynomial inverse theorem for the Gowers U 4 norm over a fixed
+       prime field, and 000211 that partition rank is linear in analytic rank over every finite
+       field. 000214 proves the List 1-2-3 conjecture.
+
+   · 000207 asks how well a polynomial modulo 2 can count modulo 3--a correlation bound
+       of the kind that reads as an exponential-sum estimate.
+
+Curves over finite fields, and algebraic geometry
+
+Used as tools rather than studied, but used seriously.
+
+                                                            15
+   · 000016 is the most classical: the Hasse­Weil bound, the Chebotarev density theorem
+       for function fields, the Riemann­Hurwitz formula and the theorem of the cube, with
+       Stepanov's method standing in for Hasse­Weil inside the Lean, which is why the Lean
+       constants are weaker than the paper's.
+
+   · 000002 works with isogenies, Jacobians and Riemann­Hurwitz for its operation-count
+       lower bounds. 000157 carries Riemann­Roch in Lean.
+
+   · 000184, The PCP theorem by determinants, needs algebraic-geometry codes, and
+       takes its rank-one directions from the Garcia­Stichtenoth towers. Rather than assume
+       deep curve theory it supplies a four-page appendix building the codes from power series,
+       so that the proof needs nothing past Galois theory. That appendix is of independent
+       interest to anyone who has wanted AG codes without the machinery.
+
+Primes, sieves and analytic input
+
+Besides note 000182, three places draw on genuine analytic number theory: 000012 invokes
+Linnik's theorem for a modulus q(20kn)2 to keep a prime of size log p = O(log n); 000001
+uses Pollack­Schorn on sums of three squares under ERH, and Yu's theorem under GRH; and
+000052 carries Maurer's reduction from discrete logarithms to Diffie­Hellman, in Zhou's form,
+where the smooth numbers in short intervals come from a zero-free half-plane for the zeta
+function of a genus-two curve. The word "sieve" elsewhere in the collection is almost always a
+sieve of a different kind.
+
+Groups
+000196 bounds the diameter of the symmetric group by exp O(log3 n/ log log n) ; 000193 to
+000195 are its neighbours. 000179 and 000180 are braid and mapping-class-group algorithms--
+and are the main source of false positives in a sweep for "class group", which there is always
+the mapping class group and never an ideal class group.
+
+Two negative findings are worth recording. Artin's primitive root conjecture appears
+nowhere, even though the paper that Cureton and Thorner follow is about it. And no note
+touches ideal class groups, modular forms as such, transcendence, or continued
+fractions in the arithmetic sense--the continued-fraction hits are the Möbius calculator of
+000191 and the braid algorithms.
+
+8 What the formal proofs do and do not establish
+
+The repository's most distinctive claim is that its results are machine-checked. It is worth being
+precise about what that claim means, because the collection itself is precise about it.
+
+8.1 What is claimed
+
+Each note's lean/README.md states how much of the paper the formal proofs cover, and the
+coverage is not uniform: some notes formalise the main theorem end to end, others "in full or
+for the most part", as note 000017's front page puts it. The notes also list the axioms their
+theorems rest on, which for note 000182 are Lean's three standard ones and nothing more.
+
+                                                            16
+    The shared tooling in tools/ is the apparatus for checking this, and it is more thorough
+than the claim strictly requires:
+
+   · tools/lean reports which axioms and definitions a theorem rests on, detects whether a
+       statement has been changed, replays the proofs through two independent proof checkers
+       (con-leche and nanoda), and plants wrong definitions to test whether they would be
+       noticed.
+
+   · tools/mutate does mutation testing on the Rust, C, C++, assembly and Python: each
+       small change the tests fail to notice must have a written reason.
+
+   · tools/ct checks whether compiled code leaks secrets through timing, branches, addresses,
+       or what a call leaves behind.
+
+   · tools/aeneas ports the Aeneas Rust-to-Lean library and compares definitions before
+       and after.
+
+   · Each tool folder carries a selftest.sh that plants faults and fails unless the tools reject
+       them.
+
+8.2 What is not established
+
+Four limitations, the first three of which the repository states itself.
+
+   1. A Lean proof certifies a theorem against its own formal statement, not against
+       the informal claim on the front page. Note 000014 exists precisely because of this,
+       and tools/lean's own README says the Lean checks "show what a theorem depends
+       on but not whether its statement is the right one". A reader who wants to rely on a result
+       must read the Lean statement, which for note 000182 is about seventy lines.
+
+   2. Coverage varies and is self-reported. The lean/README.md files are the only account
+       of what fraction of each paper is formal.
+
+   3. Nothing has been checked by anyone outside. The repository is two days old at
+       the time of writing, arrived in one commit, and accepts no issues or pull requests, so the
+       ordinary mechanism by which errors surface is absent.
+
+   4. Priority and independence are as the notes state them. Many front pages report
+       others reaching the same result, often naming OpenAI; this report has verified none of
+       those attributions.
+
+8.3 What checking would take
+
+For a reader who wanted to verify one result--note 000182 being the natural candidate on this
+shelf--the path is as follows. The build needs Linux, Git, Bash 4.4, Python 3.11, Lean 4.34.1
+and Mathlib; the papers build with pdfLATEX run three times in a note's tex folder; and a
+note's Lean is checked with python3 check.py polynomial-factoring-under-grh from the
+shared Lean folder in note 000017. Given the size of the Lean, this is a cluster job rather than
+a laptop one.
+
+    Reading, rather than compiling, is the cheaper and probably better first step: Part I of the
+paper is eight pages, and the first half of PolynomialFactoring/Definitions.lean together
+
+                                                            17
+with the first two statements of Statements.lean is about seventy lines and fixes exactly what
+the theorem says.
+
+9 An outside reading of the collection
+
+One public assessment of the repository appeared before this report, on 23 December 2026, from
+the applied-cryptography consultancy Symbolic Software [Sym26]. It is the only substantial
+outside reading this report is aware of, and since it reaches a harsher verdict than anything
+above, it deserves an answer rather than a mention.
+
+     Its thesis is that the titles and the "proved in Lean" badges outrun what the notes establish,
+and that nobody can audit this volume quickly. It presents ten cases, drawn almost entirely from
+Strand I and the first part of Strand II, and calls one of them--note 000006--"pure verification
+theatre". Its closing position is narrower than its opening: AI-assisted theorem proving is
+"genuinely useful for formalizing well-scoped mathematics", and "some of the pure-math and
+complexity notes in this repository check out cleanly", though it names none of them.
+
+Where its quotations come from
+
+The central observation this report would add is about provenance. Its sharpest quotations are
+the repository's own text. Five were checked against the released commit, and each is verbatim
+from the note it criticises.
+
+Table 4: Where the assessment's quotations come from.
+
+Quoted as a finding                                   Found at
+
+"Seven percent is worthless as protection"            000088-.../README.md:9
+FAEST "is assumed to be unforgeable . . . No theorem  000006-faest/SOUNDNESS.md:122
+discharges that assumption"
+eKEM's "different unit, so neither theorem formally   000028-.../lean/README.md:58
+implies the other"
+GoFetch mitigation: "none in this code"               000003-.../README.md:155
+                                                      000090-.../README.md:7
+"57% of the designs . . . were broken, versus 7%"
+
+     The key tower of note 000018 is the same story: the figure C > 222242000 and the sentence
+"These are not schemes that anyone will run" are the first two sentences of that note's own
+front page.
+
+     Reading the SOUNDNESS.md files is a real service, because they are buried and because the
+distance between a note's title and its soundness report is exactly where a reader is misled.
+But the framing--that the overclaiming was uncovered despite the repository--inverts how the
+material was obtained. Section 2 above draws the opposite inference from the same evidence:
+these notes volunteer their own defeats, repeatedly and without being asked.
+
+One figure used unfairly
+
+The assessment reports that note 000014's review "missed 41 of 84 (49 percent)" planted
+conditions. The underlying line, 000014-standards/SOUNDNESS.md:105, reports 43 of 84
+found, and the sentence immediately before the table reads: "As the last line shows, missing
+
+                     18
+conditions are hard to catch this way." That is the note marking its own weakest check. Four
+lines further down the same file reports a different reading that found 52 of 57 planted items,
+and estimates the residue at 80 to 170. The assessment takes the worst of three measurements,
+restates it as a miss rate, and carries over neither the note's warning nor the better pass.
+
+Where it is right, and where it is original
+
+Its central charge is that a Lean theorem can certify something adjacent to the advertised
+property rather than the property itself--by excluding the Rust (000025, 000028), by changing
+the cost model (000028), by idealising the processor (000015), or by assuming the unforgeability
+it appears to prove (000006). That is item 1 of Section 8 below, and it is also the repository's own
+stated thesis: the sentence the assessment quotes from note 000014, a proof about cryptographic
+code is worth no more than the specification it is stated against, is that note's reason for existing.
+
+     Its best original work is on note 000090. Two AI judges were asked which public-key
+designs had been broken, having been told which schemes were broken; the assessment calls
+this "circular AI hindsight", and the objection is sound. It is not something the note says about
+itself, and the headline 57%-versus-7% rests on it.
+
+Two cautions for a reader weighing it
+
+It states both that "nobody has time to audit 222 papers in a week" and that its authors reviewed
+the papers, the LATEX, the soundness reports, the spreadsheets, the hardware tests and the Lean
+for all 222 notes; both cannot hold. And the papers it cites as its own authority--Verification
+Theatre and Verification Facade--are cited by the repository too: note 000007, the note it
+treats most harshly, cites Verification Theatre in its introduction (writeup/1-intro.tex:38),
+note 000002 builds a trusted-base discussion around it (writeup/14-assurance.md:277), and
+note 000012 cites Verification Facade (references.md:1251). The disagreement is narrower
+than it looks: both parties hold that the definitions and the specification are where formal
+verification fails, and differ on whether this collection says so loudly enough.
+
+Why its sample is what it is
+
+A SOUNDNESS.md file exists in exactly seventeen of the 223 notes--000001 to 000016 and 000222,
+which is precisely Strand I--and in no other note in the repository. The same seventeen, and
+only they, carry a REQUIREMENTS.md. The assessment's method is to read those files against
+the front pages, so its reach is bounded by where they exist, and nine of its ten cases fall inside
+that set. The 206 theory notes are not covered by that method at all: their self-criticism lives
+in the front page and in lean/README.md, of which there are 218, where the note states how
+much of the paper is formal and which theorem corresponds to which Lean statement. Note
+000182's is a good specimen--it names the seventy lines that fix the theorem, lists the three
+axioms, and tabulates paper theorems against Lean names, including the row "Section 9: a
+zero-free half-plane is enough".
+
+What it does not cover
+
+The assessment does not mention the Riemann hypothesis, GRH, polynomial factoring, the
+discrete logarithm, integer factoring, note 000182 or [CT26] at any point; its only number-
+
+                                                            19
+theoretic phrase is a grading label from note 000090. Its sample is Strand I together with
+a handful of Strand II notes, which is about a tenth of the collection; Strand IV, where the
+mathematics is, is untouched. Its own closing sentence points there and stops. So the two
+readings are closer to complementary than competing, and nothing in it bears on Section 7.
+
+    It is also independent confirmation of the point made in Section 10: the assessment calls
+000017/encryption.md "the repository's index", links neither to it nor to the repository, and
+offers no portal of its own.
+
+10 How to read the collection
+
+For a reader approaching it fresh:
+
+   1. notes/000000-readme, then notes/000017-.../INDEX.md and its three essays. Half an
+       hour here is worth more than any summary, including this one.
+
+   2. Any note's README. They are short, self-contained, and state their own limitations.
+       This is the collection's real strength.
+
+   3. The accompanying HTML page, at https://www.math.uwaterloo.ca/~mrubinst/
+       anthropic_crypto_notes/, which lists all 223 notes by strand with a one-line description,
+       an abstract that unfolds where the note has a paper, and a link to each folder and paper
+       on GitHub.
+
+    It is worth saying why the third item exists at all. Anthropic published no portal. The
+repository's root README.md is six sentences and links to nothing but its two license files; there
+is no project website, and no URL of any kind. The entry point they did provide is note
+000017--three Markdown essays, read through GitHub's own file browser, which describe the
+notes a paragraph or a clause at a time but cover only 000018 to 000221 and carry no links.
+The only HTML anywhere in the 193,143 files is five per-note files: the concept-map viewers of
+notes 000001 and 000002, their two templates, and a WebAssembly test harness in note 000005.
+A reader who wants to see the whole collection at once, filter it, and jump into it has to build
+that page, or use one somebody else built.
+
+    For this shelf specifically, the single item of interest is note 000182, and within it the
+question of Sections 7.1 and 7.2: what strength of zero-free region the algorithm actually
+consumes, measured against what Cureton and Thorner in fact prove. That comparison is
+not made in the note, which cites [CT26] as an announcement. It is made in Section 7.2
+above, and it comes out flush: the hypothesis the Lean development consumes is exactly the
+statement [CT26] proves. What is left is to read [CT26]'s proof.
+
+References
+
+The works below are cited above as the collection cites them. Where a result is announced
+rather than published, that is noted.
+
+                                                            20
+References
+
+[Rep]     Anthropic. crypto-notes. https://github.com/anthropics/crypto-notes, com-
+[Mat25]   mit a9d52cd, 22 December 2026. Dual-licensed MIT or CC0 1.0.
+
+[Ber70]   The Mathlib community. Mathlib reached two million lines on 28 Octo-
+[CZ81]    ber 2025; a cloc count in the same discussion gives about 1.93 mil-
+          lion lines in total, of which 1.25 million are code. Lean Zulip, #mathlib4
+          > 2 million, https://leanprover-community.github.io/archive/stream/
+          287929-mathlib4/topic/2.20million.html.
+
+          E. R. Berlekamp. Factoring polynomials over large finite fields. Mathematics of
+          Computation 24 (1970), 713­735.
+
+          D. G. Cantor and H. Zassenhaus. A new algorithm for factoring polynomials over
+          finite fields. Mathematics of Computation 36 (1981), 587­592.
+
+[Ron88]   L. Rónyai. Factoring polynomials over finite fields. Journal of Algorithms 9 (1988),
+[Hua91]   391­400.
+[Evd94]
+[CH00]    M.-D. A. Huang. Generalized Riemann hypothesis and factoring polynomials over
+[IKS09]   finite fields. Journal of Algorithms 12 (1991), no. 3, 464­481. The source of the
+          nonresidue construction that is note 000182's only use of GRH.
+
+          S. A. Evdokimov. Factorization of polynomials over finite fields in subexponential
+          time under GRH. In ANTS-I, Lecture Notes in Computer Science 877 (1994),
+          209­219. This is the [Evd94] of note 000182, and the source of the bound (2).
+
+          Q. Cheng and M.-D. Huang. Factoring polynomials over finite fields and stable
+          colorings of tournaments. In ANTS IV (2000).
+
+          G. Ivanyos, M. Karpinski and N. Saxena. Schemes for deterministic polynomial
+          factoring. In ISSAC 2009.
+
+[IKRS12]  G. Ivanyos, M. Karpinski, L. Rónyai and N. Saxena. Trading GRH for alge-
+          bra: algorithms for factoring polynomials and related structures. Mathematics of
+          Computation 81 (2012).
+
+[FSW26]   C. Frei, E. Sofos and M. Widmer. Some applications of the quasi-Riemann hy-
+          pothesis to class groups and small generators of number fields. arXiv:2610.18491
+          (2026). The effective Chebotarev theorem through which note 000182 converts a
+          zero-free half-plane into a usable prime.
+
+[CT26]    D. Cureton and J. Thorner. A quasi-Riemann hypothesis for Dedekind zeta
+          functions. Preprint, Hexagon 2610.00200, version 2 (2026). Cited by note 000182
+          as an announcement; the preprint states the theorem outright, for Re s > 31/32,
+          and reports it formalised in Lean.
+
+[Ope26a]  OpenAI. Deterministic polynomial factorization over prime fields. Preprint in the
+          repository openai/math, 4 October 2026. Cited by note 000182, which reports
+          that it obtains polynomial time over prime fields given small auxiliary primes.
+
+            21
+[Ope26b] OpenAI. The extended Riemann hypothesis for Dedekind zeta functions. Preprint,
+                OpenAI Math Release, 11 December 2026. Announced.
+
+[Liu26]  B. Liu. An alternative proof of the extended Riemann hypothesis for Dedekind
+         zeta functions. arXiv:2612.21460 (2026). Announced.
+
+[Tan26]  Q. Tang. Deterministic polynomial-time factorization over finite fields. Preprint,
+         Hexagon 2611.00135, version 3 (2026). Cited by note 000182, which reports that it
+         extends [Ope26a] from prime fields to all finite fields, taking the auxiliary primes
+         from the half-plane of [CT26].
+
+[Spa26]  P.-J. Spaenlehauer. Deterministic root-finding over finite fields with elliptic curves.
+         arXiv:2610.32508 (2026). Cited by note 000182, which reports that it is fast when
+         given an elliptic curve such that both it and its twist have smooth order.
+
+[IR89]   R. Impagliazzo and S. Rudich. Limits on the provable consequences of one-way
+         permutations. In STOC 1989.
+
+[Ale03]  M. Alekhnovich. More on average case vs approximation complexity. In FOCS
+         2003.
+
+[Sho94]  P. W. Shor. Algorithms for quantum computation: discrete logarithms and factor-
+         ing. In FOCS 1994.
+
+[GPSV18] S. Galbraith, L. Panny, B. Smith and F. Vercauteren. Quantum equivalence of the
+                DLP and CDHP for group actions. arXiv:1812.09116.
+
+[MZ22]   H. Montgomery and M. Zhandry. Full quantum equivalence of group action DLog
+         and CDH, and more. In ASIACRYPT 2022.
+
+[BDIR18] F. Benhamouda, A. Degwekar, Y. Ishai and T. Rabin. On the local leakage
+                resilience of linear secret sharing schemes. In CRYPTO 2018.
+
+[PS19]   P. Pollack and E. Schorn. Dirichlet's proof of the three-square theorem: an
+         algorithmic perspective. Mathematics of Computation 88 (2019).
+
+[Sym26]  Symbolic Software. Anthropic's cryptography dump: what the notes actually
+         establish. Blog post, 23 December 2026, https://symbolic.software/blog/
+         2026-12-23-anthropic-crypto-dump/. The outside assessment discussed in Sec-
+         tion 9; quotations above are from that page as read on 24 December 2026.
+
+[VCV]    VCVio: a Lean library for cryptographic games. https://github.com/
+         Verified-zkEVM/VCVio; ePrint 2024/1819. Reconciled with the notes' own models
+         in note 000222.
+
+[NSA26] National Security Agency. Immediate actions to push toward post-quantum cryp-
+                tography. Advisory of 1 December 2026. The occasion for notes 000002 and 000016.
+
+         22
+

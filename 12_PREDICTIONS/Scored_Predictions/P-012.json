@@ -1,0 +1,20 @@
+{
+ "prediction": {
+  "id": "P-012",
+  "ts": "2026-12-27T03:31:09.100690+00:00",
+  "statement": "NEAR close price will be higher 24h after this prediction because realized funding is negative and prior24h return is negative (funding-squeeze interaction).",
+  "confidence": 0.6,
+  "horizon": "24h",
+  "basis": "M14 pooled study: negative funding + prior24h down had +6.58% mean forward24h, 75% winrate (small overlapping sample)",
+  "status": "miss",
+  "ref_price": 2.231,
+  "expires_utc": "2026-12-28T03:31:09.100701+00:00",
+  "resolution": "NEAR close 2.238 -> 2.181",
+  "resolved_ts": "2026-12-28T03:14:09.819984+00:00",
+  "resolution_market_ts": 1798426800000,
+  "resolution_px": 2.181
+ },
+ "hit": false,
+ "detail": "close 2.18 vs ref 2.231 \u2014 funding-squeeze interaction directional call fails; consistent with matched-control retraction of funding edge",
+ "scored_utc": "2026-12-28T03:32:17.292175+00:00"
+}

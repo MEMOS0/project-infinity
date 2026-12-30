@@ -1,0 +1,4 @@
+
+## 2026-12-29 18:35 UTC — # Rejection quality — excess-return correction (Dec-29)
+
+Raw 24h protective rate 91.8% was INFLATED by bear tape (everything fell, so every rejection looks smart). Correcting each rejection's coin return by BTC's same-window return: xs-adjusted protective 75.5% (37/49). Honest number is lower but still solid. n=49 passes examination threshold; not proof. Key subfinding: funding-driven rejections were a 4h COIN FLIP (50%) — funding as rejection reason has no short-horizon information. Cost/depth/regime rejections near-perfect even xs-adjusted. Implication for PT14/15: keep cost/depth/regime gates strict; treat funding gates as weak evidence. Caveat: xs correction uses BTC as beta proxy; coins have beta>1 so true protective rate is somewhat between 75.5 and 91.8 — refinement needs per-coin beta.

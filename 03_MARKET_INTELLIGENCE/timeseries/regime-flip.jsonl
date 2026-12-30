@@ -1,0 +1,15 @@
+{"btc28d_now": -18.2, "sig6_slope_positive": true, "vol_ratio_dn_up": 0.61, "sig2_accumulation": true, "sig4_rally_holding": true, "n_signals": 3, "ts": "2026-12-28T01:39:48.757653+00:00"}
+{"btc28d_now": -18.2, "sig6_slope_positive": true, "vol_ratio_dn_up": 0.61, "sig2_accumulation": true, "sig4_rally_holding": true, "n_signals": 3, "ts": "2026-12-28T01:39:48.776401+00:00"}
+{"vol_ratio_dn_up": 0.86, "vol_ratios_3windows": [0.86, 0.66, 1.08], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-28T07:11:57.031388+00:00"}
+{"vol_ratio_dn_up": 0.86, "vol_ratios_3windows": [0.86, 0.66, 1.08], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-28T07:11:57.035762+00:00"}
+{"vol_ratio_dn_up": 1.06, "vol_ratios_3windows": [1.06, 0.65, 1.01], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-28T13:11:57.020727+00:00"}
+{"vol_ratio_dn_up": 0.91, "vol_ratios_3windows": [0.91, 0.68, 1.04], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-28T19:11:57.004807+00:00"}
+{"vol_ratio_dn_up": 1.09, "vol_ratios_3windows": [1.09, 0.66, 0.83], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-29T01:11:56.988431+00:00"}
+{"vol_ratio_dn_up": 1.03, "vol_ratios_3windows": [1.03, 0.67, 0.83], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-29T06:12:38.721106+00:00"}
+{"vol_ratio_dn_up": 1.03, "vol_ratios_3windows": [1.03, 0.67, 0.83], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-29T06:12:41.061885+00:00"}
+{"btc28d_now": -21.1, "sig6_slope_positive": true, "vol_ratio_dn_up": 1.14, "vol_ratios_3windows": [1.14, 0.62, 0.81], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 2, "ts": "2026-12-29T12:12:41.054141+00:00"}
+{"btc28d_now": -20.6, "sig6_slope_positive": true, "vol_ratio_dn_up": 1.12, "vol_ratios_3windows": [1.12, 0.55, 0.82], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 2, "ts": "2026-12-29T18:12:41.049598+00:00"}
+{"btc28d_now": -19.4, "sig6_slope_positive": false, "vol_ratio_dn_up": 1.13, "vol_ratios_3windows": [1.13, 0.56, 0.8], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-30T00:12:41.039737+00:00"}
+{"btc28d_now": -18.6, "sig6_slope_positive": false, "vol_ratio_dn_up": 1.1, "vol_ratios_3windows": [1.1, 0.56, 0.77], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-30T06:09:36.960580+00:00"}
+{"btc28d_now": -18.6, "sig6_slope_positive": false, "vol_ratio_dn_up": 1.1, "vol_ratios_3windows": [1.1, 0.56, 0.77], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-30T06:09:38.309371+00:00"}
+{"btc28d_now": -18.2, "sig6_slope_positive": false, "vol_ratio_dn_up": 1.06, "vol_ratios_3windows": [1.06, 0.57, 0.76], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2026-12-30T12:09:38.306997+00:00"}

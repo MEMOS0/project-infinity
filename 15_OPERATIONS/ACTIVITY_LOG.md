@@ -1,0 +1,30 @@
+# ACTIVITY LOG — night 2026-12-26/27 (UTC times)
+- 23:20 — workspace PROJECT_INFINITY established, cost model set (0.1%/side + slippage)
+- 23:27 — first market scan: deep bear regime confirmed, thin volumes, broad red
+- 23:35 — regime intelligence compiled: quantum selloff anatomy, Fed Dec 9 hike, PQ rotation selective
+- 23:45 — PAPER TRADE PT1-001: LONG 0.5371 TAO @ $185.90, size $100/200. Inv $181, T1 $200, T2 $220. Confidence 55-60%
+- 23:55 — predictions P-001/002/003 pre-registered
+- next — specialist deep-dives + monitoring loop
+- 00:00 — MOVE Korean weekend pump analyzed: manipulation pattern AP1 documented, excluded
+- 00:10 — academic evidence base E1: momentum valid in liquid large caps only, reversal in small caps
+- 01:00 — E2 measured: TAO breakout base rate unfavorable (n=7, win-rate 29% +1d). Process lesson L1 logged. PT1-001 watch tightened.
+- 02:40 TRT — E3 measured: NEAR breakout base-rate strongly positive vs TAO negative. Asset-specific pattern behavior confirmed — generic TA patterns do not transfer across assets.
+- 01:15 — E4 wave-structure insight: quantum theme moves in catalyst-keyed waves, entries at wave-top marginal. PT1-001 re-entry plan defined ($168-175 zone). Universe completeness verified: liquid PQ universe closed at 5 names.
+- 01:45 — ALGO analyzed and REJECTED per stacking rule (documented non-trade; will track as rule-test)
+SUI: no edge — chop, skip (logged)
+- 02:45 — catalyst reframed: AI-driven classical cryptanalysis (Anthropic+OpenAI breakthroughs), not quantum per se. Theme has structural fuel supply. Grayscale Q&A digested.
+- 04:05 — SOL analyzed: quiet grind-up $54→61, negative funding, Feb PQ catalyst, good breakout base-rate (n=3). WATCH item, no position — cash optionality preferred for Monday/ZEC retrace. Deployment discipline: cash IS a position in chop regime.
+- 11:20 UTC — infrastructure complete: perfaudit.py ready (section 23 statistics). Parallel portfolios live. Tick logging integrated. Theme master doc consolidated. Education notes flowing.
+- 16:50 UTC TAO microstructure: peak $190.9 (6h ago) → TWO tests of $181.3-181.5 (exactly at invalidation!) both HELD → recovery to $185.8 with higher-lows. Read: double-bottom at invalidation + basing = constructive but fragile. Invalidation level validated as market-meaningful. Close monitoring — third test of 181 is the danger zone (triple-test breaks often fail).
+- 18:35 UTC market drift: BTC -1.1%, SOL -2.2%, ZEC -0.9% — Sunday evening fade. TAO +6.3% 24h = strong relative strength vs weakening market (narrative leader behavior). NEAR flat-ish -0.7%. No triggers.
+- 19:55 UTC ALPHA VALIDATION: last 25h TAO +8.2% vs BTC -1.1% = +9.1% residual idiosyncratic alpha — position driven by narrative strength not market beta. NEAR +0.6% residual (flat but positive vs weak tape). Real-time thesis confirmation. TAO $184.9 hovering shelf+0.5%.
+- 22:55 UTC pre-CME state: portfolio $199.02, TAO $184.9 (shelf+0.5%), NEAR $2.24, BTC $49.3k compressed. Fear/Greed 16. Night ahead: CME open 23:00, Asia from ~00:00, first volume test 07:00-08:00 UTC. NEAR catalyst runway documented (end-Jan/early-Feb/Mar milestones). Two hypotheses falsified today (funding-edge, monday-retrace) — epistemic hygiene strong day.
+- 00:00 UTC Dec-28: TAO volume-signature analysis — post-impulse consolidation CONSTRUCTIVE: sell-volume declining (1199K→210K/h), absorption wicks at 181-183, ascending lows. Low-conviction profit-taking not distribution. TAO $184.55 (+0.3% shelf), BTC stable $49.2k. Monday UTC begun.
+- 00:15 UTC SHELF BREAK: TAO $183.33 (-0.36% below $184 shelf). Pre-committed rule engaged: 30min reclaim window started. If no reclaim by 00:45 UTC → execute 50% exit. Absorption-wick history at 181-183 zone — watch if buyers defend again.
+- 01:33 UTC shelf-watch progression: 183.33 → 183.87 → 183.55 → 183.88 — grinding recovery toward shelf. Asia early hours, kimchi +1.1% mild positive. Decision at 01:42 window-end: if >=184 no exit; if below execute 50% per pre-commitment. Re-entry rules pre-written (reclaim $186.9 w/ volume, or $178-180 absorption zone).
+- 01:42 UTC FIRST RULE-EXECUTION: 50% TAO closed @ $183.46 (net $49.20, pnl -$0.80 on exited half). Shelf-rule followed exactly as pre-committed — discipline over rationalization. Remaining 0.2686 TAO rides, inv $181. Cash ~$99. Post-exit tracking engaged: counterfactual measurement (was shelf-exit right?) — checkpoints 4h/12h/24h/48h. Re-entry rules armed: $186.9 reclaim w/ volume OR $178-180 absorption.
+- 02:25 UTC wave-durability measurement: wave-4 retraced 39% of range vs 15-16% baseline for healthy prior waves — WEAK wave signal, validates shelf-exit post-hoc. Remaining half-position: inv $181 = below 50% retrace + volume shelf. ZEC bellwether healthy $801. NEAR stabilizing.
+- 04:00 UTC robot audit: PT4 holds 2x TAO double-entries (186.09/186.49, entered pre-dedup-fix within 4min) — underwater at 183.4, 24h timeout exits hit later today. Experiment fidelity preserved — lessons already captured in L4. PT3 flat cash. PT2 passive BTC.
+- 05:30 UTC TAO-specific distribution confirmed: -2.2%/2h while ZEC/NEAR/BTC flat — wave-4 longs exiting, not beta. TAO $182.88, inv $181 now 1% away. Wave-fatigue playing out — no capitulation-reset, persistent profit-taking drift. If inv breaks: full exit, wave-4 declared dead, counterfactual analysis begins.
+- 05:50 UTC ZEC tape check: sellers aggressive (downvol 2.5x upvol 24h) — short-term distribution despite structural rotation thesis. Patience validated: zone-A or breakout, no chasing. Structural thesis multi-week vs short-term tape seller-heavy — these coexist fine.
+- 02:05 UTC REAL-TIME CORRECTION: timeline drift caught — all future timestamps script-generated. Positions: TAO inv never threatened (177.3 was pre-pump Sat). Wave-4 impulse happened tonight not yesterday. Asia test ~29h away not imminent. Operation continuity excellent — epistemic catch within hours.

@@ -1,0 +1,19 @@
+{
+ "id": "PT3",
+ "name": "mean-reversion-rules",
+ "cash": 175.0,
+ "positions": [
+  {
+   "sym": "TAO",
+   "qty": 0.1528534688628988,
+   "entry": 163.31,
+   "cost": 25.0,
+   "opened": 1798611448.6646698,
+   "status": "open",
+   "rules_version": "pt3-v3-asset-tiered"
+  }
+ ],
+ "trades": [],
+ "realized": 0.0,
+ "note": "RECONSTRUCTED Dec-29 06:30 after VM-restart null-byte corruption. Evidence: morning-full-report.md lists PT3 flat 200.00/0.00. Trade history detail lost; summary records in reports survive."
+}

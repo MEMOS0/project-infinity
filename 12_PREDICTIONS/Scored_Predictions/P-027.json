@@ -1,0 +1,21 @@
+{
+ "prediction": {
+  "id": "P-027",
+  "created_utc": "2026-12-27T20:06Z",
+  "asset": "TAO",
+  "statement": "Despite verified runtime-v603 activation, TAO will underperform BTC over the next4h from 20:05 UTC because the upgrade has no immediate direct TAO value-accrual mechanism and key emission gates remain dormant.",
+  "confidence": 0.55,
+  "basis": "primary-chain activation at first spec603 block9816432; TAO ~186.81, BTC ~50062.7 at20:05; no trade because price remains inside value area and below acceptance",
+  "status": "hit",
+  "score_after_utc": "2026-12-28T00:05Z",
+  "ts": "2026-12-27T20:06:00+00:00",
+  "auto": "TAO_underperforms_BTC_4h_from_2026-12-27T20:05Z",
+  "mechanism_correction": "2026-12-27T21:05Z: premise partly wrong. FlowGateEnabled remains false, but FlowPriceLiquidityK was activated at 20:07:24 UTC to 3000 TAO and FlowPriceMaturityLambda is 1.0, so a live Stage-1 emission-distribution regime change exists. Outcome scoring remains valid but mechanism attribution must account for this error.",
+  "mechanism_correction_2": "2026-12-27T22:16Z pre-outcome correction: FlowPriceLiquidityK was reduced from3000 to1000 TAO by root multisig at block9817013 / 21:56:48 UTC, only ~1h49m after activation. Thus the scoring window contains two different emission-distribution regimes: K3000 for most of the first ~1.8h and K1000 thereafter. This further weakens single-mechanism attribution.",
+  "scored_utc": "2026-12-28T00:05:37.852500+00:00",
+  "score_detail": "TAO -2.86% vs BTC -1.87% from 20:05 activation baselines"
+ },
+ "hit": true,
+ "detail": "TAO -2.86% vs BTC -1.87% from 20:05 activation baselines",
+ "scored_utc": "2026-12-28T00:05:37.852500+00:00"
+}

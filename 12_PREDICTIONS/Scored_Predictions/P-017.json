@@ -1,0 +1,22 @@
+{
+ "prediction": {
+  "id": "P-017",
+  "ts": "2026-12-27T08:14:51.731005+00:00",
+  "statement": "ETH trades above 1603.5 before it trades below 1582.3 within 72h as Hegota PQAI spec-window catalyst, negative funding, and deep liquidity resolve the 1591.5 resistance zone upward.",
+  "confidence": 0.52,
+  "horizon": "72h",
+  "basis": "SETUP-15 conditional probe: slightly negative funding, strong buy aggression, Dec-29 Hegota spec target, deep liquidity; confidence capped by BTC resistance and no-volume confirmation yet",
+  "entry_ref": {
+   "sym": "ETH",
+   "entry": 1592.5,
+   "up_barrier": 1603.5,
+   "down_barrier": 1582.3
+  },
+  "status": "hit",
+  "scored_utc": "2026-12-27T12:02:11.176854+00:00",
+  "score_detail": "high 1603.5 touched before low 1582.3"
+ },
+ "hit": true,
+ "detail": "high 1603.5 touched before low 1582.3",
+ "scored_utc": "2026-12-27T12:02:11.176854+00:00"
+}

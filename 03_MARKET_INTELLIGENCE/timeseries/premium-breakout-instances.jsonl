@@ -1,0 +1,4 @@
+{"event": "breakout_detected", "ts": "2026-12-30 05:15:50", "ts_epoch": 1798607749.474658, "breakout_px": 48708.1, "prior_high": 48502.8, "premium_bp": -46.77541519646833, "premium_sign": "negative", "marks": {}}
+{"event": "mark_m20", "instance_ts": "2026-12-30 05:15:50", "premium_sign": "negative", "fwd_pct": -0.26}
+{"event": "mark_h1", "instance_ts": "2026-12-30 05:15:50", "premium_sign": "negative", "fwd_pct": 0.137}
+{"event": "mark_h2", "instance_ts": "2026-12-30 05:15:50", "premium_sign": "negative", "fwd_pct": -0.181}

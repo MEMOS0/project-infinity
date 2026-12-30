@@ -1,0 +1,19 @@
+{
+ "prediction": {
+  "id": "P-024",
+  "ts": "2026-12-27T18:06:33.039363+00:00",
+  "statement": "BTC will not trade above 50,625 before 21:00 UTC, because the 17:58 impulse shows short-covering/low-participation characteristics rather than confirmed spot-led acceptance.",
+  "confidence": 0.57,
+  "horizon": "3h",
+  "basis": "live microstructure: OI down, Coinbase discount not improving, 24h volume z negative, visible sell depth; small-sample impulse study favors initial fade",
+  "status": "hit",
+  "auto": "BTC_high_below_50625_until_2026-12-27T21:00Z",
+  "resolution": "BTC did not trade above 50625 before 21:00 UTC",
+  "resolved_ts": "2026-12-27T21:10:12.374953+00:00",
+  "resolution_market_ts": 1798405200000,
+  "resolution_px": null
+ },
+ "hit": true,
+ "detail": "BTC max high in window 18:00-21:00 UTC was 50335.2 \u2014 never approached 50625 barrier. Impulse correctly diagnosed as short-covering without acceptance.",
+ "scored_utc": "2026-12-28T02:11:59.685459+00:00"
+}

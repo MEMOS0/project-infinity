@@ -1,0 +1,2 @@
+{"ts": "2026-12-27T13:34:46.789542+00:00", "position_id": "PT1-006", "sym": "SUI", "geometry": "tight_small", "stop_pct": -1.2, "target_pct": 2.0, "status": "stop", "exit_ts": "2026-12-27T13:34:46.789520+00:00", "exit_px": 0.5718, "written": true}
+{"ts": "2026-12-27T13:34:47.363168+00:00", "position_id": "PT1-007", "sym": "PEPE", "geometry": "tight_small", "stop_pct": -1.5, "target_pct": 2.0, "status": "stop", "exit_ts": "2026-12-27T13:34:47.363147+00:00", "exit_px": 3.777e-06, "written": true}

@@ -1,0 +1,461 @@
+{
+ "purpose": "Archive failed/disproven/deprecated hypotheses so the system does not rediscover them under new wording. Every rejected idea keeps evidence, test window, failure mode, and keyword fingerprint.",
+ "updated_utc": "2026-12-27T21:50:34.174841+00:00",
+ "entries": [
+  {
+   "id": "G-001",
+   "status": "deprecated-negative-expectancy",
+   "hypothesis": "Simple candle+volume breakout chasing is a positive expectancy entry method.",
+   "keywords": [
+    "breakout",
+    "volume spike",
+    "candle chase",
+    "simple momentum entry"
+   ],
+   "evidence": "forward24 mean -1.93%, winrate31%, n45 in current asset universe; robot PT4 realized -$3.03 before suspension",
+   "failure_mode": "late entries after public momentum are noise/liquidity-providing rather than edge",
+   "surviving_variant": "only catalyst/acceptance/multi-venue confirmation may justify momentum; raw breakout alone banned"
+  },
+  {
+   "id": "G-002",
+   "status": "disproven-as-general-rule",
+   "hypothesis": "Weekend pumps broadly fade on Monday, so Monday is an automatic exit/short edge.",
+   "keywords": [
+    "monday fade",
+    "weekend pump retrace",
+    "automatic monday exit"
+   ],
+   "evidence": "extended replication of 140 cases after >3% weekends showed positive Monday means; original 4/4 observation was small-n/regime artifact",
+   "failure_mode": "overgeneralized small sample",
+   "surviving_variant": "no generalized Monday rule; use acceptance/orderflow/invalidation only"
+  },
+  {
+   "id": "G-003",
+   "status": "implementation-refuted",
+   "hypothesis": "Tight +3/-3 mean-reversion barriers capture the post-crash rebound edge.",
+   "keywords": [
+    "tight mean reversion",
+    "+3/-3 barrier",
+    "crash rebound tight target"
+   ],
+   "evidence": "raw rebound edge existed after <=-4% drops, but exact tight implementation destroyed it; wider/crash-only designs looked better",
+   "failure_mode": "costs/noise consume small targets; entry/exit geometry matters more than raw directional edge",
+   "surviving_variant": "crash-only wide-barrier designs remain forward experiments"
+  },
+  {
+   "id": "G-004",
+   "status": "unsupported-as-universal-edge",
+   "hypothesis": "Negative funding is generically bullish across assets.",
+   "keywords": [
+    "negative funding bullish",
+    "universal funding squeeze",
+    "funding contrarian"
+   ],
+   "evidence": "asset-specific validation differs sharply: TAO strong small-sample, SUI extreme marginal, ALGO suggestive, STRK unreliable, VVV confounded by uptrend",
+   "failure_mode": "asset/regime heterogeneity and overlapping event windows",
+   "surviving_variant": "asset-specific probe weighting only; never standalone normal-size trigger"
+  },
+  {
+   "id": "G-005",
+   "status": "weak/refuted-as-large-edge",
+   "hypothesis": "ETH captures large beta from broad post-quantum narrative news.",
+   "keywords": [
+    "eth quantum beta",
+    "anthropic pq eth pump",
+    "eth broad pq narrative"
+   ],
+   "evidence": "after Anthropic-note proxy window ETH underperformed BTC by ~1.4pp over72h while ZEC/STRK outperformed massively",
+   "failure_mode": "small-cap narrative beta is not the same as ETH direct implementation beta",
+   "surviving_variant": "ETH event trades must be direct implementation/spec events and modest sized"
+  },
+  {
+   "id": "G-006",
+   "status": "unsupported",
+   "hypothesis": "High intuition shadow scores are already predictive enough to affect sizing.",
+   "keywords": [
+    "shadow score sizing",
+    "intuition score trading",
+    "high score entry"
+   ],
+   "evidence": "early exploratory validation showed negative correlations with forward returns in tiny overlapping samples",
+   "failure_mode": "unvalidated composite weights / possible inversion or noise",
+   "surviving_variant": "shadow-only forward collection; no inversion and no sizing influence"
+  },
+  {
+   "id": "G-007",
+   "status": "refuted-simple-rule",
+   "hypothesis": "When BTC leads alts over the prior 4h, BTC should be preferred over altcoin probes forward.",
+   "keywords": [
+    "btc leadership",
+    "btc-led regime",
+    "prefer btc over alts",
+    "btclead"
+   ],
+   "evidence": "aligned hourly test n~596 BTC-lead cases: forward median-alt minus BTC mean -0.017pp at4h and +0.084pp at24h, no meaningful difference",
+   "failure_mode": "leadership breadth alone is not predictive; may require volatility/liquidity interaction or asset selection",
+   "surviving_variant": "no simple BTC-lead allocation rule; test richer regime interactions before use"
+  },
+  {
+   "id": "G-008",
+   "status": "rejected-current-candidate",
+   "hypothesis": "Extremely negative funding in a small-cap pump coin is automatically short-squeeze fuel.",
+   "keywords": [
+    "extreme negative funding squeeze",
+    "small cap funding squeeze",
+    "chronic negative funding",
+    "bigtime squeeze"
+   ],
+   "evidence": "BIGTIME funding is chronically negative (941/991 rows negative); extreme negative overlap n11 fwd4h mean -0.64%/win45%, nonoverlap extreme cases mostly negative; books extremely thin and no catalyst",
+   "failure_mode": "baseline funding distortion plus illiquidity; funding is structural carry rather than unusual positioning signal",
+   "surviving_variant": "only consider if negative funding is abnormal versus asset-specific baseline, liquidity is adequate, and spot acceptance confirms"
+  },
+  {
+   "id": "G-009",
+   "status": "refuted-broad-variant",
+   "hypothesis": "Broad negative funding in ALGO is bullish without additional conditioning.",
+   "keywords": [
+    "algo negative funding",
+    "broad funding squeeze algo",
+    "unconditioned algo funding edge"
+   ],
+   "evidence": "Dec-27 funding-sign study: ALGO funding below -1bp n41 had fwd24 mean -1.07%, median -1.86%, winrate 41.5%; negative-any also weak/flat in median terms.",
+   "failure_mode": "regime/condition omission; earlier suggestive result likely depended on narrower bucket/window or noise",
+   "surviving_variant": "ALGO funding may only be reconsidered if exact pre-specified conditional variant is forward-validated; no broad negative-funding entry"
+  },
+  {
+   "id": "G-010",
+   "status": "refuted-current-variant",
+   "hypothesis": "Extreme negative funding in NEAR is a buyable squeeze signal by itself.",
+   "keywords": [
+    "near negative funding",
+    "near funding squeeze",
+    "extreme funding near"
+   ],
+   "evidence": "Dec-27 asset-specific validation: NEAR funding <-1bp n6 had fwd24 mean -1.07%, median -0.90%, winrate 16.7%; broad negative median only +0.02%.",
+   "failure_mode": "small sample plus wrong asset-specific positioning structure; negative funding may reflect persistent bearish pressure rather than squeeze fuel",
+   "surviving_variant": "NEAR requires non-funding catalyst/acceptance; no funding-only re-entry"
+  },
+  {
+   "id": "G-011",
+   "status": "refuted-cost-adjusted-short-horizon",
+   "hypothesis": "Broad negative funding is a standalone buy signal for 1-4h longs.",
+   "evidence": "TAO/PEPE/SUI broad-negative fwd4 means only about +0.21-0.28%, at or below realistic roundtrip execution cost; PEPE <-1bp fwd4 mean +0.03%.",
+   "surviving_variant": "24h patient probes with structure-aware exits or short-horizon entries requiring independent acceptance/orderflow proof"
+  },
+  {
+   "id": "G-012",
+   "status": "refuted-current-regime",
+   "hypothesis": "Extreme Fear & Greed readings are standalone contrarian buy signals.",
+   "keywords": [
+    "fear",
+    "greed",
+    "sentiment",
+    "contrarian",
+    "extreme fear"
+   ],
+   "evidence": "In available ~100d structural-bear sample, BTC forward returns after F&G <=20 were negative: 1d mean -0.75%, 3d -1.88%, 7d -5.22%, 7d winrate 26%.",
+   "surviving_variant": "fear may fuel squeezes only after price acceptance/absorption is independently proven",
+   "graveyard_date": "2026-12-27",
+   "recheck_after": "2027-01-10"
+  },
+  {
+   "id": "G-013",
+   "status": "refuted-overlap-artifact",
+   "hypothesis": "ZEC extreme negative funding plus prior-24h decline is a standalone squeeze-long signal.",
+   "keywords": [
+    "ZEC",
+    "negative funding",
+    "prior down",
+    "squeeze",
+    "funding interaction"
+   ],
+   "evidence": "Overlapping sample looked strong (n6 median +9.7%), but non-overlapping 24h-spaced events were n3 with median forward -4.89% and BTC-adjusted median -4.53pp; only one large positive right-tail event.",
+   "surviving_variant": "requires independent structural absorption/acceptance and much larger non-overlap sample",
+   "graveyard_date": "2026-12-27",
+   "recheck_after": "2027-01-10"
+  },
+  {
+   "id": "G-014",
+   "status": "refuted-asset-specific-current-window",
+   "hypothesis": "ZEC 790-795 support wicks followed by hourly rebounds are sufficient absorption evidence for a long.",
+   "keywords": [
+    "ZEC",
+    "support test",
+    "absorption",
+    "wick rebound",
+    "790",
+    "795"
+   ],
+   "evidence": "n11 non-overlapping support-touch events in available window had fwd24 mean -2.16%, median -0.70%, winrate 36%.",
+   "surviving_variant": "support plus independent multi-venue bid absorption/orderflow and resistance acceptance; not support alone",
+   "graveyard_date": "2026-12-27",
+   "recheck_after": "2027-01-10"
+  },
+  {
+   "id": "G-015",
+   "status": "refuted-expanded-sample-current-regime",
+   "hypothesis": "BTC round-level breakout closes are positive expectancy momentum entries.",
+   "keywords": [
+    "BTC",
+    "round level",
+    "50k",
+    "breakout",
+    "momentum",
+    "psychological level"
+   ],
+   "evidence": "n72 round-level cross events in current structural-bear window: fwd4 mean -0.10%, fwd24 mean -0.39%; quality+volume subset fwd24 mean -0.82%/win30%. 125d BTC cache validation n30 thinned meaningful round-level breakouts: fwd72 mean -1.55%/win33% (p~0.042); BTC-28d-negative subset n19 fwd72 mean -2.00%/win26%.",
+   "surviving_variant": "round-level reclaim may be regime context only after retest/acceptance; not direct entry",
+   "graveyard_date": "2026-12-27",
+   "recheck_after": "2027-01-10"
+  },
+  {
+   "id": "G-016",
+   "date": "2026-12-27",
+   "hypothesis": "High-volume mild dumps are buyable asset-specific mean-reversion opportunities over 1-4h",
+   "status": "refuted-as-alpha",
+   "evidence": "Canonical structural-bear sample: raw fwd4 mean +0.58% but BTC-adjusted excess mean +0.03%; negative-body excess +0.10%; costs exceed typical excess. Lower-close subset mean excess +0.30% but median +0.01%, insufficient for execution.",
+   "lesson": "Always beta-adjust same-window returns before treating a rebound pattern as edge. General high-volume-dump buying must not be rediscovered as a new long setup; only explicitly labeled forward shadow research may continue."
+  },
+  {
+   "id": "G-IMPULSE-CATCHUP-001",
+   "status": "unsupported-after-thinning",
+   "hypothesis": "Buying assets that lag a broad BTC impulse captures reliable 24h catch-up alpha.",
+   "keywords": [
+    "laggard catch-up",
+    "sympathy move",
+    "rotation catch-up",
+    "BTC impulse laggard"
+   ],
+   "evidence": "Naive clustered fwd24 excess +1.11pp/t2.37 collapsed after72h thinning to +0.61pp/t0.71; episode-level lag-minus-lead mean +0.03pp/n7.",
+   "failure_mode": "cross-sectional pseudoreplication and episode clustering; leaders instead have better short-horizon fwd4 evidence",
+   "surviving_variant": "none yet; do not buy TAO or any laggard merely because it underperformed a broad impulse"
+  },
+  {
+   "id": "G-IMPULSE-CHASE-001",
+   "status": "unsupported-small-sample-live-forward-negative",
+   "hypothesis": "A sudden vertical one-minute broad-market impulse is a good immediate chase entry.",
+   "keywords": [
+    "sudden spike chase",
+    "vertical impulse momentum",
+    "one-minute pump continuation",
+    "broad impulse breakout entry"
+   ],
+   "evidence": "tiny backtest plus first live forward: Dec27 17:58 broad impulse f1h BTC -0.296%, ETH -0.491%, SOL -0.131%, XRP -0.371%, DOGE -0.426%, ADA -0.472%; earlier tiny sample BTC/ETH fwd15 negative.",
+   "failure_mode": "impulse-close entries buy the liquidity vacuum/short-covering spike before retest; first-stage selective leadership is a different phenomenon",
+   "surviving_variant": "wait for retest/acceptance and separate broad beta spikes from nonimpulsive narrative leadership"
+  },
+  {
+   "id": "G-FRESH-FUNDING-001",
+   "status": "unsupported-direct-print-control-validation",
+   "hypothesis": "A fresh transition into extreme negative funding is a reliable slow short-squeeze long edge.",
+   "keywords": [
+    "fresh negative funding squeeze",
+    "first funding flip long",
+    "extreme negative funding rebound",
+    "funding transition squeeze"
+   ],
+   "evidence": "Direct OKX funding-print reconstruction Dec27 (551 rows/19 assets/~10d): same-time fresh-minus-neutral BTC-adjusted returns were -1.21pp mean/-0.72pp median at24h, +0.21/-0.04 at48h, +1.15/-0.34 at72h; no median-supported edge. Chronic funding consistently worse.",
+   "failure_mode": "negative funding often marks persistent bearish positioning/carry or adverse selection rather than imminent squeeze; rare fat-tail rebounds inflate means",
+   "surviving_variant": "funding can still be context inside asset-specific positioning/liquidity/acceptance composites, but never standalone sizing authority; PT11/PT12 forward shadows decide whether any fresh-vs-chronic distinction survives out-of-sample",
+   "added_utc": "2026-12-27T21:50:34.174828+00:00"
+  },
+  {
+   "id": "G-CRASH-ASSETSEL-001",
+   "hypothesis": "In systemic crashes, buying the deepest-dumped coins beats buying the broad basket (asset-selection alpha)",
+   "verdict": "refuted-same-episode-control",
+   "evidence": "Deep-dump vs other coins same-episode fwd24 median -0.59pp; rebound is broad beta not selection alpha. Broad basket equally good and cheaper.",
+   "killed_utc": "2026-12-27T23:23:58.233472Z",
+   "keywords": [
+    "crash",
+    "deepest",
+    "dumped",
+    "asset selection",
+    "basket",
+    "alpha"
+   ],
+   "status": "refuted-same-episode-control"
+  },
+  {
+   "id": "G-LEADLAG-001",
+   "hypothesis": "BTC leads altcoins at hourly scale, so watching BTC gives entry timing edge for alts",
+   "verdict": "null-measured",
+   "evidence": "lag0 corr 0.656 vs lag+/-1 ~0.01; contemporaneous only, no predictive structure at hourly scale",
+   "killed_utc": "2026-12-27T23:23:58.233503Z",
+   "keywords": [
+    "lead lag",
+    "btc leads",
+    "timing edge",
+    "hourly",
+    "predictive"
+   ],
+   "status": "null-measured"
+  },
+  {
+   "id": "G-STRKFOI-001",
+   "hypothesis": "STRK negative funding + rising OI is a squeeze setup",
+   "verdict": "refuted-nonoverlap",
+   "evidence": "Overlapping windows showed apparent edge; non-overlapping independent events collapsed to noise. Classic overlapping-samples artifact.",
+   "killed_utc": "2026-12-27T23:23:58.233511Z",
+   "keywords": [
+    "strk",
+    "funding",
+    "open interest",
+    "squeeze",
+    "oi"
+   ],
+   "status": "refuted-nonoverlap"
+  },
+  {
+   "id": "G-MINVOL-ABSORB-001",
+   "hypothesis": "High 1-minute volume spikes at local lows signal absorption and predict next-hour upside",
+   "verdict": "null-measured",
+   "evidence": "BTC n33 low-position spikes fwd60 +0.135%/61% vs n108 elsewhere +0.2%/60% \u2014 no absorption information in minute volume at lows; overlapping-sample caveat but directionally null",
+   "killed_utc": "2026-12-27T23:27:01.516081+00:00",
+   "keywords": [
+    "minute",
+    "volume spike",
+    "absorption",
+    "local low",
+    "1m"
+   ],
+   "status": "null-measured"
+  },
+  {
+   "id": "G-BTC-ABSORB-001",
+   "hypothesis": "High-volume green/absorption hours on BTC predict continuation of the bounce",
+   "verdict": "null-measured",
+   "status": "null-measured",
+   "evidence": "BTC vz>1.5+r1>0.3 hours n80 fwd12 +0.03%/41% win \u2014 absorption bounces do not continue; consistent with BTC-trends-not-reverts",
+   "keywords": [
+    "btc",
+    "absorption",
+    "bounce",
+    "high volume",
+    "green",
+    "continuation"
+   ],
+   "killed_utc": "2026-12-27T23:52:38.335179+00:00"
+  },
+  {
+   "id": "G-ASIA-PREM-001",
+   "hypothesis": "Asia-session capitulation entries outperform other sessions (Asia premium)",
+   "keywords": [
+    "asia session premium",
+    "asia hours capitulation",
+    "session timing edge",
+    "asia reversal"
+   ],
+   "status": "DEAD",
+   "killed_utc": "2026-12-28T03:50Z",
+   "evidence": "9/11 win traced to single Dec-03 episode \u2014 pure episode confound",
+   "surviving_variant": ""
+  },
+  {
+   "id": "G-VOLPRIM-001",
+   "hypothesis": "Volume-z at entry is the dominant predictor of reversal success; canonical vz 1-1.5 zone optimal",
+   "keywords": [
+    "volume primacy",
+    "volume z entry",
+    "vz condition",
+    "volume confirmation reversal",
+    "high volume capitulation entry"
+   ],
+   "status": "DEAD",
+   "killed_utc": "2026-12-28T03:50Z",
+   "evidence": "non-monotonic vz effect; canonical 1-1.5 zone worst bucket -0.59/40; volume is timing artifact of violence not independent factor",
+   "surviving_variant": "PT14 vs PT15 horse-race arbitrates whether volume-conditioning has any residual value"
+  },
+  {
+   "id": "G-SATURDAY-001",
+   "hypothesis": "Saturday entries underperform \u2014 avoid Saturday capitulation entries",
+   "keywords": [
+    "saturday avoid",
+    "weekday filter",
+    "day of week reversal"
+   ],
+   "status": "DEAD",
+   "killed_utc": "2026-12-28T03:50Z",
+   "evidence": "per-day means mostly positive when de-overlapped \u2014 weekday decomposition sampling artifact",
+   "surviving_variant": ""
+  },
+  {
+   "id": "G-CLUSTERWIDTH-001",
+   "hypothesis": "Multi-asset cluster breadth at capitulation predicts better reversal outcomes",
+   "keywords": [
+    "cluster width premium",
+    "breadth capitulation",
+    "systemic cluster reversal edge"
+   ],
+   "status": "DEAD",
+   "killed_utc": "2026-12-28T03:50Z",
+   "evidence": "t=1.98 fails Benjamini-Hochberg multiple-testing correction",
+   "surviving_variant": ""
+  },
+  {
+   "id": "G-MIDVAC-001",
+   "hypothesis": "Mid-range support-position (mid-vacuum) entries outperform entries at extremes",
+   "keywords": [
+    "mid vacuum superiority",
+    "support position entry",
+    "mid-range vacuum"
+   ],
+   "status": "DEAD",
+   "killed_utc": "2026-12-28T03:50Z",
+   "evidence": "overlapping-sample artifact \u2014 fails non-overlap validation",
+   "surviving_variant": "AT/BELOW-support entries +0.92 survive in non-overlap \u2014 different claim"
+  },
+  {
+   "id": "G-HARDSTOP-REV-001",
+   "hypothesis": "Hard stop-losses improve expectancy on capitulation-reversal entries",
+   "keywords": [
+    "hard stop reversal",
+    "stop loss capitulation",
+    "tight stop mean reversion"
+   ],
+   "status": "DEAD",
+   "killed_utc": "2026-12-28T03:50Z",
+   "evidence": "-3.5% hard stop destroys 70-80% expectancy all horizons, alters 35% of outcomes; time-stops dominate",
+   "surviving_variant": "catastrophic-wide stops (-8%+) for tail protection may differ \u2014 untested"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "G-WHALE-SMARTMONEY-001",
+   "status": "unsupported-tiny-sample",
+   "hypothesis": "Large exchange withdrawals by labeled smart-money whales are short-term bullish timing signals.",
+   "keywords": [
+    "whale withdrawal",
+    "smart money accumulation",
+    "exchange outflow bullish",
+    "large BTC withdrawal"
+   ],
+   "evidence": "15 exact-timestamp BTC withdrawals by the OKX accumulator since Nov3: fwd1h mean +0.045%, fwd4h +0.005%, fwd24h -0.906%, fwd72h -5.056%; wallet accumulated through a major drawdown and is deeply underwater.",
+   "failure_mode": "survivorship/labeling bias and regime confounding; whales can be early/trapped for months",
+   "surviving_variant": "structural demand context only; require independent regime/acceptance confirmation"
+  },
+  {
+   "id": "HG-LEADERSHIP-TOP2-2026-12-27",
+   "hypothesis": "Simple prior-5d top-2 cross-sectional leadership continues to outperform over the next3d and can standalone select longs.",
+   "status": "weakened-not-standalone",
+   "date": "2026-12-27",
+   "evidence": "Non-overlap thinning every3d reduced effect to mean +2.53pp/median +0.12pp, and in structural-bear periods middle/bottom performed as well as top. PT6 forward ZEC/STRK window also underperformed BTC. Leadership may remain context but is not executable alone.",
+   "kill_or_refinement": "Require asset-specific evidence, catalyst freshness, acceptance, liquidity, and regime fit; no standalone top-2 leadership entries."
+  }
+ ],
+ "items": [
+  {
+   "id": "G-WHALE-SMARTMONEY-001",
+   "status": "unsupported-tiny-sample",
+   "hypothesis": "Large exchange withdrawals by labeled smart-money whales are short-term bullish timing signals.",
+   "keywords": [
+    "whale withdrawal",
+    "smart money accumulation",
+    "exchange outflow bullish",
+    "large BTC withdrawal"
+   ],
+   "evidence": "15 exact-timestamp BTC withdrawals by the OKX accumulator since Nov3: fwd1h mean +0.045%, fwd4h +0.005%, fwd24h -0.906%, fwd72h -5.056%; wallet accumulated through a major drawdown and is deeply underwater.",
+   "failure_mode": "survivorship/labeling bias and regime confounding; whales can be early/trapped for months",
+   "surviving_variant": "structural demand context only; require independent regime/acceptance confirmation"
+  }
+ ]
+}

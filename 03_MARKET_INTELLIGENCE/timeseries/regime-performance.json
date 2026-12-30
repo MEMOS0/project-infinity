@@ -1,0 +1,47 @@
+{
+ "ts": "2026-12-30T13:09:55.002643+00:00",
+ "note": "tiny-sample descriptive only; liquidity/breadth unavailable retroactively, entry-regime matching still approximate",
+ "regimes": {
+  "structural_bear_rebound:range_lowvol": {
+   "n": 5,
+   "pnl": -2.674,
+   "wins": 1,
+   "symbols": {
+    "TAO": 2,
+    "NEAR": 1,
+    "STRK": 1,
+    "ZEC": 1
+   },
+   "winrate": 0.2
+  },
+  "structural_bear_rebound:range_normalvol": {
+   "n": 1,
+   "pnl": -0.008,
+   "wins": 0,
+   "symbols": {
+    "STRK": 1
+   },
+   "winrate": 0.0
+  },
+  "structural_bear_rebound:bull_normalvol": {
+   "n": 1,
+   "pnl": -0.052,
+   "wins": 0,
+   "symbols": {
+    "VVV": 1
+   },
+   "winrate": 0.0
+  },
+  "structural_bear_rebound:bull_highvol": {
+   "n": 3,
+   "pnl": -0.3611,
+   "wins": 0,
+   "symbols": {
+    "SUI": 1,
+    "PEPE": 1,
+    "ETH": 1
+   },
+   "winrate": 0.0
+  }
+ }
+}

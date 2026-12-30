@@ -1,0 +1,357 @@
+"""Permanent learning metrics dashboard required by owner.
+Tracks Brier/calibration, alpha vs BTC, drawdown, net expectancy, counterfactual PnL,
+rule versioning, and validation coverage. Hypothesis counts are not treated as validated learning.
+"""
+import json, math, os, sys, time
+from datetime import datetime, timezone
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TSBASE = os.path.join(BASE, '03_MARKET_INTELLIGENCE/timeseries')
+OUT_JSON = os.path.join(BASE, '15_OPERATIONS/learning-metrics.json')
+OUT_MD = os.path.join(BASE, '15_OPERATIONS/learning-metrics.md')
+LOCK_PATH = os.path.join(BASE, '15_OPERATIONS/learning-metrics.lock')
+
+try:
+    import msvcrt
+    try:
+        _lock = open(LOCK_PATH, 'w+b')
+    except (PermissionError, OSError):
+        sys.exit(0)
+    try:
+        msvcrt.locking(_lock.fileno(), msvcrt.LK_NBLCK, 1)
+    except OSError:
+        sys.exit(0)
+except Exception:
+    pass
+
+
+def jload(path, default):
+    try:
+        return json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return default
+
+
+def lines_jsonl(path):
+    try:
+        return [json.loads(x) for x in open(path, encoding='utf-8') if x.strip()]
+    except Exception:
+        return []
+
+
+def max_drawdown(vals):
+    peak = None
+    worst = 0.0
+    for v in vals:
+        if peak is None or v > peak:
+            peak = v
+        if peak:
+            worst = min(worst, v / peak - 1)
+    return worst * 100
+
+
+def close_notional(t):
+    try:
+        return float(t.get('qty') or 0) * float(t.get('entry') or t.get('px') or 0)
+    except Exception:
+        return 0.0
+
+
+def compute():
+    now = datetime.now(timezone.utc).isoformat()
+    preds = lines_jsonl(os.path.join(BASE, '12_PREDICTIONS/Active_Predictions/predictions.jsonl'))
+    scored = [p for p in preds if p.get('status') in ('hit', 'miss')]
+    briers = []
+    buckets = {}
+    for p in scored:
+        conf = float(p.get('confidence', 0.5))
+        out = 1.0 if p.get('status') == 'hit' else 0.0
+        briers.append((conf - out) ** 2)
+        b = round(conf, 1)
+        buckets.setdefault(b, []).append(out)
+    calibration = []
+    for b, vals in sorted(buckets.items()):
+        calibration.append({
+            'confidence_bucket': b,
+            'n': len(vals),
+            'empirical_hit_rate': round(sum(vals) / len(vals), 4),
+            'calibration_gap': round((sum(vals) / len(vals)) - b, 4),
+        })
+
+    perf = lines_jsonl(os.path.join(TSBASE, 'portfolio-performance.jsonl'))
+    latest_perf = perf[-1] if perf else {}
+    pt1_series = [200.0] + [float(x['PT1']) for x in perf if x.get('PT1') is not None]
+    alpha_usd = latest_perf.get('active_minus_btc')
+    alpha_pct = (alpha_usd / 200 * 100) if alpha_usd is not None else None
+    try:
+        pt1_now = float(latest_perf.get('PT1')) if latest_perf.get('PT1') is not None else None
+    except Exception:
+        pt1_now = None
+    alpha_vs_cash_usd = (pt1_now - 200.0) if pt1_now is not None else None
+    naive_briers = [(0.5 - (1.0 if p.get('status') == 'hit' else 0.0)) ** 2 for p in scored]
+    naive_brier = round(sum(naive_briers) / len(naive_briers), 4) if naive_briers else None
+    # Brier Skill Score with lookahead-free base-rate reference (owner spec Dec-29):
+    # for each scored prediction, reference rate = hit-rate of same-family predictions
+    # resolved strictly BEFORE this prediction's creation; fallback = overall rate before it; final fallback 0.5
+    def pts(x):
+        return str(x.get('ts') or x.get('created_utc') or '')
+    def restime(x):
+        return str(x.get('resolved_at') or x.get('scored_at') or x.get('ts') or '')
+    by_time = sorted(scored, key=pts)
+    ref_sq = 0.0
+    mine_sq = 0.0
+    n_bss = 0
+    hist = []
+    for p in by_time:
+        fam = p.get('family') or 'uncategorized'
+        ct = pts(p)
+        prior_fam = [h for h in hist if (h.get('family') or 'uncategorized') == fam and restime(h) and restime(h) < ct]
+        prior_all = [h for h in hist if restime(h) and restime(h) < ct]
+        if len(prior_fam) >= 3:
+            rate = sum(1.0 if h.get('status') == 'hit' else 0.0 for h in prior_fam) / len(prior_fam)
+        elif len(prior_all) >= 3:
+            rate = sum(1.0 if h.get('status') == 'hit' else 0.0 for h in prior_all) / len(prior_all)
+        else:
+            rate = 0.5
+        out = 1.0 if p.get('status') == 'hit' else 0.0
+        conf = float(p.get('confidence', 0.5))
+        ref_sq += (rate - out) ** 2
+        mine_sq += (conf - out) ** 2
+        n_bss += 1
+        hist.append(p)
+    if n_bss and ref_sq > 0:
+        bss = round(1 - (mine_sq / ref_sq), 4)
+    else:
+        bss = None
+
+    led = jload(os.path.join(BASE, '09_PORTFOLIOS/Paper_Trading/PT1-ledger.json'), {})
+    closes = [t for t in led.get('trades', []) if 'close' in str(t.get('action', ''))]
+    pnls = [float(t.get('pnl') or 0) for t in closes]
+    costs = [float(t.get('exit_cost') or 0) + float(t.get('entry_cost_alloc') or 0) for t in closes]
+    notionals = [close_notional(t) for t in closes]
+    # Cost accounting v2: count each entry fee once. Legacy TAO/NEAR positions have no
+    # recorded open row, so their entry_cost_alloc must be counted at close; later positions
+    # already have an open row with fees_usd, making entry_cost_alloc a duplicate attribution field.
+    total_costs_all = 0.0
+    open_syms = {t.get('sym') for t in led.get('trades', []) if t.get('action') == 'open'}
+    for t in led.get('trades', []):
+        total_costs_all += float(t.get('fees_usd') or 0) + float(t.get('exit_cost') or 0)
+        if 'close' in str(t.get('action', '')) and t.get('sym') not in open_syms:
+            total_costs_all += float(t.get('entry_cost_alloc') or 0)
+    # Rolling-7d cost drag uses the same count-entry-once accounting.
+    def row_ts(tr):
+        try:
+            return datetime.fromisoformat(str(tr.get('ts') or tr.get('opened_utc')).replace('Z','+00:00')).timestamp()
+        except Exception:
+            return 0
+    now_ts = datetime.now(timezone.utc).timestamp()
+    open_syms_week = {t.get('sym') for t in led.get('trades', []) if t.get('action') == 'open' and now_ts - row_ts(t) <= 7*86400}
+    costs_7d = 0.0
+    for t in led.get('trades', []):
+        if now_ts - row_ts(t) <= 7*86400:
+            costs_7d += float(t.get('fees_usd') or 0) + float(t.get('exit_cost') or 0)
+            if 'close' in str(t.get('action', '')) and t.get('sym') not in open_syms_week:
+                costs_7d += float(t.get('entry_cost_alloc') or 0)
+    equity_now = latest_perf.get('PT1')
+
+    cf_rows = jload(os.path.join(BASE, '10_DECISIONS/counterfactuals.json'), [])
+    cf_usd = 0.0
+    cf_known = 0
+    cf_unknown = 0
+    cf_details = []
+    for r in cf_rows:
+        latest = (r.get('checks') or {}).get('latest') or {}
+        ret = latest.get('hold_ret_pct')
+        if ret is None:
+            continue
+        match = None
+        for t in closes:
+            if t.get('sym') == r.get('sym') and r.get('exit_px') and t.get('px'):
+                try:
+                    if abs(float(t['px']) / float(r['exit_px']) - 1) < 0.002:
+                        match = t
+                        break
+                except Exception:
+                    pass
+        if match:
+            val = float(match.get('qty') or 0) * float(match.get('px') or 0)
+            usd = val * ret / 100.0
+            cf_usd += usd
+            cf_known += 1
+            cf_details.append({'sym': r.get('sym'), 'exit_px': r.get('exit_px'), 'hold_ret_pct': round(ret, 3), 'approx_counterfactual_usd': round(usd, 4), 'reason': r.get('reason')})
+        else:
+            cf_unknown += 1
+
+    graveyard = jload(os.path.join(BASE, '02_RESEARCH/hypothesis-graveyard.json'), {'entries': []})
+    mt_rows = jload(os.path.join(BASE, '02_RESEARCH/multiple-testing-funding-bh.json'), [])
+    mt_passes = sum(1 for x in mt_rows if x.get('passes_q')) if isinstance(mt_rows, list) else 0
+    regime_rows = lines_jsonl(os.path.join(TSBASE, 'regime-labels.jsonl'))
+    current_regime = regime_rows[-1] if regime_rows else {}
+    regime_perf = jload(os.path.join(TSBASE, 'regime-performance.json'), {})
+
+    rej_rows = lines_jsonl(os.path.join(BASE, '10_DECISIONS/rejected-opportunity-outcomes.jsonl'))
+    rej_rets = [float(r.get('return_pct') or 0) for r in rej_rows if r.get('return_pct') is not None]
+    rej_by_horizon = {}
+    for h in sorted(set(str(r.get('horizon')) for r in rej_rows)):
+        vals = [float(r.get('return_pct') or 0) for r in rej_rows if str(r.get('horizon')) == h and r.get('return_pct') is not None]
+        if vals:
+            rej_by_horizon[h] = {
+                'n': len(vals),
+                'mean_return_pct': round(sum(vals) / len(vals), 4),
+                'protective_rate': round(sum(1 for v in vals if v < 0) / len(vals), 4),
+                'note': 'negative forward return means rejection protected capital; positive means missed upside',
+            }
+    mfe_dash = jload(os.path.join(BASE, '15_OPERATIONS/mfe-mae-dashboard.json'), {})
+    mfe_closed = mfe_dash.get('closed_summary', {})
+
+    registry = jload(os.path.join(BASE, '02_RESEARCH/rule-registry.json'), {'rules': []})
+    rules = registry.get('rules', []) if isinstance(registry, dict) else (registry if isinstance(registry, list) else [])
+    active_rules = [r for r in rules if str(r.get('status', '')).startswith('active')]
+    deprecated_rules = [r for r in rules if r.get('status') == 'deprecated']
+    validation_ready = [r for r in rules if 'n=' in str(r.get('evidence', '')) or 'forward' in str(r.get('evidence', '')).lower()]
+
+    out = {
+        'ts': now,
+        'prediction_metrics': {
+            'open_predictions': sum(1 for p in preds if p.get('status', 'open') == 'open'),
+            'scored_predictions': len(scored),
+            'brier_score': round(sum(briers) / len(briers), 4) if briers else None,
+            'naive_brier_05': naive_brier,
+            'brier_skill_score_vs_baserate': bss,
+            'bss_note': 'positive = skill beyond base-rate; negative = worse than base-rate; reference rates lookahead-free' ,
+            'brier_note': 'insufficient sample' if len(briers) < 10 else 'usable but still small',
+            'confidence_calibration': calibration,
+        },
+        'portfolio_metrics': {
+            'pt1_equity': equity_now,
+            'btc_benchmark': latest_perf.get('PT2'),
+            'alpha_vs_btc_usd': alpha_usd,
+            'alpha_vs_btc_pct_of_initial': round(alpha_pct, 3) if alpha_pct is not None else None,
+            'alpha_vs_cash_usd': round(alpha_vs_cash_usd, 4) if alpha_vs_cash_usd is not None else None,
+            'pt1_max_drawdown_pct_since_inception': round(max_drawdown(pt1_series), 3) if pt1_series else None,
+        },
+        'execution_metrics': {
+            'closed_trade_count': len(closes),
+            'realized_net_pnl': round(sum(pnls), 4),
+            'net_expectancy_per_closed_trade_usd': round(sum(pnls) / len(pnls), 4) if pnls else None,
+            'net_expectancy_per_100_notional': round(100 * sum(pnls) / sum(notionals), 4) if sum(notionals) else None,
+            'explicit_costs_closed_trades': round(sum(costs), 4),
+            'explicit_costs_all_trade_actions': round(total_costs_all, 4),
+            'cost_drag_pct_of_current_equity': round(100 * total_costs_all / equity_now, 4) if equity_now else None,
+            'costs_rolling_7d': round(costs_7d, 4),
+            'cost_drag_rolling_7d_pct_of_current_equity': round(100 * costs_7d / equity_now, 4) if equity_now else None,
+        },
+        'rejection_metrics': {
+            'labeled_outcomes': len(rej_rows),
+            'mean_forward_return_pct': round(sum(rej_rets) / len(rej_rets), 4) if rej_rets else None,
+            'protective_rate': round(sum(1 for v in rej_rets if v < 0) / len(rej_rets), 4) if rej_rets else None,
+            'by_horizon': rej_by_horizon,
+            'note': 'protective means rejected asset fell after rejection; small sample and decision-type heterogeneous',
+        },
+        'mfe_mae_metrics': {
+            'closed_n': mfe_closed.get('n'),
+            'mfe_mean_pct': mfe_closed.get('mfe_mean_pct'),
+            'mae_mean_pct': mfe_closed.get('mae_mean_pct'),
+            'capture_ratio_mean': mfe_closed.get('capture_ratio_mean'),
+            'optimization_status': mfe_dash.get('optimization_status'),
+        },
+        'counterfactual_metrics': {
+            'approx_counterfactual_pnl_usd_if_held': round(cf_usd, 4),
+            'matched_rows': cf_known,
+            'unmatched_rows': cf_unknown,
+            'note': 'positive means exits were costly so far; negative means exits protected capital',
+            'details': cf_details,
+        },
+        'rule_versioning': {
+            'registry_path': '02_RESEARCH/rule-registry.json',
+            'total_rules': len(rules),
+            'active_rules': len(active_rules),
+            'deprecated_rules': len(deprecated_rules),
+            'rules_with_any_validation_evidence': len(validation_ready),
+            'out_of_sample_validated_rules': 0,
+            'out_of_sample_note': 'no rule has completed enough forward validation yet; forward validation is mandatory before promotion',
+            'rules': [{'id': r.get('id'), 'version': r.get('version'), 'status': r.get('status'), 'name': r.get('name')} for r in rules],
+        },
+        'validation_coverage': {
+            'anti_overfitting_gate': 'active',
+            'priced_in_catalyst_gate': 'active',
+            'cost_drag_gate': 'active',
+            'measurement_trust_standard': 'active',
+            'hypothesis_graveyard_entries': len(graveyard.get('entries', [])),
+            'multiple_testing': {
+                'family': 'funding-asset-bucket-primary',
+                'tests': len(mt_rows) if isinstance(mt_rows, list) else 0,
+                'strict_bh_q10_passes': mt_passes,
+                'note': 'no normal-size promotion unless batch correction passes or forward validation adds independent evidence',
+            },
+            'current_regime': current_regime.get('regime'),
+            'regime_performance': regime_perf.get('regimes', {}),
+            'standard_path': '02_RESEARCH/validation-standards-v1.md',
+        },
+    }
+    return out
+
+
+def markdown(d):
+    pm = d['prediction_metrics']; pf = d['portfolio_metrics']; ex = d['execution_metrics']; cf = d['counterfactual_metrics']; rv = d['rule_versioning']
+    lines = [
+        '# Learning Metrics Dashboard', d['ts'], '',
+        '## Prediction quality',
+        f"- Brier score: {pm['brier_score']} ({pm['brier_note']}), scored n={pm['scored_predictions']}, open={pm['open_predictions']}",
+        f"- Naive-0.5 Brier comparator: {pm.get('naive_brier_05')} — skill requires my Brier clearly BELOW this",
+        f"- Brier Skill Score vs lookahead-free base-rate: {pm.get('brier_skill_score_vs_baserate')} ({pm.get('bss_note')})",
+        f"- Confidence calibration buckets: {json.dumps(pm['confidence_calibration'], ensure_ascii=False)}",
+    
+        '', '## Portfolio quality',
+        f"- Alpha vs BTC: {pf['alpha_vs_btc_usd']} USD ({pf['alpha_vs_btc_pct_of_initial']}% of initial)",
+        f"- Alpha vs CASH (honesty benchmark): {pf.get('alpha_vs_cash_usd')} USD — negative means doing-nothing beats the system",
+        f"- PT1 max drawdown since start: {pf['pt1_max_drawdown_pct_since_inception']}%",
+        '', '## Execution quality',
+        f"- Net expectancy / closed trade: {ex['net_expectancy_per_closed_trade_usd']} USD",
+        f"- Net expectancy / $100 notional: {ex['net_expectancy_per_100_notional']}%",
+        f"- Explicit cost drag: {ex['explicit_costs_all_trade_actions']} USD = {ex['cost_drag_pct_of_current_equity']}% of current equity; rolling-7d {ex['cost_drag_rolling_7d_pct_of_current_equity']}%",
+        '', '## Rejection / MFE-MAE quality',
+        f"- Rejection outcomes labeled: {d['rejection_metrics']['labeled_outcomes']}; mean forward return {d['rejection_metrics']['mean_forward_return_pct']}%; protective rate {d['rejection_metrics']['protective_rate']}",
+        f"- MFE/MAE closed n={d['mfe_mae_metrics']['closed_n']}; mean MFE {d['mfe_mae_metrics']['mfe_mean_pct']}%; mean MAE {d['mfe_mae_metrics']['mae_mean_pct']}%; capture mean {d['mfe_mae_metrics']['capture_ratio_mean']}",
+        f"- MFE optimization: {d['mfe_mae_metrics']['optimization_status']}",
+        '', '## Counterfactual quality',
+        f"- Approx counterfactual PnL if held: {cf['approx_counterfactual_pnl_usd_if_held']} USD ({cf['note']})",
+        '', '## Rule versioning / out-of-sample',
+        f"- Rules total={rv['total_rules']}, active={rv['active_rules']}, deprecated={rv['deprecated_rules']}, evidence-tagged={rv['rules_with_any_validation_evidence']}",
+        f"- Out-of-sample validated rules: {rv['out_of_sample_validated_rules']} — {rv['out_of_sample_note']}",
+        '', '## Validation architecture',
+        f"- Hypothesis graveyard entries: {d['validation_coverage']['hypothesis_graveyard_entries']}",
+        f"- Multiple-testing strict BH q10 passes: {d['validation_coverage']['multiple_testing']['strict_bh_q10_passes']} / {d['validation_coverage']['multiple_testing']['tests']} funding family tests",
+        f"- Current regime: {d['validation_coverage']['current_regime']}",
+        '- Cash posture shadow: active; flatness is scored as an active decision at +1h/+4h/+24h',
+        '', '## Real-money readiness gates (owner question Dec-29)',
+        f"- GATE1 forward-edge sample: target 10+ clean positive forward instances — violence-reversal currently n=2-3, NOT MET",
+        f"- GATE2 PT14/PT15 beat BTC net-of-cost 2-4 weeks: in progress, too early — NOT MET",
+        f"- GATE3 net expectancy positive: currently negative — NOT MET",
+        f"- GATE4 Brier < 0.25: see above — borderline NOT MET",
+        '- Verdict: 0/4 gates met. Real money blocked until gates flip. Timeline estimate 2-4 weeks IF evidence cooperates.',
+    ]
+    return '\n'.join(lines) + '\n'
+
+
+def atomic_write(path, text):
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f:
+        f.write(text)
+    os.replace(tmp, path)
+
+
+def cycle():
+    d = compute()
+    atomic_write(OUT_JSON, json.dumps(d, indent=1, ensure_ascii=False))
+    atomic_write(OUT_MD, markdown(d))
+    print('learning metrics written', flush=True)
+
+
+if __name__ == '__main__':
+    while True:
+        try:
+            cycle()
+        except Exception as e:
+            print('learning metrics err', repr(e), flush=True)
+        time.sleep(900)

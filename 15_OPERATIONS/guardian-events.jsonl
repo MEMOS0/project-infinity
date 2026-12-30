@@ -1,0 +1,140 @@
+{"ts": "2026-12-27T06:26:30.316706+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.1% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06477, "ret": 0.020642924676961716}}
+{"ts": "2026-12-27T07:25:04.887999+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.6% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06514, "ret": 0.026473369051370987}}
+{"ts": "2026-12-27T07:30:15.870703+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.0% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06474, "ret": 0.02017018594390163}}
+{"ts": "2026-12-27T07:32:20.272527+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.1% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06477, "ret": 0.020642924676961716}}
+{"ts": "2026-12-27T07:42:42.232686+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.0% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06474, "ret": 0.02017018594390163}}
+{"ts": "2026-12-27T07:45:07.731410+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.3% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06495, "ret": 0.023479357075322893}}
+{"ts": "2026-12-27T07:47:12.428823+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.1% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06479, "ret": 0.020958083832335328}}
+{"ts": "2026-12-27T07:49:16.695218+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.0% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06476, "ret": 0.02048534509927502}}
+{"ts": "2026-12-27T08:01:43.909400+00:00", "kind": "AUTO_CLOSE", "msg": "auto-invalidations breach: STRK 1m low 0.06339 <= 0.0636", "data": {"sym": "STRK", "px": 0.0636, "low1m": 0.06339, "inv": 0.0636}}
+{"ts": "2026-12-27T08:09:48.738540+00:00", "kind": "PROFIT_PROTECT", "msg": "VVV unrealized gain 2.0% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "VVV", "px": 33.27, "ret": 0.02023919043238287}}
+{"ts": "2026-12-27T08:51:10.721959+00:00", "kind": "PROFIT_PROTECT", "msg": "VVV unrealized gain 2.0% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "VVV", "px": 33.27, "ret": 0.02023919043238287}}
+{"ts": "2026-12-27T09:06:44.500643+00:00", "kind": "PROFIT_PROTECT", "msg": "VVV unrealized gain 2.0% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "VVV", "px": 33.27, "ret": 0.02023919043238287}}
+{"ts": "2026-12-27T09:23:25.319236+00:00", "kind": "PROFIT_PROTECT", "msg": "VVV unrealized gain 2.1% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "VVV", "px": 33.29, "ret": 0.020852499233364075}}
+{"ts": "2026-12-27T09:30:43.701682+00:00", "kind": "PROFIT_PROTECT", "msg": "VVV unrealized gain 2.1% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "VVV", "px": 33.31, "ret": 0.02146580803434528}}
+{"ts": "2026-12-27T09:43:14.893732+00:00", "kind": "PROFIT_PROTECT", "msg": "VVV unrealized gain 2.0% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "VVV", "px": 33.27, "ret": 0.02023919043238287}}
+{"ts": "2026-12-27T11:12:56.142971+00:00", "kind": "AUTO_CLOSE", "msg": "auto-invalidations breach: VVV 1m close 32.64 <= 32.65", "data": {"sym": "VVV", "px": 32.64, "low1m": 32.64, "inv": 32.65}}
+{"ts": "2026-12-27T12:59:02.596585+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 187.11}}
+{"ts": "2026-12-27T13:53:25.490593+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 187.33}}
+{"ts": "2026-12-27T16:16:52.369974+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 186.92}}
+{"ts": "2026-12-27T16:22:01.539542+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 187.1}}
+{"ts": "2026-12-27T17:48:56.835197+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.57}}
+{"ts": "2026-12-27T17:59:16.205215+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 826.78}}
+{"ts": "2026-12-27T18:01:20.044086+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 827.56}}
+{"ts": "2026-12-27T18:03:23.894372+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.77}}
+{"ts": "2026-12-27T18:07:31.467852+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 828.69}}
+{"ts": "2026-12-27T18:27:08.176425+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 186.9}}
+{"ts": "2026-12-27T18:32:17.683304+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.07}}
+{"ts": "2026-12-27T18:38:29.148609+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 826.0}}
+{"ts": "2026-12-27T18:46:44.387284+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 186.97}}
+{"ts": "2026-12-27T18:50:51.966302+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 826.06}}
+{"ts": "2026-12-27T18:51:53.776280+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 187.11}}
+{"ts": "2026-12-27T18:54:59.323134+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 186.94}}
+{"ts": "2026-12-27T19:10:27.807616+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 186.9}}
+{"ts": "2026-12-27T19:18:42.635807+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 187.02}}
+{"ts": "2026-12-27T19:23:51.845157+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 827.1}}
+{"ts": "2026-12-27T20:08:12.593846+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 187.05}}
+{"ts": "2026-12-27T20:17:29.040484+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO re-entry threshold 186.9 reached; evaluate volume confirmation", "data": {"tao": 187.0}}
+{"ts": "2026-12-27T23:31:21.924943+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.91}}
+{"ts": "2026-12-27T23:33:25.740926+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.91}}
+{"ts": "2026-12-28T01:49:32.152618+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.95}}
+{"ts": "2026-12-28T02:51:24.358528+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 180.0}}
+{"ts": "2026-12-28T03:04:48.880450+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.74}}
+{"ts": "2026-12-28T03:15:07.741267+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.86}}
+{"ts": "2026-12-28T04:09:48.433573+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.76}}
+{"ts": "2026-12-28T06:46:34.918433+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.14}}
+{"ts": "2026-12-28T06:55:51.968973+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.11}}
+{"ts": "2026-12-28T06:59:59.678196+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.01}}
+{"ts": "2026-12-28T07:10:51.443334+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC entered zone-A 755-775", "data": {"zec": 771.51}}
+{"ts": "2026-12-28T07:33:34.495503+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC entered zone-A 755-775", "data": {"zec": 774.4}}
+{"ts": "2026-12-28T08:02:28.867709+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC entered zone-A 755-775", "data": {"zec": 774.41}}
+{"ts": "2026-12-28T08:04:32.635387+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC entered zone-A 755-775", "data": {"zec": 774.35}}
+{"ts": "2026-12-28T08:14:52.115786+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC entered zone-A 755-775", "data": {"zec": 774.76}}
+{"ts": "2026-12-28T08:16:56.039754+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC entered zone-A 755-775", "data": {"zec": 773.9}}
+{"ts": "2026-12-28T08:26:13.472861+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC entered zone-A 755-775", "data": {"zec": 774.72}}
+{"ts": "2026-12-28T13:28:39.104272+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.0547}}
+{"ts": "2026-12-28T14:18:12.079353+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05486}}
+{"ts": "2026-12-28T14:36:47.418477+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05491}}
+{"ts": "2026-12-28T14:53:19.260209+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05498}}
+{"ts": "2026-12-28T16:05:36.335907+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05498}}
+{"ts": "2026-12-28T16:08:42.140619+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.055}}
+{"ts": "2026-12-28T16:17:59.444254+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05495}}
+{"ts": "2026-12-28T23:32:44.490139+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.24}}
+{"ts": "2026-12-28T23:41:00.036353+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.19}}
+{"ts": "2026-12-28T23:45:07.712093+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.02}}
+{"ts": "2026-12-29T01:32:30.470109+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.055}}
+{"ts": "2026-12-29T02:29:17.563279+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05495}}
+{"ts": "2026-12-29T03:09:33.213975+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05499}}
+{"ts": "2026-12-29T03:11:37.266059+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05499}}
+{"ts": "2026-12-29T03:18:50.667523+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.04}}
+{"ts": "2026-12-29T03:22:58.482532+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 828.33}}
+{"ts": "2026-12-29T03:25:02.253278+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.02}}
+{"ts": "2026-12-29T03:31:13.846330+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.8}}
+{"ts": "2026-12-29T03:34:19.931907+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.72}}
+{"ts": "2026-12-29T03:40:31.527355+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.92}}
+{"ts": "2026-12-29T03:50:50.822361+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 826.08}}
+{"ts": "2026-12-29T04:07:22.577556+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.1}}
+{"ts": "2026-12-29T04:15:38.155289+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.06}}
+{"ts": "2026-12-29T04:41:26.646475+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.83}}
+{"ts": "2026-12-29T04:43:30.474800+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.97}}
+{"ts": "2026-12-29T05:04:08.829107+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.62}}
+{"ts": "2026-12-29T05:06:12.604662+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.29}}
+{"ts": "2026-12-29T05:27:52.722431+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.92}}
+{"ts": "2026-12-29T05:39:14.043205+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.96}}
+{"ts": "2026-12-29T05:57:48.571740+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05496}}
+{"ts": "2026-12-29T05:59:52.449008+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.14}}
+{"ts": "2026-12-29T06:15:42.817321+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05498}}
+{"ts": "2026-12-29T06:19:50.341512+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.0}}
+{"ts": "2026-12-29T06:19:50.341920+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05499}}
+{"ts": "2026-12-29T06:22:55.978809+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.43}}
+{"ts": "2026-12-29T06:23:57.999677+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05493}}
+{"ts": "2026-12-29T06:30:09.452217+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.01}}
+{"ts": "2026-12-29T06:31:11.479434+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.15}}
+{"ts": "2026-12-29T06:32:13.460608+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.2}}
+{"ts": "2026-12-29T06:35:19.188513+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.56}}
+{"ts": "2026-12-29T06:41:30.585974+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.17}}
+{"ts": "2026-12-29T06:53:53.579637+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.09}}
+{"ts": "2026-12-29T06:59:03.184482+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.18}}
+{"ts": "2026-12-29T07:02:09.005485+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05499}}
+{"ts": "2026-12-29T07:06:16.626988+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.01}}
+{"ts": "2026-12-29T07:11:26.186446+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05497}}
+{"ts": "2026-12-29T07:20:43.449166+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05496}}
+{"ts": "2026-12-29T07:27:56.868950+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05498}}
+{"ts": "2026-12-29T07:31:02.755867+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK value zone 0.052-0.055 entered; check unlock/testnet news before entry", "data": {"strk": 0.05494}}
+{"ts": "2026-12-29T14:12:41.988319+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.48}}
+{"ts": "2026-12-29T14:18:54.109620+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.36}}
+{"ts": "2026-12-29T14:20:58.093804+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 826.1}}
+{"ts": "2026-12-29T14:25:05.694919+00:00", "kind": "SETUP_TRIGGER", "msg": "ZEC breakout threshold crossed >825; evaluate volume confirmation", "data": {"zec": 825.03}}
+{"ts": "2026-12-29T17:22:42.556051+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.311}}
+{"ts": "2026-12-29T17:44:23.568563+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.1152}}
+{"ts": "2026-12-29T17:55:45.114218+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11501}}
+{"ts": "2026-12-29T20:00:43.139022+00:00", "kind": "PORTFOLIO_DEFENSE", "msg": "BTC 4h close 47848.6 below 48k defense trigger", "data": {"btc4_close": 47848.6}}
+{"ts": "2026-12-29T22:51:00.763845+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.22}}
+{"ts": "2026-12-29T22:58:14.139592+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.1}}
+{"ts": "2026-12-29T23:33:20.905740+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.61}}
+{"ts": "2026-12-30T00:06:23.489147+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.03}}
+{"ts": "2026-12-30T00:09:29.304115+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.11}}
+{"ts": "2026-12-30T00:10:31.287458+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.315}}
+{"ts": "2026-12-30T00:20:50.513319+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.324}}
+{"ts": "2026-12-30T00:21:52.469927+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 178.07}}
+{"ts": "2026-12-30T01:06:16.072055+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.95}}
+{"ts": "2026-12-30T01:13:29.641441+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.77}}
+{"ts": "2026-12-30T01:56:51.636410+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.8}}
+{"ts": "2026-12-30T02:10:17.279441+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.312}}
+{"ts": "2026-12-30T02:23:42.775020+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.311}}
+{"ts": "2026-12-30T02:26:48.535090+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.311}}
+{"ts": "2026-12-30T02:32:59.910432+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.311}}
+{"ts": "2026-12-30T03:00:52.318638+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.9}}
+{"ts": "2026-12-30T03:33:55.433115+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.61}}
+{"ts": "2026-12-30T03:48:22.337890+00:00", "kind": "SETUP_TRIGGER", "msg": "TAO absorption zone 178-180 entered", "data": {"tao": 179.95}}
+{"ts": "2026-12-30T04:00:45.887169+00:00", "kind": "PORTFOLIO_DEFENSE", "msg": "BTC 4h close 47901.0 below 48k defense trigger", "data": {"btc4_close": 47901.0}}
+{"ts": "2026-12-30T06:09:34.462190+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.333}}
+{"ts": "2026-12-30T06:09:34.468699+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11637}}
+{"ts": "2026-12-30T06:27:07.439922+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11503}}
+{"ts": "2026-12-30T06:49:50.696221+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11512}}
+{"ts": "2026-12-30T06:57:04.144374+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11509}}
+{"ts": "2026-12-30T06:59:08.047065+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11502}}
+{"ts": "2026-12-30T07:16:42.027621+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11505}}
+{"ts": "2026-12-30T07:21:51.531523+00:00", "kind": "SETUP_TRIGGER", "msg": "NEAR pivot 2.31 crossed; validate on 4h close + volume", "data": {"near": 2.314}}
+{"ts": "2026-12-30T07:21:51.532021+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11521}}
+{"ts": "2026-12-30T12:48:58.629949+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK breakout threshold 0.0685 crossed; validate volume + no testnet delay", "data": {"strk": 0.06855}}

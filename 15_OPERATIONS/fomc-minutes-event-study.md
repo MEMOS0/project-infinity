@@ -1,0 +1,4 @@
+
+## ETH Hegota post-ACDE measurement — 02:53 UTC Dec-30 (task-128 partial)
+
+12h+ since ACDE close (Dec-29 14:00 UTC): ETH -0.59% vs BTC -0.49% — xs **-0.10pp**, ETH/BTC 32.071→32.039. ZERO sustained positive reaction to the Hegota PQ-announcement pathway. Interpretations: (a) already priced-in, (b) market doesn't care yet — consistent with recognition-gap thesis being early (recognition wave predicted Jan-Mar as compliance deadlines approach), (c) ETH structural headwinds (inflation +0.87%/yr, L2 value capture, staking outflows) dominating theme flow. Meanwhile the quantum PURE-PLAYS (ZEC/STRK/ALGO/NEAR) outperformed massively in the same window — the market is buying quantum exposure through smallcaps, not through ETH. Asset-selection within the theme matters more than theme exposure itself — matches the wave-amplitude-decay library pattern (mature assets don't wave).

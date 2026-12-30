@@ -1,0 +1,2 @@
+
+## 2026-12-29 18:12 UTC — 18:13 UTC — K3000 emission-ramp impact gradient CONFIRMED live (n=145 obs since Dec-27): deep-liquidity subnets mean -0.19% vs penalized-lt50 mean -7.5% — mechanism reallocating capital as designed. Gradient monotone-ish: deep -0.19 > mid -1.5 > penalized -3.8/-7.5. TAO burn rate accelerating: 13,534 total, ~1078/day pace (up from ~975 earlier). Price though: TAO 173.6 still down — tokenomic improvement vs bear tape tension unresolved. This is a live natural experiment in emission-incentive design, measurement continues.

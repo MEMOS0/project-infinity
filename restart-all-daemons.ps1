@@ -1,0 +1,112 @@
+$procs=Get-CimInstance Win32_Process -Filter "name like 'python%'"
+foreach($p in $procs){ if($p.CommandLine -like '*tools\*' -or $p.CommandLine -like '*tools/*'){ Stop-Process -Id $p.ProcessId -Force -ErrorAction SilentlyContinue } }
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/counterfactual_tracker.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/market_scanner.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/feature_analyzer.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/catalyst_daemon.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/zec_etf_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/thematic_category_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/venicestats_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intents_health_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/nearstats_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/crash_scanner.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/portfolio_daemon.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/zec_shielded_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/rejection_tracker.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/tao_burn_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/tao_chain_state_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/tao_k3000_impact_monitor.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/pq_relative_tracker.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/intuition_validation_rigorous.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/ml_shadow_score.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/ml_shadow_validate.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/tao_lending_open_interest.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/tao_flowk_regime_monitor.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/tao_governance_watcher.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/tao_flow_state_collector.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/relative_momentum_portfolio.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intuition_shadow_v02.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/position_tracker.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/flow_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/outcome_labeler.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intuition_scorer.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/short_outcome_labeler.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/performance_audit.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/structure_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/time_stop_manager.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/zec_inverse_flow_forward.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/derivatives_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/guardian.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/watchdog.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/feature_builder.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/news_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/data_health.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/setup_watcher.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/multi_flow_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intuition_shadow_v03.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intuition_shadow_v04.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intuition_shadow_v05.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/microstructure_shadow_v01.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/priced_in_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/regime_detector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/regime_performance.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/mfe_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/microstructure_validation.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/trade_autopsy.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/learning_metrics.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/opportunity_scan.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/excursion_tracker.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/excursion_analyzer.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/funding_decay_manager.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/barrier_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/reentry_monitor.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/early_drawdown_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/roundlevel_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/highvol_dump_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/severe_crash_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intuition_validation.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/leadership_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/microstructure_shadow_v03.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/news_priced_in_scorer.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/cash_posture_tracker.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/r016_probe_alerter.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/prediction_auto_scorer.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/miner_health_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intuition_shadow_v06.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/fomc_minutes_scorer.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/catalyst_outcome_tracker.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/tao_lending_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/eth_supply_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/specialist_state_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/impulse_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/coinbase_premium_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/catalyst_watch.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/lookonchain_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/whale_tracker_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/lookonchain_outcome_tracker.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/funding_freshness_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intents_spike_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/intents_flow_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/tao_lending_flow_shadow.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/backup_daemon.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/subtensor_runtime_watcher.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/tao_subnet_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+
+Start-Process -FilePath 'C:\Program Files\Python313\python.exe' -ArgumentList 'tools/tao_lending_overview_collector.py' -WorkingDirectory 'C:\Users\Administrator\repos\PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/tao_credited_flow_daemon.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/tao_alpha_index.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/pt14_reversal_shadow.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/pt15_violence_shadow.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/dec29_catalyst_capture.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/score_predictions.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/regime_detector.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/intuition_composite.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden
+Start-Process -FilePath 'C:/Program Files/Python313/python.exe' -ArgumentList 'tools/intuition_composite_v03_shadow.py' -WorkingDirectory 'C:/Users/Administrator/repos/PROJECT_INFINITY' -WindowStyle Hidden

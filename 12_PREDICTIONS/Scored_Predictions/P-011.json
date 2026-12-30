@@ -1,0 +1,18 @@
+{
+ "prediction": {
+  "id": "P-011",
+  "ts": "2026-12-27T03:03Z",
+  "statement": "NEAR remains above $2.14 for the next 24h despite current seller aggression",
+  "confidence": 0.56,
+  "horizon": "24h",
+  "basis": "orderflow probe: last100 sell aggression 93.3% but visible bid depth 10bp roughly 2x ask depth and price stable \u2014 passive absorption hypothesis",
+  "status": "hit",
+  "ref_price": 2.226,
+  "expires_utc": "2026-12-28T03:03:53.749898+00:00",
+  "scored_utc": "2026-12-28T03:05:46.603403+00:00",
+  "score_detail": "24h elapsed, price 2.181"
+ },
+ "hit": true,
+ "detail": "24h elapsed, price 2.181",
+ "scored_utc": "2026-12-28T03:05:46.603403+00:00"
+}

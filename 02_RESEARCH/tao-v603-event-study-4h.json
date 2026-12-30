@@ -1,0 +1,40 @@
+{
+ "compiled_utc": "2026-12-28T00:04:38.915119+00:00",
+ "BTC": {
+  "activation_px": 50078.1,
+  "end_px": 49191.0,
+  "ret_pct": -1.771
+ },
+ "ETH": {
+  "activation_px": 1604.7,
+  "end_px": 1578.25,
+  "ret_pct": -1.648
+ },
+ "ZEC": {
+  "activation_px": 821.77,
+  "end_px": 792.06,
+  "ret_pct": -3.615
+ },
+ "NEAR": {
+  "activation_px": 2.232,
+  "end_px": 2.197,
+  "ret_pct": -1.568
+ },
+ "ALGO": {
+  "activation_px": 0.10642,
+  "end_px": 0.10221,
+  "ret_pct": -3.956
+ },
+ "SUI": {
+  "activation_px": 0.5729,
+  "end_px": 0.5645,
+  "ret_pct": -1.466
+ },
+ "credited_flow_latest": {
+  "ts": "2026-12-28T00:00:54.246958+00:00",
+  "agg": -52684.16,
+  "n_positive": 20
+ },
+ "emission_per_day_latest": 1299.6884088,
+ "emission_per_day_first": 1328.8830048
+}

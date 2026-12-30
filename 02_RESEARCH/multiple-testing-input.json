@@ -1,0 +1,146 @@
+[
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "TAO",
+  "bucket": "negative",
+  "n": 8,
+  "t": 3.53,
+  "effect_pp": 3.893
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "TAO",
+  "bucket": "extreme_negative",
+  "n": 5,
+  "t": 4.08,
+  "effect_pp": 4.709
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "TAO",
+  "bucket": "positive",
+  "n": 24,
+  "t": -0.58,
+  "effect_pp": -0.377
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "SUI",
+  "bucket": "extreme_negative",
+  "n": 5,
+  "t": 1.92,
+  "effect_pp": 2.479
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "SUI",
+  "bucket": "negative",
+  "n": 12,
+  "t": 0.57,
+  "effect_pp": 0.5
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "ALGO",
+  "bucket": "negative",
+  "n": 22,
+  "t": 1.16,
+  "effect_pp": 3.082
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "STRK",
+  "bucket": "negative",
+  "n": 10,
+  "t": 0.67,
+  "effect_pp": -0.5
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "VVV",
+  "bucket": "negative",
+  "n": 2,
+  "t": 1.06,
+  "effect_pp": 2.804
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "VVV",
+  "bucket": "extreme_negative",
+  "n": 1,
+  "t": null,
+  "effect_pp": 0.15
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "VVV",
+  "bucket": "positive",
+  "n": 14,
+  "t": 1.12,
+  "effect_pp": 1.937
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "ETH",
+  "bucket": "negative",
+  "n": 5,
+  "t": null,
+  "effect_pp": null
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "SOL",
+  "bucket": "negative",
+  "n": 1,
+  "t": null,
+  "effect_pp": null
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "ZEC",
+  "bucket": "negative",
+  "n": 1,
+  "t": null,
+  "effect_pp": null
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "NEAR",
+  "bucket": "negative",
+  "n": 1,
+  "t": null,
+  "effect_pp": null
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "CC",
+  "bucket": "negative",
+  "n": 1,
+  "t": null,
+  "effect_pp": null
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "PEPE",
+  "bucket": "negative",
+  "n": 23,
+  "t": 1.19,
+  "effect_pp": 1.203
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "PEPE",
+  "bucket": "extreme_negative",
+  "n": 18,
+  "t": 1.58,
+  "effect_pp": 1.879
+ },
+ {
+  "batch": "funding-asset-bucket-primary",
+  "asset": "PEPE",
+  "bucket": "positive",
+  "n": 9,
+  "t": 0.36,
+  "effect_pp": 0.375
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "computed_at": "2026-12-28T20:02:08Z",
+ "rows": [
+  {
+   "sym": "DOT",
+   "entry": 0.5153,
+   "exit": 0.5117,
+   "abs_pct": -0.7,
+   "xs_pp": -2.08,
+   "mfe_pct": 1.18,
+   "mae_pct": -1.01,
+   "exit_reason": "time12h",
+   "cf6h_pct": 0.27,
+   "n_min_candles": 300,
+   "n_5m_candles": 144
+  },
+  {
+   "sym": "NEAR",
+   "entry": 2.091,
+   "exit": 2.129,
+   "abs_pct": 1.82,
+   "xs_pp": 0.44,
+   "mfe_pct": 3.2,
+   "mae_pct": -0.86,
+   "exit_reason": "time12h",
+   "cf6h_pct": 1.53,
+   "n_min_candles": 300,
+   "n_5m_candles": 144
+  }
+ ],
+ "fix": "ts milliseconds bug corrected \u2014 windows now exact entry-to-exit"
+}

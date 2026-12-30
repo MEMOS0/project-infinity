@@ -1,0 +1,143 @@
+{
+ "PEPE": {
+  "down1_at2h": {
+   "n": 10,
+   "end24": {
+    "n": 10,
+    "mean": 0.002,
+    "median": -0.81,
+    "win": 0.3
+   },
+   "initial_r2": {
+    "n": 10,
+    "mean": -2.018,
+    "median": -1.57,
+    "win": 0.0
+   }
+  },
+  "down1_at4h": {
+   "n": 12,
+   "end24": {
+    "n": 12,
+    "mean": -0.984,
+    "median": -0.871,
+    "win": 0.25
+   },
+   "initial_r2": {
+    "n": 12,
+    "mean": -1.603,
+    "median": -1.386,
+    "win": 0.083
+   }
+  },
+  "notdown1_at2h": {
+   "n": 42,
+   "end24": {
+    "n": 42,
+    "mean": 1.622,
+    "median": 0.5,
+    "win": 0.548
+   },
+   "initial_r2": {
+    "n": 42,
+    "mean": 0.548,
+    "median": 0.242,
+    "win": 0.595
+   }
+  }
+ },
+ "SUI": {
+  "down1_at2h": {
+   "n": 3,
+   "end24": {
+    "n": 3,
+    "mean": -2.621,
+    "median": -4.05,
+    "win": 0.333
+   },
+   "initial_r2": {
+    "n": 3,
+    "mean": -2.42,
+    "median": -2.016,
+    "win": 0.0
+   }
+  },
+  "down1_at4h": {
+   "n": 3,
+   "end24": {
+    "n": 3,
+    "mean": -0.636,
+    "median": 1.027,
+    "win": 0.667
+   },
+   "initial_r2": {
+    "n": 3,
+    "mean": -1.784,
+    "median": -1.338,
+    "win": 0.0
+   }
+  },
+  "notdown1_at2h": {
+   "n": 8,
+   "end24": {
+    "n": 8,
+    "mean": 3.733,
+    "median": 3.475,
+    "win": 0.75
+   },
+   "initial_r2": {
+    "n": 8,
+    "mean": 1.645,
+    "median": 0.739,
+    "win": 0.5
+   }
+  }
+ },
+ "TAO": {
+  "down1_at2h": {
+   "n": 2,
+   "end24": {
+    "n": 2,
+    "mean": 1.482,
+    "median": 1.482,
+    "win": 1.0
+   },
+   "initial_r2": {
+    "n": 2,
+    "mean": -2.32,
+    "median": -2.32,
+    "win": 0.0
+   }
+  },
+  "down1_at4h": {
+   "n": 3,
+   "end24": {
+    "n": 3,
+    "mean": -0.753,
+    "median": -1.369,
+    "win": 0.333
+   },
+   "initial_r2": {
+    "n": 3,
+    "mean": -0.36,
+    "median": -0.429,
+    "win": 0.0
+   }
+  },
+  "notdown1_at2h": {
+   "n": 18,
+   "end24": {
+    "n": 18,
+    "mean": 2.769,
+    "median": 2.587,
+    "win": 0.778
+   },
+   "initial_r2": {
+    "n": 18,
+    "mean": 0.683,
+    "median": 0.139,
+    "win": 0.611
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "prediction": {
+  "id": "P-001",
+  "ts": "2026-12-26T23:55Z",
+  "statement": "TAO trades at $200 before it trades at $175",
+  "confidence": 0.55,
+  "horizon": "72h",
+  "basis": "breakout-hold structure + volume expansion + quantum narrative; priced in momentum continuation",
+  "status": "miss",
+  "ref_price": 185.9,
+  "scored_utc": "2026-12-28T07:25:52.880319+00:00",
+  "score_detail": "low 175 touched before high 200"
+ },
+ "hit": false,
+ "detail": "low 175 touched before high 200",
+ "scored_utc": "2026-12-28T07:25:52.880319+00:00"
+}

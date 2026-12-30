@@ -1,0 +1,276 @@
+[
+ {
+  "id": "R-001",
+  "version": "1.0",
+  "status": "deprecated",
+  "name": "simple candle+volume breakout chase",
+  "created_from": "initial discretionary heuristic",
+  "evidence": "forward24 mean -1.93%, winrate 31%, n=45 universe backtest; confidence weak-moderate because broad but short window",
+  "action": "do not chase simple breakout candles"
+ },
+ {
+  "id": "R-002",
+  "version": "1.0",
+  "status": "active-execution-patch",
+  "name": "ATR-aware close-through stop execution",
+  "created_from": "STRK wick-only stop execution failure",
+  "evidence": "mechanical execution patch, not alpha; requires forward counterfactual validation",
+  "action": "tight stops require 1m close-through; wider structural stops may use wick lows"
+ },
+ {
+  "id": "R-003",
+  "version": "1.0",
+  "status": "active-hypothesis",
+  "name": "anti-chase trigger bands",
+  "created_from": "late ETH breakout skip plus breakout negative-expectancy study",
+  "evidence": "logical reward/risk constraint; forward rejection tracker validation pending",
+  "action": "confirmed breakout entries valid only near precommitted trigger/entry band"
+ },
+ {
+  "id": "R-004",
+  "version": "1.5",
+  "status": "active-weak-evidence",
+  "name": "asset-specific funding weighting",
+  "created_from": "asset-specific funding study",
+  "evidence": "statistical validation plus multiple-testing correction: TAO negative/extreme-negative are strongest (p~0.0096/0.015) but neither passes strict BH 10% FDR across the tested asset-bucket batch; SUI/ALGO weaker; STRK unreliable; VVV confounded. Regime interaction addendum: SUI negative-funding raw returns are strongly BTC-regime dependent (BTC-down mean about -2.03pp vs BTC-up +3.61pp); PEPE similar but weaker. Funding is partly relative-strength, not standalone raw-long alpha. Addendum Dec-27 funding-sign study: TAO positive funding fwd24 mean -0.38% vs negative +1.14%, supporting TAO no-chase-positive-funding discipline. However ALGO broad negative-funding replication failed (below -1bp n41 fwd24 mean -1.07%), so ALGO funding edge must be treated as unproven/regime-dependent unless exact conditional variant revalidates.",
+  "action": "negative funding may weight small probes only when BTC regime overlay is constructive/neutral; cannot become normal execution sizing until additional forward non-overlapping evidence survives batch correction ALGO negative-funding weighting downgraded to unproven; TAO positive-funding momentum remains rejected unless new forward evidence accumulates."
+ },
+ {
+  "id": "R-005",
+  "version": "1.0",
+  "status": "active-validation-standard",
+  "name": "validation gates",
+  "created_from": "owner correction 2026-12-27",
+  "evidence": "process rule mandated by owner",
+  "action": "no alpha rule promotion without n, window, baseline, median, holdout/confidence notes; catalyst priced-in check mandatory; cost hurdle mandatory"
+ },
+ {
+  "id": "R-006",
+  "version": "0.3.1",
+  "status": "shadow-only-preregistered",
+  "name": "microstructure funding+buy-aggression shadow score",
+  "created_from": "first 96 short-label exploration",
+  "evidence": "n110 overlapping labels: funding vs fwd1h corr -0.343/p0.0003 and rel_btc_1h vs fwd4h corr -0.280/p0.0031 survive exploratory BH correction; buy aggression marginal; still overlapping/regime-clustered Correction: raw cross-asset funding comparisons were invalid due mixed funding intervals; normalized funding series restarts forward collection, so prior funding-microstructure correlations are hypothesis-generating only.",
+  "action": "continue shadow-only scoring with v0.2 normalized funding; prioritize forward non-overlapping validation of negative funding and short-term mean-reversion components"
+ },
+ {
+  "id": "R-007",
+  "version": "0.3",
+  "status": "shadow-only-preregistered",
+  "name": "MFE-50 profit-protection trailing candidate",
+  "created_from": "VVV reached +2.1% unrealized then retraced toward breakeven stop before t1",
+  "evidence": "high-resolution backfill: VVV MFE-50 hypothetical +1.27% vs actual +0.09%; STRK runner hypothetical +3.32% vs actual +0.22%; STRK partial roughly equal. Strong hypothesis but only 3 same-regime triggered episodes; not execution-ready",
+  "action": "shadow-log hypothetical partial/trail when unrealized >=2% and price retraces 50% of max favorable excursion before t1; no automatic execution"
+ },
+ {
+  "id": "R-008",
+  "version": "0.1",
+  "status": "shadow-only-preregistered",
+  "name": "first-supply target placement candidate",
+  "created_from": "VVV MFE 33.44 never reached t1 33.7 despite +2.55% move",
+  "evidence": "single observation plus visible ATH/supply friction; no statistical validation yet",
+  "action": "when building future setups, log whether t1 is before/after first major supply and compare fill/capture outcomes; no automatic execution rule"
+ },
+ {
+  "id": "R-009",
+  "version": "0.1",
+  "status": "forward-probe-closed-postexit-tracking",
+  "name": "PEPE deep-negative-funding high-liquidity probe",
+  "created_from": "broad normalized funding scan plus asset-specific threshold exploration",
+  "evidence": "exploratory/post hoc only: funding <-3bp overlapping excess n19 mean +5.126pp/win94.7%/t4.51 but daily nonoverlap n5 mean +4.975pp/t2.29; strict funding family BH still 0/18, so no promotion",
+  "action": "SETUP-22 probe was closed under BTC acceptance failure; continue post-exit/counterfactual measurement. No repeat/add/normal sizing until non-overlapping forward evidence accrues."
+ },
+ {
+  "id": "R-010",
+  "version": "0.1",
+  "status": "shadow-hypothesis",
+  "name": "funding-probe barrier geometry sensitivity",
+  "created": "2026-12-27",
+  "evidence": "hourly excursion/backtest: PEPE deep-negative current -2.58/+4.79 barrier mean -0.126% despite hold24 +2.68%; stop hit 56.7%; SUI current geometry also stop-hit prone. Hypothesis only because overlapping events, same-window data, and geometry-selection bias",
+  "action": "do not rewrite live stops; forward-shadow alternative geometries and require non-overlapping/cost-inclusive validation before promotion"
+ },
+ {
+  "id": "R-011",
+  "version": "0.1",
+  "status": "shadow-hypothesis-supported-directionally",
+  "name": "early-drawdown funding-probe decay",
+  "created": "2026-12-27",
+  "evidence": "exploratory overlapping conditional study: PEPE negative-funding events down >=1% at2h had median end24 -0.81%/win30% vs not-down median +0.50%; SUI directionally similar but tiny n. Not validated and may partly encode BTC regime",
+  "action": "shadow-log whether funding probes down >=1% at2h/4h underperform; use as review evidence only, not automatic exit until forward non-overlapping validation"
+ },
+ {
+  "id": "R-012",
+  "version": "0.1",
+  "status": "shadow-hypothesis",
+  "name": "BTC leadership in positive BTC regime warns against alt beta chase",
+  "created": "2026-12-27",
+  "evidence": "exploratory overlapping interaction: when BTC trailing24h positive and BTC leads alts over4h, alt-minus-BTC forward4h mean -0.34pp/win37% n121 upper quartile; broad unconditional leadership rule previously refuted",
+  "action": "shadow-log alt entries in this regime; use as caution evidence in committee only, not standalone hard filter until forward validation"
+ },
+ {
+  "id": "R-013",
+  "version": "R-013-v1.1-historical-context-added",
+  "status": "shadow-hypothesis",
+  "name": "acceptance-failure exits may need two-close or time confirmation",
+  "created": "2026-12-27",
+  "evidence": "historical n18 acceptance-failure events: BTC fwd means negative, but alts raw mean near zero while roundtrip cost material; alts often outperform BTC-adjusted. Mechanical liquidation not validated; two-close/time confirmation hypothesis remains shadow.",
+  "action": "shadow-log alternative exit timing: immediate one-close exit vs wait-for-next-close vs retest failure. Do not rewrite live exit rules from this single episode"
+ },
+ {
+  "id": "R-014",
+  "version": "1.0",
+  "status": "active-constraint",
+  "name": "funding horizon matching requirement",
+  "created": "2026-12-27",
+  "evidence": "funding horizon curve: negative funding is generally weak at1-4h and strongest only by24h/right-tail; PEPE below-1bp fwd4 mean +0.03%, SUI tiny-n exception, TAO somewhat better but modest",
+  "action": "any funding-based entry must explicitly choose short-horizon acceptance with orderflow proof or patient24h probe with structure-aware exits; no mixed horizon executions"
+ },
+ {
+  "id": "R-015",
+  "version": "1.3",
+  "status": "shadow-only-alpha-unproven",
+  "name": "high-volume dump short-horizon bounce candidate",
+  "created": "2026-12-27",
+  "evidence": "Raw fwd4 bounce is mostly beta: all mild excess vs BTC mean +0.03%, negative-body excess +0.10%, lower close-location excess +0.30% mean but only +0.01% median. Forward validation must use BTC-adjusted excess returns.",
+  "action": "No executable promotion. Continue shadow collection, but score success as BTC-adjusted excess net of costs, not raw bounce.",
+  "definition": "Mild high-volume capitulation: 4h return <= -0.4% and >= -1.5%, hourly volume z >= 0.5, bearish event candle. High-quality shadow subset closes in lower third of candle range. Positive-body/rebounded candles are excluded. Patient entry is evaluated after first-hour confirmation."
+ },
+ {
+  "id": "R-016",
+  "version": "R-016-v1.8-systemic-crash-only",
+  "status": "shadow-only-forward-validation",
+  "name": "severe-crash asset-specific mean reversion",
+  "definition": "Only in structural-bear regime (BTC trailing28d negative): after <=-10% trailing24h crash, evaluate delayed entry +2h to +4h with 8-24h holding. Liquidity/edge whitelist prioritized SOL/SUI/TAO/NEAR/ZEC/VVV, ETH weak-positive; ALGO excluded, STRK unstable. Small sizing and time stop, no tight TP/trailing.",
+  "evidence": "extended ~125d hourly validation: raw n783 mean +2.07pp; same-asset first-cluster n101 mean +3.42pp/win71.3%/p0.0012; cross-asset market clusters n29 mean +2.38pp/win69%/p0.0388. Regime-critical: BTC trailing28d negative clusters n17 mean +2.53pp/win76%; BTC trailing28d positive clusters n8 mean -0.57pp/win50%. Asset dispersion decisive; ALGO negative, STRK unreliable.",
+  "action": "Forward shadow only. Future executable version must predefine delayed-entry trigger, catastrophic/time-stop logic, asset whitelist, cost geometry, and committee approval.",
+  "management_evidence": "hourly event-management simulation: 24h hold netmean +2.06%; hard -10% stop +1.31%; TP+5/stop-10 +0.17%; tight trailing mean destroyed. Use delayed entry, 18-24h time stop, catastrophic wide invalidation, small sizing.",
+  "confidence": "low; systemic-crash rebound beta plausible but clustered asset-selection edge modest/unproven",
+  "control_validation": {
+   "events_n": 109,
+   "controls_n": 1166,
+   "net_raw_event_mean": 1.31,
+   "net_raw_control_mean": -0.83,
+   "net_diff_pp": 2.14,
+   "net_welch_p": 0.0137,
+   "excess_event_mean": 2.53,
+   "excess_control_mean": 0.02,
+   "excess_diff_pp": 2.51,
+   "excess_welch_p": 0.0084,
+   "exclude_strk_excess_diff_pp": 1.87,
+   "exclude_strk_excess_p": 0.0007,
+   "exclude_strk_link_avax_ltc_excess_diff_pp": 1.9,
+   "exclude_strk_link_avax_ltc_excess_p": 0.0014
+  },
+  "updated": "2026-12-27T17:05:00Z",
+  "systemic_breadth_filter": {
+   "rule": "at least max(8,40% of measured assets) with rolling24h <= -5% at crash event",
+   "rationale": "systemic liquidation/rebound yes; isolated asset crash adverse-selection no",
+   "evidence": "excl STRK no-calm-control events n27 net +2.54/win78; stress breadth <8 n18 net -1.63/win44; breadth >=8 n75 net +1.29/win65"
+  },
+  "clustered_systemic_validation": {
+   "episodes": 12,
+   "crashed_asset_net_mean": 0.66,
+   "top2_resilient_net_mean": 1.1,
+   "average_other_net_mean": 1.09,
+   "top2_minus_avg_p": 0.9857,
+   "interpretation": "small rebound beta possible; no validated asset-selection edge"
+  }
+ },
+ {
+  "id": "R-017",
+  "version": "0.1-forward-shadow",
+  "status": "shadow-only-low-confidence-not-executable",
+  "name": "systemic high-volume capitulation bounce",
+  "created": "2026-12-27",
+  "definition": "Only in BTC trailing28d-negative regime: deep negative high-volume 4h dump candle during broad systemic stress (>=8 assets trailing24h <=-5%). Isolated dumps are rejected as adverse selection.",
+  "evidence": "hypothesis-generating 125d backtest: systemic 72h-thinned episodes n12, BTC-adjusted fwd24 median +2.756pp, 10/12 positive; isolated stress episodes negative. Multiple-testing and small-n caution. Same-episode control: event-minus-nonevent fwd24 mean -3.76pp/median -0.59pp, only4/10 positive; asset-selection edge unproven. Raw-return check: broad basket BTC-adjusted positive but raw fwd24 mean -0.44% before costs; event assets raw mean only +0.07%. Not executable.",
+  "action": "forward shadow only; no execution until independent episodes validate net-of-cost median edge vs BTC/broad basket controls",
+  "confidence": "low; systemic timing/rebound beta plausible but same-episode controls do not prove asset-selection alpha"
+ },
+ {
+  "id": "R-018",
+  "version": "0.1-shadow",
+  "status": "shadow-hypothesis",
+  "name": "wick-stop versus close-confirmed invalidation",
+  "created": "2026-12-27",
+  "definition": "Compare hard wick-triggered invalidation exits against close-confirmed or time-confirmed invalidation exits. Hypothesis: exact-level wick stops are noise/stop-run vulnerable in volatile alts, but close confirmation increases tail risk.",
+  "evidence": "preliminary live counterfactual: TAO wick 180.98 vs stop181 then rebounded; SUI/PEPE single-close acceptance exits modestly costly early. Not yet mature or statistically sufficient. First live check: TAO close-confirmed exit would have been only ~0.17% worse, so close confirmation alone was not the fix; stop-location/catalyst-decay mattered more. Dec27 19:10 update: SUI +0.56% and PEPE +1.56% above their acceptance-failure exit prices, so single-close BTC failure exits remain potentially noise-sensitive; still only hours-old counterfactuals. BTC 49.75k case: 14:00 hourly close below threshold was reclaimed by14:15 and BTC reached ~49.95k by14:45; strong liquidity-sweep evidence. Future variants: two-close confirmation, close+15-30m reclaim failure, or close+asset-specific invalidation.",
+  "action": "for every future discretionary exit, shadow-log both wick-exit and close-confirmed-exit counterfactuals; no rule change until forward sample",
+  "last_updated": "2026-12-27T19:10Z"
+ },
+ {
+  "id": "R-019",
+  "version": "0.1-forward-shadow",
+  "status": "shadow-only-weak-after-matched-control",
+  "name": "fresh extreme-negative funding slow recovery",
+  "created": "2026-12-27T19:00Z",
+  "evidence": "episode-clustered funding-print validation n10 fresh episodes: fwd24 mean +0.95pp/med +0.92/7pos; fwd48 mean +2.05pp; fwd72 mean +3.65pp median/9pos; robust to1-4h delayed entry; small sample and bear-regime-only caveat CRITICAL correction: same-asset matched controls erase most of the effect (fresh fwd72 mean +6.31pp vs control +5.85pp; diff mean +0.46pp/median -0.37pp, 5/10 positive). Treat as weak hypothesis, not validated edge.",
+  "entry": "fresh transition to <=-1bp-per-8h funding at actual OKX print, not chronic continuation",
+  "exit": "72h time stop or catastrophic -8%; no profit target in shadow",
+  "validation_plan": "PT11 forward shadow; require at least10 independent forward episodes and regime contrast before PT1 executable consideration",
+  "multiple_testing_caveat": "funding family already has many failed tests; this is a newly versioned subset but remains exploratory",
+  "last_updated": "2026-12-27T19:25Z"
+ },
+ {
+  "id": "R-020",
+  "version": "0.1-forward-probe",
+  "status": "forward-validation-probe",
+  "name": "nonimpulsive narrative leader acceptance continuation",
+  "created": "2026-12-27T19:50Z",
+  "hypothesis": "After a broad vertical impulse fades, an asset with real narrative/usage support that did not itself vertically impulse can continue if it reclaims/accepts above a high-volume price node without extended chase.",
+  "current_test": "TAO Dec27 post-impulse selective strength +187 volume-node acceptance",
+  "anti_overfitting": "single forward probe; no promotion without independent forward cases and same-asset/non-event controls",
+  "kill_criteria": [
+   "entry triggered by vertical TAO impulse rather than slow acceptance",
+   "depth or funding deteriorates beyond thresholds",
+   "BTC loses49.75k",
+   "forward cases show no separation from broad beta"
+  ]
+ },
+ {
+  "id": "R-021",
+  "version": "0.1-shadow",
+  "status": "shadow-only-exploratory",
+  "name": "broad-breadth structural-bear rebound continuation",
+  "created": "2026-12-27T20:35Z",
+  "hypothesis": "In a structural-bear rebound, broad positive 1h breadth without extreme alt-led crowding marks healthier continuation than narrow rebounds.",
+  "current_test": "Live Dec27 BTC >50k broadriskon episode; compare conditional BTC exposure vs cash/passive benchmark forward.",
+  "anti_overfitting": "24h-thinned historical n5 broad cases but strict72h only n2; no PT1 execution until independent forward outcomes",
+  "kill_criteria": [
+   "current episode fails materially vs cash",
+   "forward cases do not reproduce separation",
+   "breadth signal is shown to be endogenous noise from the same candle being measured"
+  ]
+ },
+ {
+  "id": "R-REJ-v1",
+  "created": "2026-12-27T23:25Z",
+  "status": "active",
+  "rule": "Funding-evidence weakness reduces position size only; it is never a hard entry veto. Hard vetoes: depth/liquidity, chase/late band breach, acceptance failure, cost-drag.",
+  "evidence": "rejection-quality-dimensional-dec27: funding rejections 31% protective n16, missed-up 2.02%; depth/chase vetoes 73-75% protective",
+  "validation": "forward shadow next20 funding-veto candidates"
+ },
+ {
+  "id": "R-CAT-v0.1",
+  "created": "2026-12-27T23:10Z",
+  "status": "shadow-validating",
+  "rule": "Catalyst cycle: narrative-stacked assets outperform pre-catalyst; the catalyst itself is usually sell-the-news even when outcome positive; re-entry only after 1-2 week post-event absorption.",
+  "evidence": "ALGO Aug upgrade + TAO v603 cross-validated; compound of day1 narrative-stacking + day2 sell-the-news",
+  "validation": "pre-registered forward measurement on ALGO-Jan/VVV-Jan5/ETH-Dec29/STRK-Dec29; promote if 3+ of next5 confirm"
+ },
+ {
+  "id": "R-REV-v1.1",
+  "status": "shadow-validating",
+  "created": "2026-12-28",
+  "rule": "Hourly reversal-capitulation factor: ret24<-5% AND volz>1 AND ret1<-1% -> long, hold 12h time-stop, -3.5% hard invalidation. Validated bear-regime in-sample: cluster-mean fwd12 excess +1.84% (n=26 clusters, win 69%). Forward shadow PT14. Tilt application: prefer loser entries, penalize chase entries in all committees.",
+  "graduation_gate": "20+ PT14 forward trades positive net expectancy -> small PT1 allocation",
+  "evidence": "02_RESEARCH/hourly-reversal-factor-validated-dec28.md"
+ },
+ {
+  "id": "R-LIQ-v1",
+  "status": "active-binding",
+  "created": "2026-12-27",
+  "rule": "Master entry filter: classify every entry as liquidity-providing or liquidity-demanding. Demanding entries require extraordinary catalyst justification or are rejected. Evidence: PT1 autopsy \u2014 losses concentrate -2.29 in demanding entries, providing entries lost only costs; factor-level: capitulation +1.84%/12h vs chase -0.62%/12h.",
+  "evidence": "14_LESSONS/pt1-liquidity-provision-autopsy-dec28.md"
+ }
+]

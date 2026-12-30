@@ -1,0 +1,108 @@
+{
+ "ts": "2026-12-28T07:03:57.006797+00:00",
+ "open_positions": [],
+ "closed_summary": {
+  "n": 7,
+  "mfe_mean_pct": 2.537763309465215,
+  "mfe_median_pct": 0.7766632440828758,
+  "mae_mean_pct": -0.7551130575309254,
+  "mae_median_pct": -0.5042546485975463,
+  "capture_ratio_mean": 0.25664447657219436,
+  "capture_ratio_median": 0.24728844117563134,
+  "rows": [
+   {
+    "source": "excursion_archive",
+    "sym": "VVV",
+    "mfe_pct": 2.5452315240723555,
+    "mae_pct": -0.30665440049064685,
+    "entry": 32.61,
+    "exit": 32.64,
+    "final_return_pct": 0.09199632014720294,
+    "capture_ratio_of_mfe": 0.03614457831325669,
+    "inv": 31.9,
+    "t1": 34.5,
+    "t2": 38.0
+   },
+   {
+    "source": "excursion_archive",
+    "sym": "ZEC",
+    "mfe_pct": 0.4931953869544259,
+    "mae_pct": -0.4153224311195136,
+    "entry": 809.01,
+    "exit": 811.0,
+    "final_return_pct": 0.24597965414518974,
+    "capture_ratio_of_mfe": 0.49874686716791955,
+    "inv": 793.0,
+    "t1": 837.0,
+    "t2": 870.0
+   },
+   {
+    "source": "excursion_archive",
+    "sym": "STRK",
+    "mfe_pct": 6.634100220611394,
+    "mae_pct": -0.5042546485975463,
+    "entry": 0.06346,
+    "exit": 0.06539,
+    "final_return_pct": 3.041285849353925,
+    "capture_ratio_of_mfe": 0.458432304038006,
+    "inv": 0.0605,
+    "t1": 0.0685,
+    "t2": 0.075
+   },
+   {
+    "source": "excursion_archive",
+    "sym": "STRK",
+    "mfe_pct": 6.634100220611394,
+    "mae_pct": -0.5042546485975463,
+    "entry": 0.06346,
+    "exit": 0.0636,
+    "final_return_pct": 0.2206114087614175,
+    "capture_ratio_of_mfe": 0.033254156769595214,
+    "inv": 0.0605,
+    "t1": 0.0685,
+    "t2": 0.075
+   },
+   {
+    "source": "excursion_archive",
+    "sym": "SUI",
+    "mfe_pct": 0.5385684503127264,
+    "mae_pct": -1.6330785267546832,
+    "entry": 0.5756,
+    "exit": null,
+    "final_return_pct": null,
+    "capture_ratio_of_mfe": null,
+    "inv": 0.565,
+    "t1": 0.598,
+    "t2": 0.64
+   },
+   {
+    "source": "excursion_archive",
+    "sym": "PEPE",
+    "mfe_pct": 0.7766632440828758,
+    "mae_pct": -1.8745228128373315,
+    "entry": 3.7983e-06,
+    "exit": null,
+    "final_return_pct": null,
+    "capture_ratio_of_mfe": null,
+    "inv": 3.7e-06,
+    "t1": 3.98e-06,
+    "t2": 4.2e-06
+   },
+   {
+    "source": "excursion_archive",
+    "sym": "ETH",
+    "mfe_pct": 0.14248411961133023,
+    "mae_pct": -0.04770393431920983,
+    "entry": 1593.16,
+    "exit": null,
+    "final_return_pct": null,
+    "capture_ratio_of_mfe": null,
+    "inv": 1582.3,
+    "t1": 1603.5,
+    "t2": 1624.5
+   }
+  ]
+ },
+ "optimization_status": "insufficient closed high-quality samples; need at least 10 before stop/target grid claims",
+ "hard_rule": "MFE/MAE diagnostics may generate hypotheses only; no stop/target promotion without forward validation and multiple-comparison control"
+}

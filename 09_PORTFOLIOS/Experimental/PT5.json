@@ -1,0 +1,9 @@
+{
+ "id": "PT5",
+ "name": "cash",
+ "cash": 200.0,
+ "positions": [],
+ "started": "2026-12-27T09:00Z",
+ "realized": 0.0,
+ "trades": []
+}

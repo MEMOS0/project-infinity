@@ -1,0 +1,106 @@
+{
+ "TAO": {
+  "latest_bp": 1.0,
+  "mean180_bp": 0.206,
+  "z_vs_180": 0.8,
+  "percentile180": 1.0,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "NEAR": {
+  "latest_bp": 0.043,
+  "mean180_bp": 0.399,
+  "z_vs_180": -0.5,
+  "percentile180": 0.26,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "ZEC": {
+  "latest_bp": -0.056,
+  "mean180_bp": 0.503,
+  "z_vs_180": -0.79,
+  "percentile180": 0.19,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "ALGO": {
+  "latest_bp": -0.512,
+  "mean180_bp": -1.221,
+  "z_vs_180": 0.33,
+  "percentile180": 0.55,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "STRK": {
+  "latest_bp": -0.984,
+  "mean180_bp": -2.252,
+  "z_vs_180": 0.61,
+  "percentile180": 0.69,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "VVV": {
+  "latest_bp": -1.641,
+  "mean180_bp": 0.587,
+  "z_vs_180": -1.94,
+  "percentile180": 0.03,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "SUI": {
+  "latest_bp": -0.642,
+  "mean180_bp": 0.149,
+  "z_vs_180": -1.04,
+  "percentile180": 0.12,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "SOL": {
+  "latest_bp": -0.08,
+  "mean180_bp": 0.314,
+  "z_vs_180": -0.68,
+  "percentile180": 0.26,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "PEPE": {
+  "latest_bp": -3.915,
+  "mean180_bp": -1.432,
+  "z_vs_180": -1.05,
+  "percentile180": 0.14,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "WLD": {
+  "latest_bp": -2.295,
+  "mean180_bp": -2.001,
+  "z_vs_180": -0.18,
+  "percentile180": 0.37,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "UNI": {
+  "latest_bp": -0.092,
+  "mean180_bp": 0.545,
+  "z_vs_180": -1.27,
+  "percentile180": 0.11,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "OKB": {
+  "latest_bp": 0.5,
+  "mean180_bp": 0.259,
+  "z_vs_180": 0.29,
+  "percentile180": 0.97,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ },
+ "BIGTIME": {
+  "latest_bp": -20.78,
+  "mean180_bp": -10.142,
+  "z_vs_180": -0.63,
+  "percentile180": 0.14,
+  "n": 100,
+  "interval_note": "raw units; compare within asset only"
+ }
+}

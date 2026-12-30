@@ -1,0 +1,511 @@
+[
+ {
+  "sym": "TAO",
+  "exit_px": 183.46,
+  "frac": 0.5,
+  "reason": "shelf-rule 30min-no-reclaim",
+  "exit_ts": "2026-12-27T01:42:00+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:03.748892+00:00",
+    "price": 153.9,
+    "hold_ret_pct": -16.1125040880846,
+    "max_up_since_exit_pct": 3.3576801482611884,
+    "max_down_since_exit_pct": -16.603074239616266
+   },
+   "1h": {
+    "price": 182.23,
+    "hold_ret_pct": -0.6704458737599617,
+    "max_up_pct": -0.19077728115119985,
+    "max_down_pct": -1.0410988771394236
+   },
+   "4h": {
+    "price": 180.57,
+    "hold_ret_pct": -1.5752752643628076,
+    "max_up_pct": -0.19077728115119985,
+    "max_down_pct": -1.9186743704349807
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 181.0,
+     "vs_actual_exit_pct": -1.3408917475199011
+    }
+   },
+   "24h": {
+    "price": 180.33,
+    "hold_ret_pct": -1.7060939714379164,
+    "max_up_pct": 3.3576801482611884,
+    "max_down_pct": -2.223918020276905
+   },
+   "48h": {
+    "price": 176.97,
+    "hold_ret_pct": -3.537555870489484,
+    "max_up_pct": 3.3576801482611884,
+    "max_down_pct": -5.810530905919542
+   },
+   "72h": {
+    "price": 179.41,
+    "hold_ret_pct": -2.2075656818925204,
+    "max_up_pct": 3.3576801482611884,
+    "max_down_pct": -5.9849558486863685
+   }
+  }
+ },
+ {
+  "sym": "TAO",
+  "exit_px": 181.13,
+  "frac": 1.0,
+  "reason": "invalidation breach confirmed by 1m candle low 180.98 <= 181 (guardian sample missed wick; stop integrity override)",
+  "exit_ts": "2026-12-27T04:05:48.535773+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:04.047717+00:00",
+    "price": 153.9,
+    "hold_ret_pct": -15.033401424391313,
+    "max_up_since_exit_pct": 4.68724120797217,
+    "max_down_since_exit_pct": -15.53028211781593
+   },
+   "1h": {
+    "price": 180.57,
+    "hold_ret_pct": -0.30917020924198235,
+    "max_up_pct": 0.2870866228675606,
+    "max_down_pct": -0.6569866946392056
+   },
+   "4h": {
+    "price": 183.47,
+    "hold_ret_pct": 1.2918898029040005,
+    "max_up_pct": 2.4788825705294615,
+    "max_down_pct": -0.7950091094793832
+   },
+   "close_confirmed_alternative": {
+    "stop_px": 181.0,
+    "close_confirmed_exit_px": 180.83,
+    "close_confirmed_exit_ts": 1798344000000,
+    "close_exit_vs_wick_pct": -0.16562689780819095
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 184.33,
+     "vs_actual_exit_pct": 1.7666869099541849
+    }
+   },
+   "24h": {
+    "price": 179.14,
+    "hold_ret_pct": -1.0986584221277629,
+    "max_up_pct": 4.68724120797217,
+    "max_down_pct": -1.8274167724838475
+   },
+   "48h": {
+    "price": 180.61,
+    "hold_ret_pct": -0.2870866228675384,
+    "max_up_pct": 4.68724120797217,
+    "max_down_pct": -4.598906862474461
+   },
+   "72h": {
+    "price": 174.54,
+    "hold_ret_pct": -3.638270855186887,
+    "max_up_pct": 4.68724120797217,
+    "max_down_pct": -4.77557555346989
+   }
+  },
+  "stop_px": 181.0
+ },
+ {
+  "sym": "NEAR",
+  "exit_px": 2.226,
+  "frac": 1.0,
+  "reason": "thesis invalidation: funding edge shown beta-regime dependent; quantum info asymmetry weakened; relative weakness despite positive breadth; see near-thesis-invalidation-close.md",
+  "exit_ts": "2026-12-27T05:28:04.935389+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:04.344109+00:00",
+    "price": 2.472,
+    "hold_ret_pct": 11.051212938005396,
+    "max_up_since_exit_pct": 11.590296495956864,
+    "max_down_since_exit_pct": -6.873315363881405
+   },
+   "1h": {
+    "price": 2.241,
+    "hold_ret_pct": 0.6738544474393482,
+    "max_up_pct": 0.8535489667565122,
+    "max_down_pct": -0.26954177897573484
+   },
+   "4h": {
+    "price": 2.232,
+    "hold_ret_pct": 0.26954177897575704,
+    "max_up_pct": 1.033243486073676,
+    "max_down_pct": -0.26954177897573484
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 2.243,
+     "vs_actual_exit_pct": 0.7637017070979191
+    }
+   },
+   "24h": {
+    "price": 2.14,
+    "hold_ret_pct": -3.8634321653189474,
+    "max_up_pct": 1.5274034141958603,
+    "max_down_pct": -4.043126684636111
+   },
+   "48h": {
+    "price": 2.239,
+    "hold_ret_pct": 0.5840071877807773,
+    "max_up_pct": 2.156334231805923,
+    "max_down_pct": -6.873315363881405
+   },
+   "72h": {
+    "price": 2.31,
+    "hold_ret_pct": 3.7735849056603765,
+    "max_up_pct": 6.379155435759198,
+    "max_down_pct": -6.873315363881405
+   }
+  }
+ },
+ {
+  "sym": "STRK",
+  "exit_px": 0.06539,
+  "frac": 0.5,
+  "reason": "manual partial: high-volume impulse failed below 0.06676/0.06688 resistance, retraced >50% before t1, volume faded; de-risk half, runner keeps upside",
+  "exit_ts": "2026-12-27T07:18:30.551899+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:04.641600+00:00",
+    "price": 0.06687,
+    "hold_ret_pct": 2.2633430188102155,
+    "max_up_since_exit_pct": 5.428964673497472,
+    "max_down_since_exit_pct": -19.55956568282612
+   },
+   "1h": {
+    "price": 0.06425,
+    "hold_ret_pct": -1.7433858388132828,
+    "max_up_pct": 2.7833001988071704,
+    "max_down_pct": -3.058571647040831
+   },
+   "4h": {
+    "price": 0.06326,
+    "hold_ret_pct": -3.2573788040984986,
+    "max_up_pct": 2.7833001988071704,
+    "max_down_pct": -4.297293164092375
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 0.06433,
+     "vs_actual_exit_pct": -1.6210429729316522
+    }
+   },
+   "24h": {
+    "price": 0.05641,
+    "hold_ret_pct": -13.732986695213334,
+    "max_up_pct": 2.7833001988071704,
+    "max_down_pct": -14.757608196972027
+   },
+   "48h": {
+    "price": 0.05445,
+    "hold_ret_pct": -16.730386909313356,
+    "max_up_pct": 2.7833001988071704,
+    "max_down_pct": -19.55956568282612
+   },
+   "72h": {
+    "price": 0.06409,
+    "hold_ret_pct": -1.988071570576555,
+    "max_up_pct": 2.7833001988071704,
+    "max_down_pct": -19.55956568282612
+   }
+  }
+ },
+ {
+  "sym": "ZEC",
+  "exit_px": 811.0,
+  "frac": 1.0,
+  "reason": "thesis downgrade: measured shielded-flow timing signal not validated; latest ZCSH flow zero, price still under resistance, funding not favorable; exit flat rather than hold narrative inertia",
+  "exit_ts": "2026-12-27T07:24:06.277359+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:04.946625+00:00",
+    "price": 956.2,
+    "hold_ret_pct": 17.90382244143034,
+    "max_up_since_exit_pct": 18.988902589395806,
+    "max_down_since_exit_pct": -5.477188655980269
+   },
+   "1h": {
+    "price": 815.65,
+    "hold_ret_pct": 0.5733662145499308,
+    "max_up_pct": 0.9852034525277498,
+    "max_down_pct": -0.3760789149198418
+   },
+   "4h": {
+    "price": 809.12,
+    "hold_ret_pct": -0.23181257706534897,
+    "max_up_pct": 0.9852034525277498,
+    "max_down_pct": -1.0135635018495681
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 804.97,
+     "vs_actual_exit_pct": -0.7435265104808852
+    }
+   },
+   "24h": {
+    "price": 776.21,
+    "hold_ret_pct": -4.289765721331684,
+    "max_up_pct": 3.1491985203452533,
+    "max_down_pct": -5.477188655980269
+   },
+   "48h": {
+    "price": 813.12,
+    "hold_ret_pct": 0.2614056720098734,
+    "max_up_pct": 3.1491985203452533,
+    "max_down_pct": -5.477188655980269
+   },
+   "72h": {
+    "price": 947.9,
+    "hold_ret_pct": 16.880394574599265,
+    "max_up_pct": 18.48828606658448,
+    "max_down_pct": -5.477188655980269
+   }
+  }
+ },
+ {
+  "sym": "STRK",
+  "exit_px": 0.0636,
+  "frac": 1.0,
+  "reason": "auto-invalidations breach: STRK 1m low 0.06339 <= 0.0636",
+  "exit_ts": "2026-12-27T08:01:43.902739+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:05.251904+00:00",
+    "price": 0.06694,
+    "hold_ret_pct": 5.251572327044007,
+    "max_up_since_exit_pct": 8.396226415094343,
+    "max_down_since_exit_pct": -17.295597484276737
+   },
+   "1h": {
+    "price": 0.06399,
+    "hold_ret_pct": 0.6132075471698029,
+    "max_up_pct": 3.3490566037735814,
+    "max_down_pct": -0.33018867924529127
+   },
+   "4h": {
+    "price": 0.06223,
+    "hold_ret_pct": -2.1540880503144733,
+    "max_up_pct": 3.3490566037735814,
+    "max_down_pct": -4.449685534591207
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 0.063,
+     "vs_actual_exit_pct": -0.9433962264150941
+    }
+   },
+   "24h": {
+    "price": 0.05562,
+    "hold_ret_pct": -12.547169811320757,
+    "max_up_pct": 3.3490566037735814,
+    "max_down_pct": -12.798742138364783
+   },
+   "48h": {
+    "price": 0.05445,
+    "hold_ret_pct": -14.3867924528302,
+    "max_up_pct": 3.3490566037735814,
+    "max_down_pct": -17.295597484276737
+   },
+   "72h": {
+    "price": 0.06506,
+    "hold_ret_pct": 2.2955974842767235,
+    "max_up_pct": 3.553459119496849,
+    "max_down_pct": -17.295597484276737
+   }
+  }
+ },
+ {
+  "sym": "VVV",
+  "exit_px": 32.64,
+  "frac": 1.0,
+  "reason": "auto-invalidations breach: VVV 1m close 32.64 <= 32.65",
+  "exit_ts": "2026-12-27T11:12:56.135866+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:05.561451+00:00",
+    "price": 36.5,
+    "hold_ret_pct": 11.825980392156854,
+    "max_up_since_exit_pct": 19.24019607843137,
+    "max_down_since_exit_pct": -4.381127450980394
+   },
+   "1h": {
+    "price": 32.23,
+    "hold_ret_pct": -1.2561274509804043,
+    "max_up_pct": 0.4901960784313708,
+    "max_down_pct": -1.5012254901960898
+   },
+   "4h": {
+    "price": 32.08,
+    "hold_ret_pct": -1.715686274509809,
+    "max_up_pct": 0.4901960784313708,
+    "max_down_pct": -2.8799019607843146
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 32.39,
+     "vs_actual_exit_pct": -0.7659313725490224
+    }
+   },
+   "24h": {
+    "price": 32.36,
+    "hold_ret_pct": -0.85784313725491,
+    "max_up_pct": 2.8186274509804043,
+    "max_down_pct": -4.381127450980394
+   },
+   "48h": {
+    "price": 38.33,
+    "hold_ret_pct": 17.432598039215684,
+    "max_up_pct": 18.719362745098046,
+    "max_down_pct": -4.381127450980394
+   },
+   "72h": {
+    "price": 36.14,
+    "hold_ret_pct": 10.72303921568627,
+    "max_up_pct": 19.24019607843137,
+    "max_down_pct": -4.381127450980394
+   }
+  }
+ },
+ {
+  "sym": "SUI",
+  "exit_px": 0.572,
+  "frac": 1.0,
+  "reason": "BTC acceptance failure confirmed below49.75k; SUI close at thesis-loss threshold and execution below0.572; exit per precommit",
+  "exit_ts": "2026-12-27T14:01:43.233319+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:05.938932+00:00",
+    "price": 0.5608,
+    "hold_ret_pct": -1.9580419580419561,
+    "max_up_since_exit_pct": 1.660839160839167,
+    "max_down_since_exit_pct": -5.244755244755228
+   },
+   "1h": {
+    "price": 0.5739,
+    "hold_ret_pct": 0.33216783216782897,
+    "max_up_pct": 1.0489510489510412,
+    "max_down_pct": -0.08741258741258306
+   },
+   "4h": {
+    "price": 0.5759,
+    "hold_ret_pct": 0.6818181818181834,
+    "max_up_pct": 1.660839160839167,
+    "max_down_pct": -0.08741258741258306
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 0.5774,
+     "vs_actual_exit_pct": 0.9440559440559548
+    }
+   },
+   "24h": {
+    "price": 0.5489,
+    "hold_ret_pct": -4.038461538461524,
+    "max_up_pct": 1.660839160839167,
+    "max_down_pct": -5.1048951048951015
+   },
+   "48h": {
+    "price": 0.5521,
+    "hold_ret_pct": -3.4790209790209636,
+    "max_up_pct": 1.660839160839167,
+    "max_down_pct": -5.244755244755228
+   }
+  }
+ },
+ {
+  "sym": "PEPE",
+  "exit_px": 3.7791e-06,
+  "frac": 1.0,
+  "reason": "BTC acceptance failure confirmed below49.75k; PEPE below entry at review close; exit per precommit",
+  "exit_ts": "2026-12-27T14:01:43.832094+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:06.236282+00:00",
+    "price": 3.8598e-06,
+    "hold_ret_pct": 2.135429070413597,
+    "max_up_since_exit_pct": 2.5667486967796638,
+    "max_down_since_exit_pct": -2.873700087322384
+   },
+   "1h": {
+    "price": 3.803e-06,
+    "hold_ret_pct": 0.6324257098250907,
+    "max_up_pct": 1.074329866899526,
+    "max_down_pct": -0.16406022597973413
+   },
+   "4h": {
+    "price": 3.8455e-06,
+    "hold_ret_pct": 1.7570320975893727,
+    "max_up_pct": 2.5667486967796638,
+    "max_down_pct": -0.16406022597973413
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 3.8469e-06,
+     "vs_actual_exit_pct": 1.7940779550686736
+    }
+   },
+   "24h": {
+    "price": 3.7275e-06,
+    "hold_ret_pct": -1.3654044613796934,
+    "max_up_pct": 2.5667486967796638,
+    "max_down_pct": -2.090444814903014
+   },
+   "48h": {
+    "price": 3.7664e-06,
+    "hold_ret_pct": -0.3360588499907391,
+    "max_up_pct": 2.5667486967796638,
+    "max_down_pct": -2.873700087322384
+   }
+  }
+ },
+ {
+  "sym": "ETH",
+  "exit_px": 1592.83,
+  "frac": 1.0,
+  "reason": "operational correction: setup_watcher used obsolete SETUP-15 original trigger; later cost-compliant probe amendments required PROBE sizing/inv1588.5/t1-1610/BTC>49.75 and funding/crowding checks. Entry invalid under current rule version",
+  "exit_ts": "2026-12-27T15:08:09.739599+00:00",
+  "checks": {
+   "latest": {
+    "ts": "2026-12-30T13:11:06.529515+00:00",
+    "price": 1575.73,
+    "hold_ret_pct": -1.0735608947596398,
+    "max_up_since_exit_pct": 1.5802062994795474,
+    "max_down_since_exit_pct": -4.4700313278880905
+   },
+   "1h": {
+    "price": 1595.32,
+    "hold_ret_pct": 0.15632553379834047,
+    "max_up_pct": 0.597678346088415,
+    "max_down_pct": -0.08287136731477407
+   },
+   "4h": {
+    "price": 1607.61,
+    "hold_ret_pct": 0.9279081885700258,
+    "max_up_pct": 1.5802062994795474,
+    "max_down_pct": -0.08287136731477407
+   },
+   "delayed_exit_alternatives": {
+    "4h": {
+     "price": 1609.43,
+     "vs_actual_exit_pct": 1.0421702253222254
+    }
+   },
+   "24h": {
+    "price": 1541.24,
+    "hold_ret_pct": -3.2388892725526253,
+    "max_up_pct": 1.5802062994795474,
+    "max_down_pct": -4.4700313278880905
+   },
+   "48h": {
+    "price": 1544.27,
+    "hold_ret_pct": -3.0486618157618772,
+    "max_up_pct": 1.5802062994795474,
+    "max_down_pct": -4.4700313278880905
+   }
+  }
+ }
+]

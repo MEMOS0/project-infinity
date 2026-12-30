@@ -1,0 +1,114 @@
+{
+  "updated_utc": "2026-12-27T17:38:21.455069+00:00",
+  "events": [
+    {
+      "sym": "STRK",
+      "date": "2026-12-29",
+      "type": "governance_vote",
+      "impact": "medium",
+      "direction": "uncertain",
+      "note": "nonbinding merged-mining poll closes; buy-rumor/sell-news risk Poll closes 15:35 UTC; already ~91% FOR with 615.8M STRK voting power, so pass is largely priced.",
+      "time_utc": "15:35"
+    },
+    {
+      "sym": "SUI",
+      "date": "2027-01-03",
+      "type": "unlock",
+      "impact": "low",
+      "direction": "negative",
+      "note": "~20.5M SUI monthly unlock, small"
+    },
+    {
+      "sym": "VVV",
+      "date": "2027-01-05",
+      "type": "emission_cut",
+      "impact": "medium",
+      "direction": "positive",
+      "note": "2.0M to 1.8M/year, only 10% cut"
+    },
+    {
+      "sym": "STRK",
+      "date": "2027-01-15",
+      "type": "unlock",
+      "impact": "high",
+      "direction": "negative",
+      "note": "~127M STRK investor release"
+    },
+    {
+      "sym": "STRK",
+      "date": "2027-01-18",
+      "type": "testnet",
+      "impact": "high",
+      "direction": "positive",
+      "note": "Starknet L1 testnet target"
+    },
+    {
+      "sym": "VVV",
+      "date": "2027-02-05",
+      "type": "emission_cut",
+      "impact": "medium",
+      "direction": "positive",
+      "note": "1.5M/year stage"
+    },
+    {
+      "sym": "VVV",
+      "date": "2027-03-05",
+      "type": "emission_cut",
+      "impact": "high",
+      "direction": "positive",
+      "note": "1.0M/year full 50% stage"
+    },
+    {
+      "sym": "ZEC",
+      "date": "2027-01-31",
+      "type": "network_upgrade_target",
+      "impact": "high",
+      "direction": "positive",
+      "note": "Ironwood fully post-quantum target window, January 2027"
+    },
+    {
+      "sym": "ETH",
+      "date": "2026-12-29",
+      "type": "protocol_spec_freeze",
+      "impact": "high",
+      "direction": "uncertain",
+      "note": "Hegota post-quantum spec target; EIP-7851/8151 account migration in scope; sell-the-news risk ACDE #252 exact time 2026-12-29 14:00 UTC; conditional target, freeze not guaranteed.",
+      "time_utc": "14:00"
+    },
+    {
+      "sym": "BTC",
+      "date": "2026-12-30",
+      "type": "macro_fomc_minutes",
+      "impact": "medium",
+      "direction": "uncertain",
+      "note": "historical standalone short edge not validated; volatility/risk context only Exact release time corrected Dec27: 19:00 UTC / 14:00 ET.",
+      "time_utc": "19:00"
+    },
+    {
+      "sym": "SUI",
+      "date": "2027-01-31",
+      "type": "pq_wallet_rollout_target",
+      "impact": "medium",
+      "direction": "positive",
+      "note": "Slush public/default PQ wallet rollout targeted for January 2027; exact date uncertain, using month-end as implementation deadline proxy"
+    },
+    {
+      "sym": "ALGO",
+      "date": "2027-01-05",
+      "type": "consensus_release_target",
+      "impact": "high",
+      "direction": "positive",
+      "note": "early-January consensus release target: ML-DSA-44/65/87 + Falcon-512 native signing methods on mainnet; exact date uncertain, hybrid multisig stretch goal or later Q1",
+      "time_utc": "unknown"
+    },
+    {
+      "sym": "SUI",
+      "date": "2026-12-30",
+      "type": "treasury_unlock",
+      "impact": "low",
+      "direction": "negative",
+      "note": "Mysten Labs Treasury cliff ~2.07m SUI plus continuous stake subsidies; small but persistent supply pressure",
+      "time_utc": "23:29"
+    }
+  ]
+}

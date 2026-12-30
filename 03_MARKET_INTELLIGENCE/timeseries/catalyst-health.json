@@ -1,0 +1,65 @@
+{
+ "ts": "2026-12-30T13:14:23.398728+00:00",
+ "sources": {
+  "delvingbitcoin": {
+   "ok": true,
+   "items": 12
+  },
+  "ct-quantum": {
+   "ok": true,
+   "items": 12
+  },
+  "openai-news": {
+   "ok": true,
+   "items": 12
+  },
+  "theblock": {
+   "ok": true,
+   "items": 12
+  },
+  "decrypt": {
+   "ok": true,
+   "items": 12
+  },
+  "ethereum-blog": {
+   "ok": true,
+   "items": 12
+  },
+  "ethereum-research": {
+   "ok": true,
+   "items": 12
+  },
+  "zcash-forum": {
+   "ok": true,
+   "items": 12
+  },
+  "near-gov": {
+   "ok": true,
+   "items": 12
+  },
+  "go-algorand-releases": {
+   "ok": true,
+   "items": 10
+  },
+  "algorand-blog": {
+   "ok": true,
+   "items": 10
+  },
+  "deepmind-blog": {
+   "ok": true,
+   "items": 12
+  },
+  "nearcore-releases": {
+   "ok": true,
+   "items": 10
+  },
+  "sui-releases": {
+   "ok": true,
+   "items": 10
+  },
+  "subtensor-releases": {
+   "ok": true,
+   "items": 10
+  }
+ }
+}

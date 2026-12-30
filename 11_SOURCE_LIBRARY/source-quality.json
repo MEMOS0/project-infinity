@@ -1,0 +1,150 @@
+{
+  "updated_utc": "2026-12-27T18:42:48.704475+00:00",
+  "purpose": "Track not just source credibility but when/where each source is useful. Scores are hypotheses until tied to prediction outcomes.",
+  "sources": {
+    "okx_market_data": {
+      "type": "exchange data",
+      "trust": "high for price/liquidty/funding",
+      "best_use": "execution, microstructure, historical validation",
+      "known_limits": "venue-specific; not Binance spot; funding behavior may differ by venue",
+      "regime_fit": "all",
+      "evidence_count": 0
+    },
+    "venicestats": {
+      "type": "project fundamentals",
+      "trust": "high for Venice-native usage/staking/burn data",
+      "best_use": "VVV adoption/revenue/staking flow",
+      "known_limits": "project-specific, not independent; offchain accounting definitions may differ",
+      "regime_fit": "fundamental re-rating / longer holds",
+      "evidence_count": 0
+    },
+    "defillama": {
+      "type": "aggregated onchain/fees",
+      "trust": "medium-high",
+      "best_use": "cross-project fee/context checks",
+      "known_limits": "can exclude offchain subscription/API/credit revenue; categories can mislead",
+      "regime_fit": "fundamental context",
+      "evidence_count": 0
+    },
+    "crypto_news": {
+      "type": "crypto media",
+      "trust": "medium",
+      "best_use": "fast broad market/catalyst discovery",
+      "known_limits": "narrative amplification, not proof of edge",
+      "regime_fit": "news/narrative markets",
+      "evidence_count": 0
+    },
+    "theblock": {
+      "type": "crypto media/research",
+      "trust": "medium-high",
+      "best_use": "security, institutional, market structure news",
+      "known_limits": "still media; catalysts can be priced quickly",
+      "regime_fit": "news/narrative markets",
+      "evidence_count": 0
+    },
+    "reuters_yahoo_macro": {
+      "type": "mainstream macro media",
+      "trust": "high for macro facts",
+      "best_use": "Fed/PCE/macro verification",
+      "known_limits": "macro impact often priced before crypto retail reaction",
+      "regime_fit": "macro volatility windows",
+      "evidence_count": 0
+    },
+    "alternative_me_feargreed": {
+      "type": "sentiment index",
+      "trust": "medium",
+      "best_use": "crowd sentiment regime",
+      "known_limits": "persistent extreme readings can be structural, not contrarian edge",
+      "regime_fit": "capitulation/euphoria extremes",
+      "evidence_count": 0
+    },
+    "mempool_mining_data": {
+      "type": "bitcoin network data",
+      "trust": "high for difficulty/block facts",
+      "best_use": "miner economics context",
+      "known_limits": "difficulty alone is not robust BTC timing edge",
+      "regime_fit": "miner capitulation/security budget regimes",
+      "evidence_count": 0
+    },
+    "newsbtc": {
+      "type": "crypto media + occasional data reviews",
+      "trust": "medium",
+      "best_use": "timely narrative catalysts and simple onchain comparisons",
+      "known_limits": "often post-move; causal claims require independent timing verification",
+      "regime_fit": "narrative propagation / post-move analysis",
+      "evidence_count": 1
+    },
+    "blockchainreporter": {
+      "type": "crypto media",
+      "trust": "medium-low",
+      "best_use": "detecting narrative amplifier posts in AI-crypto",
+      "known_limits": "headline causal framing can overstate indirect links; usually after initial move",
+      "regime_fit": "narrative momentum detection only",
+      "evidence_count": 1
+    },
+    "maxbit": {
+      "type": "crypto media/data recap",
+      "trust": "medium-low",
+      "best_use": "supply/burn headline context",
+      "known_limits": "secondary aggregation; verify against primary chain data",
+      "regime_fit": "post-move context",
+      "evidence_count": 1
+    },
+    "duskproof": {
+      "type": "governance aggregation",
+      "trust": "medium-high for vote tallies",
+      "best_use": "STRK validator/governance poll state",
+      "known_limits": "does not measure decentralization quality or miner commitment",
+      "regime_fit": "event tracking",
+      "evidence_count": 1
+    },
+    "mempool_space": {
+      "type": "bitcoin network data",
+      "trust": "high for difficulty/hashrate telemetry",
+      "best_use": "miner stress/regime detection",
+      "known_limits": "current estimates can diverge from epoch-level realized data",
+      "regime_fit": "structural regime",
+      "evidence_count": 1
+    },
+    "alternative_me_fng": {
+      "type": "sentiment index",
+      "trust": "medium",
+      "best_use": "regime/sentiment context and contrarian-signal testing",
+      "known_limits": "not a standalone edge; can be continuation-bearish in structural bear",
+      "regime_fit": "risk regime filtering",
+      "evidence_count": 1
+    },
+    "lookonchain_feeds": {
+      "type": "smart-money/onchain news",
+      "trust": "medium-high for discovery, medium for interpretation",
+      "best_use": "whale flow discovery, exact publication-response measurement, candidate address extraction",
+      "known_limits": "underlying transactions can precede publication by hours; headline framing can overstate bullishness",
+      "regime_fit": "flow/narrative markets; must verify chain time before causal use",
+      "evidence_count": 1
+    },
+    "mempool_space_api": {
+      "type": "bitcoin chain data",
+      "trust": "high for address/transaction facts",
+      "best_use": "BTC whale telemetry and exact event timestamps",
+      "known_limits": "address labels/entity inference external; no smart-money predictive guarantee",
+      "regime_fit": "all; especially capitulation/accumulation regimes",
+      "evidence_count": 1
+    },
+    "basescan": {
+      "type": "EVM explorer",
+      "trust": "high for transaction facts",
+      "best_use": "Base wallet reconstruction and token-flow validation",
+      "known_limits": "scraping fragile; internal contract semantics need care",
+      "regime_fit": "flow validation",
+      "evidence_count": 1
+    },
+    "base_public_rpc": {
+      "type": "EVM chain data",
+      "trust": "high for balances/supply at queried block",
+      "best_use": "continuous VVV/sVVV/diem holder and staking telemetry",
+      "known_limits": "public endpoints rate-limited; log scanning restricted",
+      "regime_fit": "supply/flow monitoring",
+      "evidence_count": 1
+    }
+  }
+}

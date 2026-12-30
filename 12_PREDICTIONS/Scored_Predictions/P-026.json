@@ -1,0 +1,20 @@
+{
+ "prediction": {
+  "id": "P-026",
+  "ts": "2026-12-27T19:52:00+00:00",
+  "statement": "If TAO prints a confirmed hourly close at or above188 while remaining at or below189.5, TAO will outperform BTC over the following4h because selective narrative-leader acceptance continues after broad-impulse fade.",
+  "confidence": 0.42,
+  "horizon": "conditional+4h",
+  "basis": "R-020/SETUP-31 forward probe; heavy72h volume node at187 reclaimed, post-impulse TAO selective strength, short covering without fresh leveraged-long adoption; low confidence due public narrative, negative regime, thin depth",
+  "status": "open",
+  "manual_score_required": true,
+  "entry_basis": "conditional acceptance close",
+  "mechanism_correction": "2026-12-27T19:55Z pre-activation correction: Taoswap shorts are subnet-alpha shorts, not direct TAO shorts; original basis overstated positioning support. Confidence lowered before any trigger/outcome.",
+  "trigger_expiry_utc": "2026-12-28T19:52:00+00:00",
+  "pre_outcome_clarification": "2026-12-27T22:05Z: conditional trigger must occur within24h of prediction creation; otherwise score as expired/untriggered, not hit/miss. Rationale: acceptance logic is regime-specific and cannot remain valid indefinitely. Added before any trigger/outcome."
+ },
+ "hit": null,
+ "detail": "VOID \u2014 conditional trigger never fired: TAO never printed confirmed close in 188-189.5 window; hypothesis untested not failed",
+ "scored_utc": "2026-12-28T04:50:32.486669+00:00",
+ "void": true
+}

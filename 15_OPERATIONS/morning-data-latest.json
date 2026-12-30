@@ -1,0 +1,116 @@
+{
+ "compiled": "2026-12-27T23:14:48.036666+00:00",
+ "pt1": {
+  "cash": 196.90440542621806,
+  "positions": 0,
+  "trades": 16,
+  "realized": -3.09
+ },
+ "shadows": {
+  "PT10": {
+   "name": "implementation-quality-buyhold",
+   "cash": 0.0,
+   "open": 5,
+   "realized": 0.0
+  },
+  "PT11": {
+   "name": "fresh-extreme-funding-shadow",
+   "cash": 180.0,
+   "open": 2,
+   "realized": 0.0
+  },
+  "PT12": {
+   "name": "chronic-extreme-funding-shadow",
+   "cash": 160.0,
+   "open": 4,
+   "realized": 0.0
+  },
+  "PT13": {
+   "name": "broad-breadth-btc-continuation-shadow",
+   "cash": 199.54,
+   "open": 0,
+   "realized": -0.46
+  },
+  "PT2": {
+   "name": "passive-btc",
+   "cash": 0.0,
+   "open": 1,
+   "realized": 0.0
+  },
+  "PT3": {
+   "name": "mean-reversion",
+   "cash": 200.0,
+   "open": 0,
+   "realized": 0.0
+  },
+  "PT4": {
+   "name": "breakout",
+   "cash": 196.97,
+   "open": 0,
+   "realized": -3.03
+  },
+  "PT5": {
+   "name": "cash",
+   "cash": 200.0,
+   "open": 0,
+   "realized": 0.0
+  },
+  "PT6": {
+   "name": "relative-momentum",
+   "cash": 0.0,
+   "open": 2,
+   "realized": 0.0
+  },
+  "PT7": {
+   "name": "systemic-crash-v18",
+   "cash": 200.0,
+   "open": 0,
+   "realized": 0.0
+  },
+  "PT8": {
+   "name": "systemic-highvol-capitulation",
+   "cash": 200.0,
+   "open": 0,
+   "realized": 0.0
+  },
+  "PT9": {
+   "name": "broad-crisis-basket-control",
+   "cash": 200.0,
+   "open": 0,
+   "realized": 0.0
+  }
+ },
+ "predictions": {
+  "open": 23,
+  "hit": 3,
+  "miss": 4
+ },
+ "market": {
+  "BTC": {
+   "px": 49222.1,
+   "r24": -0.25
+  },
+  "ETH": {
+   "px": 1576.22,
+   "r24": -0.2
+  },
+  "TAO": {
+   "px": 181.46,
+   "r24": -2.34
+  },
+  "ZEC": {
+   "px": 799.35,
+   "r24": -0.6
+  },
+  "SOL": {
+   "px": 59.75,
+   "r24": -0.37
+  }
+ },
+ "pt14": {
+  "cash": 200.0,
+  "positions": 0,
+  "trades": 0,
+  "pnl": 0
+ }
+}

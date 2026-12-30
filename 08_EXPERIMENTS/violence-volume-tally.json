@@ -1,0 +1,32 @@
+{
+ "V": [],
+ "Q": [
+  {
+   "sym": "DOT",
+   "xs": -2.1,
+   "r1": -1.87,
+   "vz": 7.2,
+   "tf": "1h",
+   "entry_time": "2026-12-28T08:00"
+  }
+ ],
+ "VQ": [
+  {
+   "sym": "NEAR",
+   "xs": 0.42,
+   "r1": -4.3,
+   "vz": 1.16,
+   "tf": "4h",
+   "entry_time": "2026-12-28T08:00"
+  }
+ ],
+ "episode1_breadth_reconstruction": {
+  "entry_hour": "2026-12-28T08:00Z",
+  "alts_down_1pct_plus": 1,
+  "which": [
+   "STRK -1.3%"
+  ],
+  "class": "IDIOSYNCRATIC",
+  "consistency": "NEAR +1.71pp xs at 12h \u2014 consistent with H-C-breadth favorable class, n=1"
+ }
+}

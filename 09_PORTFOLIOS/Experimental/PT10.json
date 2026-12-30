@@ -1,0 +1,56 @@
+{
+ "id": "PT10",
+ "name": "implementation-quality-buyhold",
+ "cash": 0.0,
+ "positions": [
+  {
+   "sym": "TAO",
+   "qty": 0.21576360002160877,
+   "entry": 185.11,
+   "cost": 40.0,
+   "opened": 1798394230.1524427,
+   "status": "open",
+   "benchmark": "implementation-quality-buyhold"
+  },
+  {
+   "sym": "ALGO",
+   "qty": 375.976654429069,
+   "entry": 0.10623,
+   "cost": 40.0,
+   "opened": 1798394230.2844248,
+   "status": "open",
+   "benchmark": "implementation-quality-buyhold"
+  },
+  {
+   "sym": "ETH",
+   "qty": 0.02493787384957355,
+   "entry": 1601.58,
+   "cost": 40.0,
+   "opened": 1798394230.4236994,
+   "status": "open",
+   "benchmark": "implementation-quality-buyhold"
+  },
+  {
+   "sym": "SUI",
+   "qty": 69.44879151451923,
+   "entry": 0.5751,
+   "cost": 40.0,
+   "opened": 1798394230.5646987,
+   "status": "open",
+   "benchmark": "implementation-quality-buyhold"
+  },
+  {
+   "sym": "NEAR",
+   "qty": 17.974797479747977,
+   "entry": 2.222,
+   "cost": 40.0,
+   "opened": 1798394230.70331,
+   "status": "open",
+   "benchmark": "implementation-quality-buyhold"
+  }
+ ],
+ "started": "2026-12-27T18:00Z",
+ "realized": 0.0,
+ "trades": [],
+ "rules": "passive benchmark: equal $40 buy-and-hold TAO/ALGO/ETH/SUI/NEAR implementation-quality basket; no active exits; used to test whether implementation quality itself produces alpha vs BTC"
+}

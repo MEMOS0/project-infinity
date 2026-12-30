@@ -1,0 +1,18 @@
+{
+ "prediction": {
+  "id": "P-014",
+  "ts": "2026-12-27T04:31:39.854189+00:00",
+  "statement": "VVV trades above 34.5 before it trades below 31.9 within 72h as emission-cut/usage-burn momentum absorbs the small Dec-27 unlock.",
+  "confidence": 0.52,
+  "horizon": "72h",
+  "basis": "SETUP-7 committee 22/30: real supply-cut catalyst + record API credit purchases + negative funding + consolidation near ATH; confidence capped by weekend timing, thin liquidity, and ATH chase risk",
+  "status": "miss",
+  "ref_price": 32.61,
+  "expires_utc": "2026-12-30T04:31:39.854189+00:00",
+  "scored_utc": "2026-12-27T13:47:20.349623+00:00",
+  "score_detail": "low 31.9 touched before high 34.5"
+ },
+ "hit": false,
+ "detail": "low 31.9 touched before high 34.5",
+ "scored_utc": "2026-12-27T13:47:20.349623+00:00"
+}

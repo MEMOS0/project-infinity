@@ -1,0 +1,144 @@
+{
+  "updated_utc": "2026-12-27T17:40:50.787840+00:00",
+  "policy": "All entries require current-cycle committee review. setup_watcher auto-entry is disabled. Setup documents older than the latest cost/regime amendments are hypothesis inventory, not executable instructions.",
+  "setups": {
+    "SETUP-15": {
+      "asset": "ETH",
+      "status": "stale-original-disabled",
+      "current_version": "restructured-retest-probe-only",
+      "required": "must use PROBE label, current-cycle committee, cost-compliant t1/t2, funding/crowding check, BTC regime check",
+      "reason": "original 1603.5 target and $25 size are obsolete under cost-gate amendment"
+    },
+    "SETUP-22": {
+      "asset": "PEPE",
+      "status": "closed-forward-test",
+      "current_version": "no-repeat-until-forward-evidence",
+      "reason": "funding horizon curve shows PEPE negative-funding edge is weak at 1-4h and mostly 24h/right-tail"
+    },
+    "SETUP-23": {
+      "asset": "BTC",
+      "status": "shadow-only-not-executable-yet",
+      "current_version": "retest-required",
+      "reason": "n8 round-level hypothesis has insufficient sample and poor cost-adjusted EV for immediate market entry; observe retest only"
+    },
+    "SETUP-12": {
+      "asset": "SUI",
+      "status": "stale-review-required",
+      "reason": "funding-only evidence weakened; any future trigger requires independent acceptance/orderflow and R-014 horizon matching"
+    },
+    "SETUP-13": {
+      "asset": "SOL",
+      "status": "stale-review-required",
+      "reason": "old trigger not validated under current regime/cost framework"
+    },
+    "SETUP-11": {
+      "asset": "NEAR",
+      "status": "disabled-funding-variant",
+      "reason": "NEAR extreme negative funding refuted as standalone bullish evidence"
+    },
+    "SETUP-19": {
+      "asset": "ALGO",
+      "status": "disabled-broad-funding-variant",
+      "reason": "ALGO broad negative funding refuted; only exact conditional variant after forward validation"
+    },
+    "SETUP-24": {
+      "status": "shadow-only-not-executable",
+      "rule": "R-015 v1.1",
+      "name": "patient high-volume capitulation mean-reversion probe",
+      "updated_utc": "2026-12-27T15:45:00Z",
+      "note": "negative-body mild high-volume dumps only; positive-body rebound candles excluded; forward validation required before any executable status"
+    },
+    "SETUP-25": {
+      "status": "pre-research-inactive",
+      "rule": "cross-sectional-leadership-no-negative-funding",
+      "name": "TAO leadership continuation",
+      "updated_utc": "2026-12-27T15:50:00Z",
+      "note": "not executable; requires either 190.9 breakout acceptance or 183.5/182.7 absorption plus committee"
+    },
+    "SETUP-26": {
+      "status": "conditional-executable-probe",
+      "rule": "R-016 v1.8 systemic-crash-only",
+      "name": "severe-crash asset-specific mean reversion",
+      "updated_utc": "2026-12-27T16:45:00Z",
+      "note": "conditional probe only; severe crash must be systemic (broad stress breadth), structural-bear BTC28 negative, +2h to +4.5h delayed entry, microstructure pass, no mechanical targets, 22h time-stop after actual entry. Isolated crashes rejected as adverse-selection."
+    },
+    "SETUP-27": {
+      "asset": "ALGO",
+      "status": "pre-research-watch-not-executable",
+      "rule": "post-event implementation-quality pullback",
+      "name": "ALGO early-Jan PQ consensus release",
+      "note": "High-priority watch because implementation quality strong and supply clean, but direct v5.0 precedent was short-term sell-the-news. Do not chase pre-event. Only consider after exact release/post-event pullback with liquidity confirmation, non-crowded funding, and current-cycle committee."
+    },
+    "SETUP-31": {
+      "status": "conditional-executable-probe",
+      "name": "nonimpulsive narrative leader retest",
+      "version": "v0.2-forward-probe",
+      "created": "2026-12-27T18:55Z",
+      "conditions": [
+        "asset-specific narrative or implementation catalyst exists but is not fresh enough to justify chasing",
+        "asset does not participate in the vertical 1m impulse yet shows sustained relative strength versus BTC over30-60m",
+        "entry only on retest/acceptance of impulse midpoint or local value area, not market-order chase",
+        "depth and liquidity must be sufficient; severe negative depth or wide spread vetoes",
+        "funding must not be extremely positive/crowded",
+        "volume expansion should exist but need not be impulse-scale"
+      ],
+      "current_example": "TAO post-Dec27 Musk/Grok amplification: slow relative strength without minute impulse, but current depth thin/negative and funding positive, so watch only",
+      "invalidation": "loss of relative strength or acceptance failure below retest zone",
+      "notes": "created from two-stage impulse decomposition; forward shadow required",
+      "updated": "2026-12-27T19:50Z",
+      "executable_conditions": [
+        "confirmed hourly TAO close >=189.0",
+        "entry price <=190.5 to avoid extended chase",
+        "visible +/-0.1% orderbook depth total at least $5k and >=100x probe order size",
+        "TAO funding <= +1bp/8h",
+        "BTC remains above49.75k at decision time",
+        "entry only after acceptance/retest characteristics, not a vertical TAO minute impulse"
+      ],
+      "probe_risk": "max $15 notional, invalidation185.7, targets191.5/194.5, 12h time stop; research measurement not conviction trade",
+      "confidence": "low 0.42 after Taoswap mechanism correction; direct TAO positioning support removed",
+      "liquidity_note": "depth threshold scaled to $15 probe order and measured on executable OKX book, not wide aggregated telemetry; thin liquidity remains a conviction cap",
+      "volume_profile_note": "1-minute exact72h profile shows high-volume nodes at186/187/188; 188 is inside the value area, not open air. Therefore executable acceptance requires189+, while the original P-026 188 conditional remains a measurement prediction only.",
+      "mechanism_correction": "Taoswap shorts/longs are subnet-alpha positions, not direct TAO leveraged positioning; do not use them as TAO short-cover evidence",
+      "context_update_2026-12-27T2006Z": "Runtime v603 activated onchain at first spec603 block9816432. Strengthens implementation/narrative leg but does not create immediate direct TAO value accrual; gates remain dormant. Acceptance/liquidity gates unchanged; confidence remains low."
+    },
+    "SETUP-32": {
+      "status": "pre-research-watch-not-executable",
+      "name": "NEAR intents-throughput plus negative-funding acceptance",
+      "version": "v0.1",
+      "created": "2026-12-27T19:35Z",
+      "conditions": [
+        "NEAR Intents throughput sustains at least2x its prior median for multiple hours without success/stuck degradation",
+        "funding remains negative or only gradually normalizes",
+        "price accepts above the 2.26-2.28 value-area resistance rather than spiking and fading",
+        "spread/depth execution cost acceptable",
+        "BTC regime not showing time-confirmed acceptance failure",
+        "route composition should show economically meaningful sustained throughput, not only one-off whale bridging noise"
+      ],
+      "current_evidence": "throughput rose from ~$0.55m/h at17:48 to ~$1.76m/h at19:18, but causality is ambiguous because it followed price impulse; funding-freshness edge itself is weak after matched controls; 19:33 composition check: visible surge mostly generic stablecoin/SOL rotation bridging, not ZEC/privacy-specific flow",
+      "invalidation": "throughput mean-reverts, success/stuck metrics degrade, or price loses2.23/2.22 value area after acceptance failure",
+      "notes": "watch only; no PT1 entry because R-019 is weak and SETUP-32 has no forward validation",
+      "volume_profile_note": "exact72h minute profile: NEAR high-volume acceptance band is broad ~2.23-2.255 with another heavy node near2.28; current price inside value area, so 2.26-2.28 acceptance condition remains appropriate"
+    }
+  },
+  "SETUP-28": {
+    "asset": "BTC",
+    "status": "pre-research-watch-not-executable",
+    "rule": "liquidation-squeeze continuation only after level acceptance",
+    "name": "BTC 50,625 short-liquidation cluster squeeze",
+    "note": "CryptoSlate headline suggests ~50,625 matters for Sunday shorts. Current impulse lacks Coinbase leadership and shows sell-side orderflow. Do not chase. Only consider if BTC accepts above50,625 with Coinbase discount flipping to premium/flat, visible depth turning bid-heavy, and alt breadth confirming. Otherwise impulse-fade base-rate dominates."
+  },
+  "SETUP-29": {
+    "asset": "ZEC",
+    "status": "pre-research-watch-not-executable",
+    "rule": "leverage-led breakout only with spot-volume confirmation",
+    "name": "ZEC 845 spot-confirmed breakout / 787 leverage-unwind risk",
+    "note": "ZEC shielded balances rose only31 ZEC in a week and spot volume fell57%, while perp OI remains elevated. Do not trade negative funding or privacy narrative alone. Only reassess if ZEC accepts above845 with explicit spot-volume expansion and healthy depth; below787-789 risk is leveraged unwind."
+  },
+  "SETUP-30": {
+    "asset": "ETH",
+    "status": "pre-research-watch-not-executable",
+    "rule": "liquid PQ-pipeline retest acceptance",
+    "name": "ETH liquid PQ-pipeline retest after broad impulse",
+    "note": "ETH has the best liquidity plus a broader primary-source PQ research pipeline and real whale staking flow. But catalyst is public, production certainty/value accrual weak, and vertical impulse entries fade. Do not chase. Reassess only if ETH retests/holds 1598-1603 with BTC above50k, visible depth improving, and no derivatives crowding; small probe at most."
+  }
+}

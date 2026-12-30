@@ -1,0 +1,35 @@
+{
+ "groups": {
+  "negfund_priordown": {
+   "n": 11,
+   "mean": 3.21,
+   "med": -2.13,
+   "win": 0.45
+  },
+  "negfund_priorup": {
+   "n": 9,
+   "mean": -4.31,
+   "med": -3.97,
+   "win": 0.22
+  },
+  "posfund_priordown": {
+   "n": 42,
+   "mean": 1.45,
+   "med": 0.33,
+   "win": 0.55
+  },
+  "posfund_priorup": {
+   "n": 35,
+   "mean": -0.08,
+   "med": -0.18,
+   "win": 0.43
+  },
+  "negfund_extreme_priordown": {
+   "n": 6,
+   "mean": 8.43,
+   "med": 9.7,
+   "win": 0.67
+  }
+ },
+ "events": 97
+}

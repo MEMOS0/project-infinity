@@ -1,0 +1,516 @@
+{
+  "model": "ML-001-ridge-crosssectional-4h",
+  "train_rows": 280,
+  "test_rows": 481,
+  "train_groups": 32,
+  "test_groups": 35,
+  "test_span_h": 2.82,
+  "feature_n": 21,
+  "mean_row_corr": 0.057,
+  "median_row_corr": -0.111,
+  "positive_corr_rows": 12,
+  "mean_top2_bottom2_pp": -0.12,
+  "positive_spread_rows": 15,
+  "details": [
+    {
+      "ts": 1798384061,
+      "corr": -0.237,
+      "top2_bottom2_pp": -0.994,
+      "top": [
+        "STRK",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798384365,
+      "corr": -0.208,
+      "top2_bottom2_pp": -0.271,
+      "top": [
+        "NEAR",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798384669,
+      "corr": -0.147,
+      "top2_bottom2_pp": -0.271,
+      "top": [
+        "NEAR",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798384973,
+      "corr": -0.132,
+      "top2_bottom2_pp": -0.539,
+      "top": [
+        "TAO",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798385278,
+      "corr": -0.202,
+      "top2_bottom2_pp": -0.539,
+      "top": [
+        "TAO",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798385583,
+      "corr": -0.189,
+      "top2_bottom2_pp": -0.539,
+      "top": [
+        "TAO",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798385887,
+      "corr": -0.202,
+      "top2_bottom2_pp": -0.271,
+      "top": [
+        "NEAR",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798386191,
+      "corr": -0.151,
+      "top2_bottom2_pp": -0.539,
+      "top": [
+        "TAO",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798386495,
+      "corr": -0.164,
+      "top2_bottom2_pp": -0.539,
+      "top": [
+        "TAO",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798386800,
+      "corr": -0.18,
+      "top2_bottom2_pp": -0.271,
+      "top": [
+        "NEAR",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798387104,
+      "corr": -0.204,
+      "top2_bottom2_pp": -0.539,
+      "top": [
+        "TAO",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798387408,
+      "corr": -0.101,
+      "top2_bottom2_pp": -0.897,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798387712,
+      "corr": -0.053,
+      "top2_bottom2_pp": -0.036,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "CC"
+      ]
+    },
+    {
+      "ts": 1798388017,
+      "corr": -0.29,
+      "top2_bottom2_pp": -0.897,
+      "top": [
+        "TAO",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798388321,
+      "corr": -0.111,
+      "top2_bottom2_pp": 0.251,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "ZEC"
+      ]
+    },
+    {
+      "ts": 1798388625,
+      "corr": -0.237,
+      "top2_bottom2_pp": -0.95,
+      "top": [
+        "SUI",
+        "SOL"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798388929,
+      "corr": -0.27,
+      "top2_bottom2_pp": -0.036,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "CC"
+      ]
+    },
+    {
+      "ts": 1798389233,
+      "corr": -0.056,
+      "top2_bottom2_pp": 0.251,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "ZEC"
+      ]
+    },
+    {
+      "ts": 1798389512,
+      "corr": -0.111,
+      "top2_bottom2_pp": -0.897,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798389818,
+      "corr": -0.125,
+      "top2_bottom2_pp": 0.251,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "ZEC"
+      ]
+    },
+    {
+      "ts": 1798390124,
+      "corr": -0.093,
+      "top2_bottom2_pp": -0.897,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798390431,
+      "corr": -0.078,
+      "top2_bottom2_pp": -0.897,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798390737,
+      "corr": -0.147,
+      "top2_bottom2_pp": -0.897,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798391043,
+      "corr": 0.433,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798391349,
+      "corr": 0.485,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798391654,
+      "corr": 0.507,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798391961,
+      "corr": 0.477,
+      "top2_bottom2_pp": 0.99,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "STRK"
+      ]
+    },
+    {
+      "ts": 1798392267,
+      "corr": 0.457,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798392573,
+      "corr": 0.493,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798392879,
+      "corr": 0.455,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798392988,
+      "corr": 0.446,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798393294,
+      "corr": 0.41,
+      "top2_bottom2_pp": 1.203,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "ZEC"
+      ]
+    },
+    {
+      "ts": 1798393600,
+      "corr": 0.537,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798393906,
+      "corr": 0.472,
+      "top2_bottom2_pp": 0.446,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    },
+    {
+      "ts": 1798394212,
+      "corr": 0.496,
+      "top2_bottom2_pp": 0.548,
+      "top": [
+        "SOL",
+        "TAO"
+      ],
+      "bottom": [
+        "PEPE",
+        "VVV"
+      ]
+    }
+  ],
+  "intercept": -1.887302163276773e-16,
+  "top_abs_coeffs": [
+    [
+      "volatility_24h",
+      -1.082
+    ],
+    [
+      "ret_24h",
+      0.683
+    ],
+    [
+      "px",
+      -0.6788
+    ],
+    [
+      "ret_4h",
+      -0.6004
+    ],
+    [
+      "depth10_venue_count",
+      0.5863
+    ],
+    [
+      "settled_funding_bp",
+      0.5153
+    ],
+    [
+      "high_24h_dist",
+      -0.3779
+    ],
+    [
+      "spread_multivenue_median_bp",
+      0.3674
+    ],
+    [
+      "oi_usd",
+      0.2682
+    ],
+    [
+      "rel_btc_24h",
+      0.2474
+    ]
+  ],
+  "input_rows": 1600,
+  "usable_rows": 1520
+}

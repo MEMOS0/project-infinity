@@ -1,0 +1,17 @@
+{
+ "prediction": {
+  "id": "P-008",
+  "ts": "2026-12-27T07:15Z",
+  "statement": "ALGO breaks above $0.115 (Dec high) before Jan 5 on consensus-upgrade anticipation",
+  "confidence": 0.5,
+  "horizon": "9d",
+  "basis": "best 30d performer +32%, earliest dated catalyst early Jan, grinding accumulation structure; volume decline is the concern keeping confidence at 50",
+  "status": "hit",
+  "ref_price": 0.106,
+  "scored_utc": "2026-12-29T17:57:56.324783+00:00",
+  "score_detail": "high touched 0.115"
+ },
+ "hit": true,
+ "detail": "high touched 0.115",
+ "scored_utc": "2026-12-29T17:57:56.324783+00:00"
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "feature": "funding_bp",
+  "n": 548,
+  "corr_fwd4": 0.396,
+  "corr_fwd1": 0.097
+ },
+ {
+  "feature": "volatility_24h",
+  "n": 551,
+  "corr_fwd4": -0.202,
+  "corr_fwd1": -0.118
+ },
+ {
+  "feature": "spread_bp",
+  "n": 484,
+  "corr_fwd4": -0.201,
+  "corr_fwd1": -0.021
+ },
+ {
+  "feature": "ret_4h",
+  "n": 551,
+  "corr_fwd4": -0.194,
+  "corr_fwd1": -0.18
+ },
+ {
+  "feature": "low_24h_dist",
+  "n": 551,
+  "corr_fwd4": -0.193,
+  "corr_fwd1": -0.16
+ },
+ {
+  "feature": "depth25_imbalance",
+  "n": 484,
+  "corr_fwd4": 0.162,
+  "corr_fwd1": 0.155
+ },
+ {
+  "feature": "depth10_significant_mean",
+  "n": 329,
+  "corr_fwd4": 0.158,
+  "corr_fwd1": 0.249
+ },
+ {
+  "feature": "volume_z_24h",
+  "n": 551,
+  "corr_fwd4": -0.152,
+  "corr_fwd1": -0.11
+ },
+ {
+  "feature": "ret_24h",
+  "n": 551,
+  "corr_fwd4": -0.106,
+  "corr_fwd1": -0.149
+ },
+ {
+  "feature": "buy_share_100",
+  "n": 484,
+  "corr_fwd4": 0.1,
+  "corr_fwd1": 0.043
+ },
+ {
+  "feature": "ret_1h",
+  "n": 551,
+  "corr_fwd4": 0.099,
+  "corr_fwd1": 0.171
+ },
+ {
+  "feature": "depth10_multivenue_mean",
+  "n": 537,
+  "corr_fwd4": 0.063,
+  "corr_fwd1": 0.098
+ },
+ {
+  "feature": "oi_usd",
+  "n": 548,
+  "corr_fwd4": 0.037,
+  "corr_fwd1": -0.053
+ },
+ {
+  "feature": "high_24h_dist",
+  "n": 551,
+  "corr_fwd4": -0.036,
+  "corr_fwd1": -0.057
+ },
+ {
+  "feature": "buy_share_100_latest",
+  "n": 225,
+  "corr_fwd4": -0.032,
+  "corr_fwd1": 0.014
+ },
+ {
+  "feature": "trade_notional",
+  "n": 484,
+  "corr_fwd4": -0.023,
+  "corr_fwd1": -0.068
+ },
+ {
+  "feature": "ret_15m",
+  "n": 551,
+  "corr_fwd4": -0.006,
+  "corr_fwd1": 0.028
+ },
+ {
+  "feature": "depth10_imbalance",
+  "n": 484,
+  "corr_fwd4": -0.0,
+  "corr_fwd1": -0.003
+ }
+]

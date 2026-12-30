@@ -1,0 +1,22 @@
+{
+ "prediction": {
+  "id": "P-021",
+  "ts": "2026-12-27T11:42:08.457284+00:00",
+  "statement": "PEPE trades above 3.98e-6 before it trades below 3.70e-6 within 72h as extreme negative funding plus deep spot liquidity resolves the current base upward.",
+  "confidence": 0.54,
+  "horizon": "72h",
+  "basis": "SETUP-22: PEPE extreme-negative funding overlapping excess n51 mean +1.78pp/t2.65 but not strict-BH proven; deep liquidity and funding edge not yet realized since 08:00 reference; capped by high BTC correlation and memecoin noise",
+  "entry_ref": {
+   "sym": "PEPE",
+   "entry": 3.7983e-06,
+   "up_barrier": 3.98e-06,
+   "down_barrier": 3.7e-06
+  },
+  "status": "miss",
+  "scored_utc": "2026-12-28T16:11:09.527423+00:00",
+  "score_detail": "low 3.7e-06 touched before high 3.98e-06"
+ },
+ "hit": false,
+ "detail": "low 3.7e-06 touched before high 3.98e-06",
+ "scored_utc": "2026-12-28T16:11:09.527423+00:00"
+}

@@ -1,0 +1,7 @@
+*.lock
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+nohup.out
+nul

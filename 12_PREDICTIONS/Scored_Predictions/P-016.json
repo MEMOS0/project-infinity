@@ -1,0 +1,22 @@
+{
+ "prediction": {
+  "id": "P-016",
+  "ts": "2026-12-27T06:04:00+00:00",
+  "statement": "STRK trades above 0.0685 before it trades below 0.0605 within 48h of the SETUP-10 pilot entry, as negative funding/OI build and consolidation-breakout flow resolve upward.",
+  "confidence": 0.5,
+  "horizon": "48h",
+  "basis": "SETUP-10 committee 19.5/35: PQ signature catalyst + negative funding + possible absorption vs late-stage 80% rebound and Jan-15 unlock overhang; deliberately only coin-flip confidence because STRK breakout reliability is low/fat-tail",
+  "entry_ref": {
+   "sym": "STRK",
+   "entry": 0.06346,
+   "up_barrier": 0.0685,
+   "down_barrier": 0.0605
+  },
+  "status": "miss",
+  "scored_utc": "2026-12-27T15:17:27.639212+00:00",
+  "score_detail": "low 0.0605 touched before high 0.0685"
+ },
+ "hit": false,
+ "detail": "low 0.0605 touched before high 0.0685",
+ "scored_utc": "2026-12-27T15:17:27.639212+00:00"
+}

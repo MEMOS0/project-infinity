@@ -1,0 +1,38 @@
+{
+ "id": "PT13",
+ "name": "broad-breadth-btc-continuation-shadow",
+ "cash": 199.5366123618356,
+ "positions": [
+  {
+   "sym": "BTC",
+   "qty": 0.003975711726060124,
+   "entry": 50230.0,
+   "cost": 200.0,
+   "opened": 1798403314.4699173,
+   "status": "closed",
+   "rules_version": "r021-v0.1-live-episode",
+   "entry_context": "structural bear rebound + broad positive breadth + BTC above50k; shadow only",
+   "exit": 50264.3,
+   "exit_reason": "entry invalid: breadth regime had already flipped to broadriskoff-btclead before shadow entry; corrected immediately",
+   "closed_ts": 1798403371.322002
+  }
+ ],
+ "started": "2026-12-27T20:40Z",
+ "realized": -0.46338763816439155,
+ "trades": [
+  {
+   "sym": "BTC",
+   "qty": 0.003975711726060124,
+   "entry": 50230.0,
+   "cost": 200.0,
+   "opened": 1798403314.4699173,
+   "status": "closed",
+   "rules_version": "r021-v0.1-live-episode",
+   "entry_context": "structural bear rebound + broad positive breadth + BTC above50k; shadow only",
+   "exit": 50264.3,
+   "exit_reason": "entry invalid: breadth regime had already flipped to broadriskoff-btclead before shadow entry; corrected immediately",
+   "closed_ts": 1798403371.322002
+  }
+ ],
+ "rules": "R-021 shadow: enter BTC when structural-bear rebound coincides with broad positive breadth and no extreme alt-led crowding; exit/end measurement after72h or if breadth regime clearly fails; no PT1 capital"
+}

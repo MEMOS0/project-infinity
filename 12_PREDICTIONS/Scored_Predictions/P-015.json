@@ -1,0 +1,22 @@
+{
+ "prediction": {
+  "id": "P-015",
+  "ts": "2026-12-27T05:36:52.613128+00:00",
+  "statement": "ZEC trades above 837 before it trades below 793 within 72h of the SETUP-9 pilot entry, as institutional inflow/relative strength/absorption resolve the current range upward.",
+  "confidence": 0.55,
+  "horizon": "72h",
+  "basis": "SETUP-9: $20.46M prior ZCSH inflow, fixed-cap low liquid issuance, positive depth/absorption, funding not crowded; entry 809.01, range risk acknowledged",
+  "entry_ref": {
+   "sym": "ZEC",
+   "entry": 809.01,
+   "up_barrier": 837,
+   "down_barrier": 793
+  },
+  "status": "miss",
+  "scored_utc": "2026-12-27T23:35:35.902947+00:00",
+  "score_detail": "low 793.0 touched before high 837.0"
+ },
+ "hit": false,
+ "detail": "low 793.0 touched before high 837.0",
+ "scored_utc": "2026-12-27T23:35:35.902947+00:00"
+}

@@ -1,0 +1,49 @@
+{
+ "catalysts": [
+  {
+   "id": "strk-v014-vote-dec29",
+   "symbol": "STRK",
+   "event_unix": 1798558500,
+   "name": "STRK v0.14 governance vote close",
+   "expectation": "pass-positive (~91% support pre-close)",
+   "registered": "2026-12-29",
+   "episode_zero": true,
+   "note": "TRIGGER CASE - does not count toward validation sample"
+  },
+  {
+   "id": "fomc-minutes-dec30",
+   "symbol": "BTC",
+   "event_unix": 1798657200,
+   "name": "FOMC minutes release",
+   "expectation": "neutral-unknown",
+   "registered": "2026-12-29"
+  },
+  {
+   "id": "lido-pq-vote-jan11",
+   "symbol": "ETH",
+   "event_unix": 1799856000,
+   "name": "Lido post-quantum key registration vote",
+   "expectation": "pass-positive (PQ adoption supportive)",
+   "registered": "2026-12-30",
+   "note": "mainstream-adjacent PQ recognition trigger; LDO secondary exposure, ETH primary read"
+  },
+  {
+   "id": "strk-unlock-jan15",
+   "symbol": "STRK",
+   "event_unix": 1800064800,
+   "name": "STRK ~127M investor unlock",
+   "expectation": "negative supply overhang",
+   "registered": "2026-12-30",
+   "note": "negative-catalyst control case for H-CATSQZ family \u2014 does negative-expectation + negative funding invert the squeeze?"
+  },
+  {
+   "id": "algo-pq-upgrade-jan",
+   "symbol": "ALGO",
+   "event_unix": 1798656000,
+   "name": "Algorand mainnet PQ upgrade window (early-Jan, fuzzy)",
+   "expectation": "ship-positive",
+   "registered": "2026-12-30",
+   "note": "fuzzy timing \u2014 event_unix placeholder Jan-1; capture window wide; update when dated"
+  }
+ ]
+}

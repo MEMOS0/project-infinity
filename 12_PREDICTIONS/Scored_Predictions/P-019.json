@@ -1,0 +1,22 @@
+{
+ "prediction": {
+  "id": "P-019",
+  "ts": "2026-12-27T09:03:17.274577+00:00",
+  "statement": "SUI trades above 0.598 before it trades below 0.565 within 72h as negative funding plus verified PQ implementation progress resolves upward in a constructive BTC regime.",
+  "confidence": 0.55,
+  "horizon": "72h",
+  "basis": "SETUP-17: ML-DSA-65 mainnet verified, January PQ wallet rollout target, funding ~-0.7bp, asset-specific negative-funding study positive, BTC acceptance; capped by resistance not yet broken and Jan-3 unlock",
+  "entry_ref": {
+   "sym": "SUI",
+   "entry": 0.5756,
+   "up_barrier": 0.598,
+   "down_barrier": 0.565
+  },
+  "status": "miss",
+  "scored_utc": "2026-12-27T23:01:29.999861+00:00",
+  "score_detail": "low 0.565 touched before high 0.598"
+ },
+ "hit": false,
+ "detail": "low 0.565 touched before high 0.598",
+ "scored_utc": "2026-12-27T23:01:29.999861+00:00"
+}

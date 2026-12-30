@@ -1,0 +1,32 @@
+{
+ "neg_prior_down": {
+  "n": 12,
+  "mean": 2.33,
+  "med": -2.72,
+  "win": 0.42
+ },
+ "neg_prior_up": {
+  "n": 8,
+  "mean": -2.88,
+  "med": -2.61,
+  "win": 0.12
+ },
+ "lt1_prior_down": {
+  "n": 2,
+  "mean": 5.23,
+  "med": 5.23,
+  "win": 0.5
+ },
+ "lt1_prior_up": {
+  "n": 1,
+  "mean": 0.99,
+  "med": 0.99,
+  "win": 1.0
+ },
+ "pos_prior_up": {
+  "n": 35,
+  "mean": -0.23,
+  "med": -0.48,
+  "win": 0.49
+ }
+}

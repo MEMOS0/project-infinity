@@ -1,0 +1,10 @@
+{
+ "id": "PT8",
+ "name": "systemic-highvol-capitulation",
+ "cash": 200.0,
+ "positions": [],
+ "started": "2026-12-27T17:23Z",
+ "realized": 0.0,
+ "trades": [],
+ "rules": "shadow forward test of R-017 v0.1: deep negative high-volume 4h capitulation candle, systemic breadth >=8, BTC28 negative; entry within15m after candle close; $20; max5 positions; catastrophic -10% or24h time stop; no profit target"
+}

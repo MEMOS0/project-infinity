@@ -1,0 +1,56 @@
+{
+ "PT1-006": {
+  "sym": "SUI",
+  "entry": 0.5756,
+  "opened_utc": "2026-12-27T09:03:05.358683+00:00",
+  "geoms": {
+   "current": {
+    "stop_pct": -1.84,
+    "target_pct": 3.89,
+    "status": "open"
+   },
+   "tight_small": {
+    "stop_pct": -1.2,
+    "target_pct": 2.0,
+    "status": "stop",
+    "exit_ts": "2026-12-27T13:34:46.789520+00:00",
+    "exit_px": 0.5718,
+    "written": true
+   },
+   "wide_small": {
+    "stop_pct": -4.0,
+    "target_pct": 2.5,
+    "status": "open"
+   }
+  },
+  "seeded": true,
+  "last_px": 0.572
+ },
+ "PT1-007": {
+  "sym": "PEPE",
+  "entry": 3.7983e-06,
+  "opened_utc": "2026-12-27T11:39:28.775272+00:00",
+  "geoms": {
+   "current": {
+    "stop_pct": -2.58,
+    "target_pct": 4.79,
+    "status": "open"
+   },
+   "tight_small": {
+    "stop_pct": -1.5,
+    "target_pct": 2.0,
+    "status": "stop",
+    "exit_ts": "2026-12-27T13:34:47.363147+00:00",
+    "exit_px": 3.777e-06,
+    "written": true
+   },
+   "wide_small": {
+    "stop_pct": -4.0,
+    "target_pct": 3.0,
+    "status": "open"
+   }
+  },
+  "seeded": true,
+  "last_px": 3.7754e-06
+ }
+}

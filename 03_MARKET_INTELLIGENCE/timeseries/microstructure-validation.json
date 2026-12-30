@@ -1,0 +1,129 @@
+{
+ "ts": "2026-12-30T13:10:20.477973+00:00",
+ "overlap_n": 13755,
+ "nonoverlap_n": 302,
+ "overlap": {
+  "fwd_1h_funding_bp_per8h": {
+   "n": 13065,
+   "corr": 0.0135,
+   "p": 0.12336,
+   "mean_excess_pp": 0.0694
+  },
+  "fwd_1h_buy_share_100": {
+   "n": 12812,
+   "corr": -0.0619,
+   "p": 0.0,
+   "mean_excess_pp": 0.0496
+  },
+  "fwd_1h_depth50_multivenue_mean": {
+   "n": 13628,
+   "corr": 0.0001,
+   "p": 0.98714,
+   "mean_excess_pp": 0.0549
+  },
+  "fwd_1h_depth10_multivenue_mean": {
+   "n": 13734,
+   "corr": -0.006,
+   "p": 0.48414,
+   "mean_excess_pp": 0.058
+  },
+  "fwd_1h_rel_btc_1h": {
+   "n": 13755,
+   "corr": 0.0267,
+   "p": 0.00171,
+   "mean_excess_pp": 0.0579
+  },
+  "fwd_4h_funding_bp_per8h": {
+   "n": 13065,
+   "corr": 0.0395,
+   "p": 1e-05,
+   "mean_excess_pp": 0.2837
+  },
+  "fwd_4h_buy_share_100": {
+   "n": 12812,
+   "corr": -0.0269,
+   "p": 0.00231,
+   "mean_excess_pp": 0.177
+  },
+  "fwd_4h_depth50_multivenue_mean": {
+   "n": 13628,
+   "corr": -0.0081,
+   "p": 0.34387,
+   "mean_excess_pp": 0.2033
+  },
+  "fwd_4h_depth10_multivenue_mean": {
+   "n": 13734,
+   "corr": -0.0156,
+   "p": 0.06755,
+   "mean_excess_pp": 0.2072
+  },
+  "fwd_4h_rel_btc_1h": {
+   "n": 13755,
+   "corr": 0.0291,
+   "p": 0.00064,
+   "mean_excess_pp": 0.2074
+  }
+ },
+ "nonoverlap": {
+  "fwd_1h_funding_bp_per8h": {
+   "n": 272,
+   "corr": 0.0436,
+   "p": 0.47443,
+   "mean_excess_pp": 0.1326
+  },
+  "fwd_1h_buy_share_100": {
+   "n": 272,
+   "corr": -0.1245,
+   "p": 0.04026,
+   "mean_excess_pp": 0.0789
+  },
+  "fwd_1h_depth50_multivenue_mean": {
+   "n": 285,
+   "corr": -0.0968,
+   "p": 0.10305,
+   "mean_excess_pp": 0.0998
+  },
+  "fwd_1h_depth10_multivenue_mean": {
+   "n": 285,
+   "corr": -0.0755,
+   "p": 0.20382,
+   "mean_excess_pp": 0.0998
+  },
+  "fwd_1h_rel_btc_1h": {
+   "n": 302,
+   "corr": 0.0217,
+   "p": 0.70786,
+   "mean_excess_pp": 0.1012
+  },
+  "fwd_4h_funding_bp_per8h": {
+   "n": 272,
+   "corr": 0.0508,
+   "p": 0.40373,
+   "mean_excess_pp": 0.4211
+  },
+  "fwd_4h_buy_share_100": {
+   "n": 272,
+   "corr": 0.0478,
+   "p": 0.43188,
+   "mean_excess_pp": 0.3004
+  },
+  "fwd_4h_depth50_multivenue_mean": {
+   "n": 285,
+   "corr": -0.1026,
+   "p": 0.0837,
+   "mean_excess_pp": 0.3402
+  },
+  "fwd_4h_depth10_multivenue_mean": {
+   "n": 285,
+   "corr": -0.1121,
+   "p": 0.05871,
+   "mean_excess_pp": 0.3402
+  },
+  "fwd_4h_rel_btc_1h": {
+   "n": 302,
+   "corr": 0.051,
+   "p": 0.37676,
+   "mean_excess_pp": 0.3424
+  }
+ }
+}

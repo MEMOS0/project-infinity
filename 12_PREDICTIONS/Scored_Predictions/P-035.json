@@ -1,0 +1,10 @@
+{
+ "id": "P-035",
+ "scored_at": "2026-12-29T06:30Z",
+ "hit": true,
+ "detail": "XRP -2.60% over the 12h window vs SOL -0.84%, BTC -0.46% \u2014 clear underperformance of both reference assets. v03 backward breadth signal (XRP sole negative reversal asset) confirmed forward. NOTE confidence was deliberately 0.5 (coin-flip registration) \u2014 hit contributes to measurement-class record but not to calibration confidence.",
+ "class": "relative-performance",
+ "xrp_ret": -2.6,
+ "sol_ret": -0.84,
+ "btc_ret": -0.46
+}

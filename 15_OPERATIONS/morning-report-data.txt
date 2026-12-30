@@ -1,0 +1,225 @@
+# PROJECT INFINITY MORNING REPORT DATA
+generated_utc 2026-12-27T06:39:39.454292+00:00
+initial_capital_usd 200.0
+cash_usd 132.0633
+position_value_usd 66.1456
+total_usd 198.2089
+usdtry 51.6486
+starting_balance_try 10329.72
+current_balance_try 10237.21
+net_pnl_usd -1.7911
+net_pnl_pct -0.896
+estimated_total_costs_usd 0.5429
+estimated_total_costs_try 28.04
+
+## prices
+ALGO 0.10841
+BTC 49353.0
+NEAR 2.243
+STRK 0.0672
+TAO 181.39
+VVV 32.65
+ZEC 810.45
+
+## open positions
+[
+ {
+  "id": "PT1-003",
+  "sym": "VVV",
+  "side": "long",
+  "qty": 0.7654860472247778,
+  "entry": 32.61,
+  "cost_usd": 25.0,
+  "fees_usd": 0.0375,
+  "opened_utc": "2026-12-27T04:31:01.483478+00:00",
+  "invalidation": 31.9,
+  "t1": 34.5,
+  "t2": 38.0,
+  "status": "open",
+  "setup_id": "SETUP-7",
+  "entry_cost_model": "15bp per side: 10bp taker fee + 5bp slippage"
+ },
+ {
+  "id": "PT1-004",
+  "sym": "ZEC",
+  "side": "long",
+  "qty": 0.024684490921002215,
+  "entry": 809.01,
+  "cost_usd": 20.0,
+  "fees_usd": 0.03,
+  "opened_utc": "2026-12-27T05:36:44.399595+00:00",
+  "invalidation": 793.0,
+  "t1": 837.0,
+  "t2": 870.0,
+  "status": "open",
+  "setup_id": "SETUP-9",
+  "entry_cost_model": "15bp per side: 10bp taker fee + 5bp slippage",
+  "entry_microstructure_okx": {
+   "spread_bp": 2.471821237888638,
+   "bid10_usd": 49175.781764,
+   "ask10_usd": 37521.3607589
+  }
+ },
+ {
+  "id": "PT1-005",
+  "sym": "STRK",
+  "side": "long",
+  "qty": 314.6864166404034,
+  "entry": 0.06346,
+  "cost_usd": 20.0,
+  "fees_usd": 0.03,
+  "opened_utc": "2026-12-27T06:03:40.546880+00:00",
+  "invalidation": 0.0618,
+  "t1": 0.0685,
+  "t2": 0.075,
+  "status": "open",
+  "setup_id": "SETUP-10",
+  "entry_cost_model": "15bp per side: 10bp taker fee + 5bp slippage",
+  "entry_microstructure_okx": {
+   "spread_bp": 3.1501023783282607,
+   "bid10_usd": 6245.9477267580005,
+   "ask10_usd": 1846.1928167019998
+  },
+  "trailing_note": "2026-12-27 06:35 UTC: after +2.3% unrealized move, stop trailed from 0.0605 to 0.0618 below breakout-retest zone; t1/t2 unchanged"
+ }
+]
+
+## trades
+[
+ {
+  "sym": "TAO",
+  "action": "close-partial",
+  "qty": 0.26855836471221084,
+  "px": 183.46,
+  "net": 49.19581301371705,
+  "pnl": -0.8040744862829472,
+  "reason": "shelf-rule: 184 broke 01:12 UTC, no reclaim in 30min window (ended 01:42 @183.46) \u2014 pre-committed 50% exit",
+  "ts": "2026-12-27T01:42:07.291797+00:00",
+  "status": "closed",
+  "entry": 185.9,
+  "exit_cost": 0.07390457638515358,
+  "entry_cost_alloc": 0.0748875
+ },
+ {
+  "sym": "TAO",
+  "action": "close-full",
+  "qty": 0.26855836471221084,
+  "px": 181.13,
+  "net": 48.57101063542226,
+  "pnl": -1.4288768645777354,
+  "reason": "invalidation breach confirmed by 1m candle low 180.98 <= 181 (guardian sample missed wick; stop integrity override)",
+  "ts": "2026-12-27T04:05:48.535773+00:00",
+  "status": "closed",
+  "entry": 185.9,
+  "exit_cost": 0.07296596490048302,
+  "entry_cost_alloc": 0.0748875
+ },
+ {
+  "id": "PT1-003",
+  "sym": "VVV",
+  "side": "long",
+  "qty": 0.7654860472247778,
+  "entry": 32.61,
+  "cost_usd": 25.0,
+  "fees_usd": 0.0375,
+  "opened_utc": "2026-12-27T04:31:01.483478+00:00",
+  "invalidation": 31.9,
+  "t1": 34.5,
+  "t2": 38.0,
+  "status": "open",
+  "setup_id": "SETUP-7",
+  "entry_cost_model": "15bp per side: 10bp taker fee + 5bp slippage",
+  "action": "open",
+  "px": 32.61,
+  "reason": "SETUP-7"
+ },
+ {
+  "sym": "NEAR",
+  "action": "close-full",
+  "qty": 22.179031541537096,
+  "entry": 2.251,
+  "px": 2.226,
+  "net": 49.29646842514438,
+  "pnl": -0.7034190748556215,
+  "exit_cost": 0.07405578631719578,
+  "entry_cost_alloc": 0.07488750000000001,
+  "reason": "thesis invalidation: funding edge shown beta-regime dependent; quantum info asymmetry weakened; relative weakness despite positive breadth; see near-thesis-invalidation-close.md",
+  "ts": "2026-12-27T05:28:04.935389+00:00",
+  "status": "closed"
+ },
+ {
+  "id": "PT1-004",
+  "sym": "ZEC",
+  "side": "long",
+  "qty": 0.024684490921002215,
+  "entry": 809.01,
+  "cost_usd": 20.0,
+  "fees_usd": 0.03,
+  "opened_utc": "2026-12-27T05:36:44.399595+00:00",
+  "invalidation": 793.0,
+  "t1": 837.0,
+  "t2": 870.0,
+  "status": "open",
+  "setup_id": "SETUP-9",
+  "entry_cost_model": "15bp per side: 10bp taker fee + 5bp slippage",
+  "entry_microstructure_okx": {
+   "spread_bp": 2.471821237888638,
+   "bid10_usd": 49175.781764,
+   "ask10_usd": 37521.3607589
+  },
+  "action": "open",
+  "px": 809.01,
+  "reason": "SETUP-9"
+ },
+ {
+  "id": "PT1-005",
+  "sym": "STRK",
+  "side": "long",
+  "qty": 314.6864166404034,
+  "entry": 0.06346,
+  "cost_usd": 20.0,
+  "fees_usd": 0.03,
+  "opened_utc": "2026-12-27T06:03:40.546880+00:00",
+  "invalidation": 0.0605,
+  "t1": 0.0685,
+  "t2": 0.075,
+  "status": "open",
+  "setup_id": "SETUP-10",
+  "entry_cost_model": "15bp per side: 10bp taker fee + 5bp slippage",
+  "entry_microstructure_okx": {
+   "spread_bp": 3.1501023783282607,
+   "bid10_usd": 6245.9477267580005,
+   "ask10_usd": 1846.1928167019998
+  },
+  "action": "open",
+  "px": 0.06346,
+  "reason": "SETUP-10"
+ }
+]
+
+## parallel portfolios
+PT2 passive-btc value 200.215 cash 0.0 realized 0.0 positions 1
+PT3 mean-reversion value 200.0 cash 200.0 realized 0.0 positions 0
+PT4 breakout value 196.9659 cash 196.96588337003408 realized -3.0341 positions 0
+PT5 cash value 200.0 cash 200.0 realized 0.0 positions 0
+
+## recent guardian events
+{"ts": "2026-12-27T06:26:30.316706+00:00", "kind": "PROFIT_PROTECT", "msg": "STRK unrealized gain 2.1% >=2%; evaluate partial profit/trailing stop", "data": {"sym": "STRK", "px": 0.06477, "ret": 0.020642924676961716}}
+
+
+## latest research files
+10_DECISIONS/analysis\setup-10-strk-early-pilot.md 2026-12-27T06:39:19.916398+00:00
+02_RESEARCH\funding-persistence-validation.md 2026-12-27T06:38:34.294204+00:00
+02_RESEARCH\trailing-partial-exit-backtest.md 2026-12-27T06:33:06.625768+00:00
+02_RESEARCH\relative-strength-forward-design.md 2026-12-27T06:17:48.073548+00:00
+10_DECISIONS/analysis\sui-latent-pq-laggard.md 2026-12-27T06:14:17.884517+00:00
+02_RESEARCH\relative-strength-momentum-study.md 2026-12-27T06:12:02.616847+00:00
+02_RESEARCH\quantum-basket-relative-performance.md 2026-12-27T06:11:09.373580+00:00
+02_RESEARCH\fomc-minutes-event-study.md 2026-12-27T06:01:34.109418+00:00
+10_DECISIONS/analysis\zec-dec29-vote-audit.md 2026-12-27T05:57:51.009408+00:00
+02_RESEARCH\cross-asset-supply-pressure.md 2026-12-27T05:57:35.170435+00:00
+02_RESEARCH\vvv-supply-burn-net-model.md 2026-12-27T05:57:35.120723+00:00
+02_RESEARCH\zec-shielded-demand-signal.md 2026-12-27T05:52:55.074052+00:00
+02_RESEARCH\vvv-cooldown-freefloat-measurement.md 2026-12-27T05:52:06.817219+00:00
+02_RESEARCH\zcsh-flow-context-update.md 2026-12-27T05:47:34.989807+00:00
+02_RESEARCH\fear-greed-regime-study.md 2026-12-27T05:46:58.102033+00:00

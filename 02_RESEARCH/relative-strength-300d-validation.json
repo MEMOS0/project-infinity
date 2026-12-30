@@ -1,0 +1,1886 @@
+{
+ "rows": [
+  {
+   "t": 1764345600000,
+   "top_excess": 1.7629796910465123,
+   "mid_excess": -1.7439245493109805,
+   "bot_excess": -10.69809333841253,
+   "top_syms": [
+    "SUI",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1764604800000,
+   "top_excess": 3.081941183964576,
+   "mid_excess": -2.3610887127987144,
+   "bot_excess": -5.429639079999616,
+   "top_syms": [
+    "SUI",
+    "ETH"
+   ],
+   "bot_syms": [
+    "STRK",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1764864000000,
+   "top_excess": -0.3043178539771485,
+   "mid_excess": 1.5714771893425294,
+   "bot_excess": 2.752453381042946,
+   "top_syms": [
+    "SUI",
+    "ETH"
+   ],
+   "bot_syms": [
+    "STRK",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1765123200000,
+   "top_excess": 1.7556049434741539,
+   "mid_excess": -2.9787025801134996,
+   "bot_excess": -3.516638308979547,
+   "top_syms": [
+    "ZEC",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "UNI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1765382400000,
+   "top_excess": -5.614682053990878,
+   "mid_excess": -0.020646127550377757,
+   "bot_excess": -4.716275681209019,
+   "top_syms": [
+    "ZEC",
+    "ETH"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1765641600000,
+   "top_excess": -4.429433194898852,
+   "mid_excess": -2.83193306672914,
+   "bot_excess": -2.2631103663409373,
+   "top_syms": [
+    "SUI",
+    "ETH"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1765900800000,
+   "top_excess": 9.287694352861287,
+   "mid_excess": -0.8262294236510722,
+   "bot_excess": 0.4644687096129696,
+   "top_syms": [
+    "UNI",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "STRK",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1766160000000,
+   "top_excess": -5.472042618552376,
+   "mid_excess": -1.8539038402407653,
+   "bot_excess": -3.3311727602652605,
+   "top_syms": [
+    "UNI",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "SUI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1766419200000,
+   "top_excess": 4.485316320756338,
+   "mid_excess": 0.10261389381707545,
+   "bot_excess": 2.4810583822365007,
+   "top_syms": [
+    "UNI",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1766678400000,
+   "top_excess": 1.361144503046896,
+   "mid_excess": 4.249135629554834,
+   "bot_excess": 2.3131926194392194,
+   "top_syms": [
+    "ALGO",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "UNI",
+    "DOGE"
+   ]
+  },
+  {
+   "t": 1766937600000,
+   "top_excess": -2.6773232866672823,
+   "mid_excess": -0.047343253306244226,
+   "bot_excess": 0.7514700379643968,
+   "top_syms": [
+    "ZEC",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "ETH",
+    "DOGE"
+   ]
+  },
+  {
+   "t": 1767196800000,
+   "top_excess": 30.65824341088758,
+   "mid_excess": 8.305602338104137,
+   "bot_excess": 3.6235649974019735,
+   "top_syms": [
+    "PEPE",
+    "ETH"
+   ],
+   "bot_syms": [
+    "UNI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1767456000000,
+   "top_excess": -4.616280409166785,
+   "mid_excess": 1.081040921996098,
+   "bot_excess": -4.086289571908269,
+   "top_syms": [
+    "PEPE",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "UNI",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1767715200000,
+   "top_excess": -4.632430233809698,
+   "mid_excess": -1.388047373091024,
+   "bot_excess": -11.905107739414966,
+   "top_syms": [
+    "SUI",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1767974400000,
+   "top_excess": 0.1260132353692378,
+   "mid_excess": -0.21116505263338148,
+   "bot_excess": -1.369408354948265,
+   "top_syms": [
+    "SUI",
+    "SOL"
+   ],
+   "bot_syms": [
+    "PEPE",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1768233600000,
+   "top_excess": -5.585551306984093,
+   "mid_excess": -5.808589090155633,
+   "bot_excess": -1.3715836561945027,
+   "top_syms": [
+    "NEAR",
+    "SOL"
+   ],
+   "bot_syms": [
+    "PEPE",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1768492800000,
+   "top_excess": -3.482887831956277,
+   "mid_excess": -5.0982768404034635,
+   "bot_excess": -2.7103410966046404,
+   "top_syms": [
+    "ETH",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "UNI",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1768752000000,
+   "top_excess": -2.184677045537992,
+   "mid_excess": 1.2569080359911817,
+   "bot_excess": -0.1627590265594563,
+   "top_syms": [
+    "ETH",
+    "SOL"
+   ],
+   "bot_syms": [
+    "SUI",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1769011200000,
+   "top_excess": -5.054342657851302,
+   "mid_excess": -0.046499933227034385,
+   "bot_excess": -0.9081608500301319,
+   "top_syms": [
+    "STRK",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "SUI",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1769270400000,
+   "top_excess": 1.4230937594665982,
+   "mid_excess": -0.5832925320697253,
+   "bot_excess": -1.8651650228451389,
+   "top_syms": [
+    "ZEC",
+    "UNI"
+   ],
+   "bot_syms": [
+    "PEPE",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1769529600000,
+   "top_excess": -7.559163440281353,
+   "mid_excess": -5.764648162139599,
+   "bot_excess": -7.694221628760101,
+   "top_syms": [
+    "ZEC",
+    "ETH"
+   ],
+   "bot_syms": [
+    "SUI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1769788800000,
+   "top_excess": -3.4725974861908817,
+   "mid_excess": 3.5831283200516983,
+   "bot_excess": 3.77561502796297,
+   "top_syms": [
+    "SOL",
+    "ETH"
+   ],
+   "bot_syms": [
+    "STRK",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1770048000000,
+   "top_excess": 1.3292212938490415,
+   "mid_excess": -1.500350421146738,
+   "bot_excess": -2.5399955503747407,
+   "top_syms": [
+    "DOGE",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "ETH",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1770307200000,
+   "top_excess": -4.943225795556872,
+   "mid_excess": -2.2565064116547204,
+   "bot_excess": -1.4134149768699145,
+   "top_syms": [
+    "ALGO",
+    "STRK"
+   ],
+   "bot_syms": [
+    "SOL",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1770566400000,
+   "top_excess": -0.3762115299221822,
+   "mid_excess": -0.06756301121936614,
+   "bot_excess": -0.7022086280485285,
+   "top_syms": [
+    "ETH",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "STRK",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1770825600000,
+   "top_excess": 23.283186115212906,
+   "mid_excess": 4.421767839397617,
+   "bot_excess": 6.426964685219637,
+   "top_syms": [
+    "ZEC",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "SUI",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1771084800000,
+   "top_excess": -3.1174400169719227,
+   "mid_excess": -0.5247098918566784,
+   "bot_excess": -0.18521294544346922,
+   "top_syms": [
+    "PEPE",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "ETH"
+   ]
+  },
+  {
+   "t": 1771344000000,
+   "top_excess": -7.574983773269856,
+   "mid_excess": -0.7447539169216144,
+   "bot_excess": -3.839116359810568,
+   "top_syms": [
+    "PEPE",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "STRK",
+    "ETH"
+   ]
+  },
+  {
+   "t": 1771603200000,
+   "top_excess": -2.4151203372431755,
+   "mid_excess": -0.9814955912750483,
+   "bot_excess": -1.8235723649665143,
+   "top_syms": [
+    "UNI",
+    "SOL"
+   ],
+   "bot_syms": [
+    "STRK",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1771862400000,
+   "top_excess": 10.086748124030585,
+   "mid_excess": -0.6514495124806712,
+   "bot_excess": -7.451378291154387,
+   "top_syms": [
+    "UNI",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "STRK",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1772121600000,
+   "top_excess": 6.977878865965181,
+   "mid_excess": -0.6595304630303742,
+   "bot_excess": -5.348437720070925,
+   "top_syms": [
+    "UNI",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1772380800000,
+   "top_excess": -4.639776395265627,
+   "mid_excess": -4.2957608924975395,
+   "bot_excess": -3.8401094578475456,
+   "top_syms": [
+    "NEAR",
+    "SOL"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1772640000000,
+   "top_excess": 0.508146928504777,
+   "mid_excess": -2.198050843930914,
+   "bot_excess": -1.2820453702161618,
+   "top_syms": [
+    "NEAR",
+    "SUI"
+   ],
+   "bot_syms": [
+    "STRK",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1772899200000,
+   "top_excess": 0.30073460752014824,
+   "mid_excess": 1.5990205818396053,
+   "bot_excess": 2.4487255315553513,
+   "top_syms": [
+    "ETH",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1773158400000,
+   "top_excess": 0.8349632491710612,
+   "mid_excess": 1.371820969218875,
+   "bot_excess": -0.7976545831976989,
+   "top_syms": [
+    "SUI",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1773417600000,
+   "top_excess": -1.1536341222496027,
+   "mid_excess": 3.0732851975597164,
+   "bot_excess": 10.009679527844995,
+   "top_syms": [
+    "ALGO",
+    "SUI"
+   ],
+   "bot_syms": [
+    "UNI",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1773676800000,
+   "top_excess": -4.741523964691162,
+   "mid_excess": -0.6082090545501737,
+   "bot_excess": -5.64866161505313,
+   "top_syms": [
+    "ZEC",
+    "ETH"
+   ],
+   "bot_syms": [
+    "UNI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1773936000000,
+   "top_excess": -1.695307214327596,
+   "mid_excess": -1.2995192947679848,
+   "bot_excess": -0.46009245251105724,
+   "top_syms": [
+    "ZEC",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "STRK",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1774195200000,
+   "top_excess": -0.7947608773724468,
+   "mid_excess": -1.1183298457529895,
+   "bot_excess": -3.0371113386155724,
+   "top_syms": [
+    "SOL",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1774454400000,
+   "top_excess": -0.3539900553448607,
+   "mid_excess": -0.4449250630530903,
+   "bot_excess": -1.1506382356753777,
+   "top_syms": [
+    "PEPE",
+    "UNI"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1774713600000,
+   "top_excess": 0.8706815188149308,
+   "mid_excess": 7.459759501334762,
+   "bot_excess": 1.7247689925651404,
+   "top_syms": [
+    "DOGE",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1774972800000,
+   "top_excess": 9.100768227139898,
+   "mid_excess": -1.3948464130293567,
+   "bot_excess": -1.0457040128468762,
+   "top_syms": [
+    "ALGO",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "SUI",
+    "SOL"
+   ]
+  },
+  {
+   "t": 1775232000000,
+   "top_excess": 0.28099077557892094,
+   "mid_excess": -2.070062418305918,
+   "bot_excess": -4.106530763461935,
+   "top_syms": [
+    "ALGO",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "SOL",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1775491200000,
+   "top_excess": 20.575349475388837,
+   "mid_excess": -1.2162657921916509,
+   "bot_excess": -0.05911250645359534,
+   "top_syms": [
+    "ZEC",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "STRK",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1775750400000,
+   "top_excess": -4.891655547802043,
+   "mid_excess": -1.161312747315324,
+   "bot_excess": -4.434605935142461,
+   "top_syms": [
+    "ZEC",
+    "SUI"
+   ],
+   "bot_syms": [
+    "UNI",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1776009600000,
+   "top_excess": -3.9053629919516384,
+   "mid_excess": 3.163745165507388,
+   "bot_excess": 5.341455856403109,
+   "top_syms": [
+    "ZEC",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "UNI",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1776268800000,
+   "top_excess": -3.5057149399504937,
+   "mid_excess": -4.044582296593143,
+   "bot_excess": -3.7413785938129385,
+   "top_syms": [
+    "UNI",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "SOL",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1776528000000,
+   "top_excess": 5.9714037016725285,
+   "mid_excess": -1.7328130575886154,
+   "bot_excess": -4.520404095913161,
+   "top_syms": [
+    "STRK",
+    "UNI"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1776787200000,
+   "top_excess": 0.1304119307473428,
+   "mid_excess": 1.570447406869809,
+   "bot_excess": 5.880305286449872,
+   "top_syms": [
+    "STRK",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "SUI",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1777046400000,
+   "top_excess": -3.5248071575541826,
+   "mid_excess": 0.20785435953838416,
+   "bot_excess": -0.045868987235936354,
+   "top_syms": [
+    "ZEC",
+    "STRK"
+   ],
+   "bot_syms": [
+    "ETH",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1777305600000,
+   "top_excess": -0.4526761507493484,
+   "mid_excess": -0.36254009111517105,
+   "bot_excess": -3.5231377017900467,
+   "top_syms": [
+    "ALGO",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1777564800000,
+   "top_excess": -1.5372295243159195,
+   "mid_excess": 0.9404370061342466,
+   "bot_excess": -1.0496410517372934,
+   "top_syms": [
+    "DOGE",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1777824000000,
+   "top_excess": 16.88480252923277,
+   "mid_excess": 4.163662415926809,
+   "bot_excess": 15.460079341048827,
+   "top_syms": [
+    "ZEC",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "STRK",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1778083200000,
+   "top_excess": 1.9866940277816991,
+   "mid_excess": 11.67761536665967,
+   "bot_excess": -0.2460295876654195,
+   "top_syms": [
+    "ZEC",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "ETH",
+    "DOGE"
+   ]
+  },
+  {
+   "t": 1778342400000,
+   "top_excess": -7.11089053600268,
+   "mid_excess": -3.0300104924900704,
+   "bot_excess": 1.1766259916737187,
+   "top_syms": [
+    "ZEC",
+    "STRK"
+   ],
+   "bot_syms": [
+    "ETH",
+    "DOGE"
+   ]
+  },
+  {
+   "t": 1778601600000,
+   "top_excess": -4.3465781833243184,
+   "mid_excess": -3.389387868727297,
+   "bot_excess": -5.9319605583708075,
+   "top_syms": [
+    "SUI",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1778860800000,
+   "top_excess": 3.757468258059238,
+   "mid_excess": 2.367332560726202,
+   "bot_excess": -1.1788410494281418,
+   "top_syms": [
+    "DOGE",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "STRK",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1779120000000,
+   "top_excess": 23.101126424387395,
+   "mid_excess": 2.8994443454172867,
+   "bot_excess": 5.025978500358808,
+   "top_syms": [
+    "ZEC",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "SUI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1779379200000,
+   "top_excess": 13.827777688789833,
+   "mid_excess": -4.369441874513402,
+   "bot_excess": -2.361065088876585,
+   "top_syms": [
+    "NEAR",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "ETH",
+    "DOGE"
+   ]
+  },
+  {
+   "t": 1779638400000,
+   "top_excess": -11.451119434235856,
+   "mid_excess": -1.6750987863843951,
+   "bot_excess": -6.841836673054447,
+   "top_syms": [
+    "NEAR",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "STRK",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1779897600000,
+   "top_excess": 0.014861155824374972,
+   "mid_excess": 3.9145725801398967,
+   "bot_excess": -1.6782662680467297,
+   "top_syms": [
+    "NEAR",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1780156800000,
+   "top_excess": -0.2874702907252331,
+   "mid_excess": 7.1016225974653215,
+   "bot_excess": 20.715529422240525,
+   "top_syms": [
+    "ALGO",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "SUI",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1780416000000,
+   "top_excess": -30.373932034249336,
+   "mid_excess": -6.590107253266716,
+   "bot_excess": -6.3456860403512945,
+   "top_syms": [
+    "NEAR",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "SUI",
+    "SOL"
+   ]
+  },
+  {
+   "t": 1780675200000,
+   "top_excess": 2.6387062271357564,
+   "mid_excess": 2.4752321996981004,
+   "bot_excess": 11.805927870666844,
+   "top_syms": [
+    "STRK",
+    "UNI"
+   ],
+   "bot_syms": [
+    "SOL",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1780934400000,
+   "top_excess": -1.2424704466442393,
+   "mid_excess": -2.328458116881447,
+   "bot_excess": -7.101283849626039,
+   "top_syms": [
+    "DOGE",
+    "SUI"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1781193600000,
+   "top_excess": 1.9838655159531315,
+   "mid_excess": 6.157672903342289,
+   "bot_excess": 13.861356599852101,
+   "top_syms": [
+    "SOL",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1781452800000,
+   "top_excess": -7.060616889571774,
+   "mid_excess": 2.503364105592029,
+   "bot_excess": -2.8917148583890206,
+   "top_syms": [
+    "ZEC",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "STRK",
+    "DOGE"
+   ]
+  },
+  {
+   "t": 1781712000000,
+   "top_excess": -4.307141513345875,
+   "mid_excess": 0.20599768214757752,
+   "bot_excess": -1.8298049776580005,
+   "top_syms": [
+    "UNI",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "DOGE",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1781971200000,
+   "top_excess": -3.3829085579770055,
+   "mid_excess": -3.0539990027389603,
+   "bot_excess": -1.7215501475143675,
+   "top_syms": [
+    "UNI",
+    "SOL"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1782230400000,
+   "top_excess": 2.768497837290779,
+   "mid_excess": 0.41847766398175335,
+   "bot_excess": -2.9489241150996106,
+   "top_syms": [
+    "SOL",
+    "ETH"
+   ],
+   "bot_syms": [
+    "PEPE",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1782489600000,
+   "top_excess": 2.8513849191254383,
+   "mid_excess": -1.1081902081911847,
+   "bot_excess": 1.8609762305702269,
+   "top_syms": [
+    "SOL",
+    "SUI"
+   ],
+   "bot_syms": [
+    "STRK",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1782748800000,
+   "top_excess": 3.954396645366299,
+   "mid_excess": 5.1758937009083565,
+   "bot_excess": 4.414054768730291,
+   "top_syms": [
+    "SOL",
+    "SUI"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1783008000000,
+   "top_excess": -3.285132646807881,
+   "mid_excess": -0.84883376336151,
+   "bot_excess": -2.6660930511036627,
+   "top_syms": [
+    "ZEC",
+    "SOL"
+   ],
+   "bot_syms": [
+    "DOGE",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1783267200000,
+   "top_excess": 0.853310104760252,
+   "mid_excess": -2.3057988398391482,
+   "bot_excess": -3.073586773648773,
+   "top_syms": [
+    "PEPE",
+    "UNI"
+   ],
+   "bot_syms": [
+    "SUI",
+    "DOGE"
+   ]
+  },
+  {
+   "t": 1783526400000,
+   "top_excess": 9.949985127260119,
+   "mid_excess": -0.5498668108477989,
+   "bot_excess": 0.5800647245981505,
+   "top_syms": [
+    "UNI",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "SUI",
+    "DOGE"
+   ]
+  },
+  {
+   "t": 1783785600000,
+   "top_excess": 2.302522114929351,
+   "mid_excess": -0.22942702530382264,
+   "bot_excess": 3.128551001966418,
+   "top_syms": [
+    "UNI",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "SOL",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1784044800000,
+   "top_excess": -3.453803845275888,
+   "mid_excess": -2.0016396797824543,
+   "bot_excess": -3.052682083889441,
+   "top_syms": [
+    "ZEC",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1784304000000,
+   "top_excess": -2.967501917598192,
+   "mid_excess": -0.15757629330046896,
+   "bot_excess": 1.1145916771057136,
+   "top_syms": [
+    "ZEC",
+    "ETH"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1784563200000,
+   "top_excess": -0.6245749787126389,
+   "mid_excess": 0.8946319731473102,
+   "bot_excess": -3.827991108453988,
+   "top_syms": [
+    "PEPE",
+    "STRK"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1784822400000,
+   "top_excess": -1.937546171938409,
+   "mid_excess": 2.5909073860973275,
+   "bot_excess": -3.249013793620359,
+   "top_syms": [
+    "UNI",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1785081600000,
+   "top_excess": -11.817007006776954,
+   "mid_excess": 0.6117861956564293,
+   "bot_excess": -3.2495431928376837,
+   "top_syms": [
+    "PEPE",
+    "STRK"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1785340800000,
+   "top_excess": -0.3739038899679805,
+   "mid_excess": 3.775330711819288,
+   "bot_excess": 2.006399361271888,
+   "top_syms": [
+    "UNI",
+    "ETH"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1785600000000,
+   "top_excess": -1.1773731698289658,
+   "mid_excess": -0.7442348289359615,
+   "bot_excess": 0.5065713784951908,
+   "top_syms": [
+    "UNI",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "ETH",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1785859200000,
+   "top_excess": -3.554204499133723,
+   "mid_excess": 0.11342127003028946,
+   "bot_excess": -1.8239242566393365,
+   "top_syms": [
+    "ALGO",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "STRK",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1786118400000,
+   "top_excess": -2.0582081569947177,
+   "mid_excess": -2.2203931579726146,
+   "bot_excess": -4.064136699696002,
+   "top_syms": [
+    "SOL",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1786377600000,
+   "top_excess": 0.9689155405361027,
+   "mid_excess": 1.2958741851118303,
+   "bot_excess": -5.959689502441506,
+   "top_syms": [
+    "DOGE",
+    "SOL"
+   ],
+   "bot_syms": [
+    "UNI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1786636800000,
+   "top_excess": -1.2020368116837044,
+   "mid_excess": -0.8236741684238915,
+   "bot_excess": 0.3498037862163961,
+   "top_syms": [
+    "DOGE",
+    "SOL"
+   ],
+   "bot_syms": [
+    "STRK",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1786896000000,
+   "top_excess": 3.4795246377690603,
+   "mid_excess": -1.8912364953500909,
+   "bot_excess": 4.785834307906423,
+   "top_syms": [
+    "ZEC",
+    "ETH"
+   ],
+   "bot_syms": [
+    "UNI",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1787155200000,
+   "top_excess": 9.880728071805844,
+   "mid_excess": 11.4772991695264,
+   "bot_excess": 5.286744506885899,
+   "top_syms": [
+    "ETH",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "SUI",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1787414400000,
+   "top_excess": -9.971084620680582,
+   "mid_excess": -7.097996566164552,
+   "bot_excess": -6.982305642870568,
+   "top_syms": [
+    "ZEC",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1787673600000,
+   "top_excess": 7.562287456651262,
+   "mid_excess": 1.5527319743678234,
+   "bot_excess": 0.5344891292866472,
+   "top_syms": [
+    "ZEC",
+    "UNI"
+   ],
+   "bot_syms": [
+    "SUI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1787932800000,
+   "top_excess": 12.263198781042773,
+   "mid_excess": 1.4740217289957502,
+   "bot_excess": 2.6838864198501122,
+   "top_syms": [
+    "SOL",
+    "UNI"
+   ],
+   "bot_syms": [
+    "STRK",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1788192000000,
+   "top_excess": 10.751974360546301,
+   "mid_excess": -2.6264663843653056,
+   "bot_excess": -0.6824287361145376,
+   "top_syms": [
+    "UNI",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "SUI",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1788451200000,
+   "top_excess": 12.791369046033275,
+   "mid_excess": 9.956338876640196,
+   "bot_excess": 2.2745349770838974,
+   "top_syms": [
+    "UNI",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "PEPE",
+    "SOL"
+   ]
+  },
+  {
+   "t": 1788710400000,
+   "top_excess": 6.8413240196767315,
+   "mid_excess": -3.7643465251233614,
+   "bot_excess": -0.2951422575015572,
+   "top_syms": [
+    "ZEC",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "SOL",
+    "ETH"
+   ]
+  },
+  {
+   "t": 1788969600000,
+   "top_excess": -7.0499463975465915,
+   "mid_excess": 0.008676043657485089,
+   "bot_excess": -0.296039193379144,
+   "top_syms": [
+    "ZEC",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "SUI",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1789228800000,
+   "top_excess": -1.8064104017853855,
+   "mid_excess": 1.54855444977333,
+   "bot_excess": -0.49058714218078725,
+   "top_syms": [
+    "ETH",
+    "SOL"
+   ],
+   "bot_syms": [
+    "UNI",
+    "SUI"
+   ]
+  },
+  {
+   "t": 1789488000000,
+   "top_excess": 24.88423301681979,
+   "mid_excess": 12.011908829893628,
+   "bot_excess": 37.763192677352286,
+   "top_syms": [
+    "ZEC",
+    "UNI"
+   ],
+   "bot_syms": [
+    "SUI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1789747200000,
+   "top_excess": 1.685656069311353,
+   "mid_excess": 5.5484685391491615,
+   "bot_excess": 0.9608296413721851,
+   "top_syms": [
+    "STRK",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "ETH"
+   ]
+  },
+  {
+   "t": 1790006400000,
+   "top_excess": 9.236715741912942,
+   "mid_excess": 4.653658113205975,
+   "bot_excess": 2.0593140677803436,
+   "top_syms": [
+    "NEAR",
+    "STRK"
+   ],
+   "bot_syms": [
+    "ETH",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1790265600000,
+   "top_excess": 0.8151348441743478,
+   "mid_excess": -2.836239172582775,
+   "bot_excess": 8.319334057679196,
+   "top_syms": [
+    "NEAR",
+    "SUI"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1790524800000,
+   "top_excess": -4.553173191485882,
+   "mid_excess": -1.7928604992376491,
+   "bot_excess": 3.431518029616032,
+   "top_syms": [
+    "ALGO",
+    "SUI"
+   ],
+   "bot_syms": [
+    "UNI",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1790784000000,
+   "top_excess": 1.4141494671186141,
+   "mid_excess": 6.4750044811787975,
+   "bot_excess": -3.668467711997747,
+   "top_syms": [
+    "NEAR",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "UNI",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1791043200000,
+   "top_excess": -9.983899280716052,
+   "mid_excess": -5.488214633080686,
+   "bot_excess": 4.4835381510893395,
+   "top_syms": [
+    "STRK",
+    "SUI"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1791302400000,
+   "top_excess": 48.612882601287026,
+   "mid_excess": -2.56727226829242,
+   "bot_excess": -0.06233598556077413,
+   "top_syms": [
+    "STRK",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1791561600000,
+   "top_excess": -7.888277301578911,
+   "mid_excess": -2.012207428776856,
+   "bot_excess": -1.9610410375357101,
+   "top_syms": [
+    "STRK",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "DOGE",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1791820800000,
+   "top_excess": -7.413811965812756,
+   "mid_excess": 0.4456727264354736,
+   "bot_excess": 0.07255371808871391,
+   "top_syms": [
+    "STRK",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "SOL"
+   ]
+  },
+  {
+   "t": 1792080000000,
+   "top_excess": 0.20493525398594947,
+   "mid_excess": -3.362149482253418,
+   "bot_excess": -13.867357075911045,
+   "top_syms": [
+    "ETH",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1792339200000,
+   "top_excess": 2.69867337070383,
+   "mid_excess": 2.0004828128603895,
+   "bot_excess": -2.040628648598103,
+   "top_syms": [
+    "PEPE",
+    "UNI"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1792598400000,
+   "top_excess": -0.34808918030677094,
+   "mid_excess": -2.8939932180131818,
+   "bot_excess": -8.087436776314995,
+   "top_syms": [
+    "PEPE",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1792857600000,
+   "top_excess": 8.097070527451667,
+   "mid_excess": 0.8745639629746931,
+   "bot_excess": 1.7826252504089424,
+   "top_syms": [
+    "ZEC",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "SUI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1793116800000,
+   "top_excess": 5.174946368277189,
+   "mid_excess": -0.24405619508365817,
+   "bot_excess": 1.1814671819875997,
+   "top_syms": [
+    "ZEC",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "SUI",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1793376000000,
+   "top_excess": -3.9679230419241263,
+   "mid_excess": -1.969753970628128,
+   "bot_excess": -2.6637346800776953,
+   "top_syms": [
+    "PEPE",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "SOL",
+    "ALGO"
+   ]
+  },
+  {
+   "t": 1793635200000,
+   "top_excess": -1.829195747075108,
+   "mid_excess": 0.7373759186590241,
+   "bot_excess": 7.199496332061933,
+   "top_syms": [
+    "UNI",
+    "ETH"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1793894400000,
+   "top_excess": -1.7403013772287146,
+   "mid_excess": -1.283001467256356,
+   "bot_excess": -2.557199202445698,
+   "top_syms": [
+    "ZEC",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "STRK",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1794153600000,
+   "top_excess": -8.731297433605627,
+   "mid_excess": -6.187391246813036,
+   "bot_excess": -1.9120696917432172,
+   "top_syms": [
+    "PEPE",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ETH"
+   ]
+  },
+  {
+   "t": 1794412800000,
+   "top_excess": 1.0997705068769683,
+   "mid_excess": 0.14284667208082347,
+   "bot_excess": -1.0890015800985964,
+   "top_syms": [
+    "SUI",
+    "NEAR"
+   ],
+   "bot_syms": [
+    "UNI",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1794672000000,
+   "top_excess": -2.039641878390713,
+   "mid_excess": 3.6259706648067267,
+   "bot_excess": -0.407466198529288,
+   "top_syms": [
+    "STRK",
+    "ETH"
+   ],
+   "bot_syms": [
+    "UNI",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1794931200000,
+   "top_excess": -4.529505964274056,
+   "mid_excess": -1.9853368369775355,
+   "bot_excess": -0.8574129423436387,
+   "top_syms": [
+    "ZEC",
+    "SOL"
+   ],
+   "bot_syms": [
+    "STRK",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1795190400000,
+   "top_excess": 1.6463939638810876,
+   "mid_excess": -2.261368893589964,
+   "bot_excess": -1.3682138849038183,
+   "top_syms": [
+    "SOL",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "SUI",
+    "PEPE"
+   ]
+  },
+  {
+   "t": 1795449600000,
+   "top_excess": 1.5251887347821014,
+   "mid_excess": 3.3868280621941302,
+   "bot_excess": 4.567978948577067,
+   "top_syms": [
+    "ALGO",
+    "UNI"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1795708800000,
+   "top_excess": -0.5422923274325862,
+   "mid_excess": -1.5504120269025998,
+   "bot_excess": 2.6123556735579867,
+   "top_syms": [
+    "ALGO",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "ETH",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1795968000000,
+   "top_excess": 14.313797435032676,
+   "mid_excess": 16.474485150122312,
+   "bot_excess": 23.013961574462634,
+   "top_syms": [
+    "ZEC",
+    "DOGE"
+   ],
+   "bot_syms": [
+    "ETH",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1796227200000,
+   "top_excess": 67.334599711193,
+   "mid_excess": 6.202996725457419,
+   "bot_excess": 4.979053522376532,
+   "top_syms": [
+    "ALGO",
+    "STRK"
+   ],
+   "bot_syms": [
+    "ETH",
+    "SOL"
+   ]
+  },
+  {
+   "t": 1796486400000,
+   "top_excess": -38.489201980077674,
+   "mid_excess": -7.790745806940553,
+   "bot_excess": -8.57505605475734,
+   "top_syms": [
+    "STRK",
+    "ALGO"
+   ],
+   "bot_syms": [
+    "DOGE",
+    "UNI"
+   ]
+  },
+  {
+   "t": 1796745600000,
+   "top_excess": -4.974545209309806,
+   "mid_excess": 0.7548463141338129,
+   "bot_excess": -4.3714206364062935,
+   "top_syms": [
+    "STRK",
+    "PEPE"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1797004800000,
+   "top_excess": -0.8976143938050463,
+   "mid_excess": -0.6929444570616354,
+   "bot_excess": 14.419330063737057,
+   "top_syms": [
+    "ETH",
+    "SUI"
+   ],
+   "bot_syms": [
+    "ALGO",
+    "STRK"
+   ]
+  },
+  {
+   "t": 1797264000000,
+   "top_excess": 0.6107137954476372,
+   "mid_excess": 6.014002143878076,
+   "bot_excess": 3.66616301157271,
+   "top_syms": [
+    "ALGO",
+    "STRK"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1797523200000,
+   "top_excess": 5.809243008719433,
+   "mid_excess": 1.6840733082247408,
+   "bot_excess": -3.677750924733864,
+   "top_syms": [
+    "ALGO",
+    "STRK"
+   ],
+   "bot_syms": [
+    "NEAR",
+    "ZEC"
+   ]
+  },
+  {
+   "t": 1797782400000,
+   "top_excess": 8.667690085555314,
+   "mid_excess": -2.7357803706964825,
+   "bot_excess": 2.899463666395519,
+   "top_syms": [
+    "STRK",
+    "UNI"
+   ],
+   "bot_syms": [
+    "ZEC",
+    "NEAR"
+   ]
+  },
+  {
+   "t": 1798041600000,
+   "top_excess": -1.1485230683418446,
+   "mid_excess": -2.6805729947361225,
+   "bot_excess": -4.382681672104777,
+   "top_syms": [
+    "STRK",
+    "ZEC"
+   ],
+   "bot_syms": [
+    "PEPE",
+    "NEAR"
+   ]
+  }
+ ],
+ "stats": {
+  "top": {
+   "n": 131,
+   "mean": 1.258,
+   "med": -0.354,
+   "win": 0.473
+  },
+  "mid": {
+   "n": 131,
+   "mean": 0.285,
+   "med": -0.445,
+   "win": 0.427
+  },
+  "bot": {
+   "n": 131,
+   "mean": 0.02,
+   "med": -1.046,
+   "win": 0.374
+  }
+ },
+ "split": {
+  "first": {
+   "n": 65,
+   "mean": 0.567,
+   "med": -0.376,
+   "win": 0.446
+  },
+  "second": {
+   "n": 66,
+   "mean": 1.938,
+   "med": -0.072,
+   "win": 0.5
+  }
+ },
+ "ttests": {
+  "top_vs_zero": {
+   "t": 1.304008880496807,
+   "p": 0.19453479645350644
+  },
+  "top_vs_mid": {
+   "t": 1.1117609981470318,
+   "p": 0.26829274637153566
+  },
+  "top_vs_bot": {
+   "t": 1.3459578746053593,
+   "p": 0.1806586258562167
+  }
+ }
+}

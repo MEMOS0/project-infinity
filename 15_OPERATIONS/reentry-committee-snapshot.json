@@ -1,0 +1,77 @@
+{
+ "utc": "2026-12-27T14:47:29.694987",
+ "rows": [
+  {
+   "sym": "BTC",
+   "px": 49936.8,
+   "fundbp8": -0.23,
+   "oi": "1748611599.37326702872192",
+   "spreadbp": 0.02,
+   "depthratio": 1.19
+  },
+  {
+   "sym": "ETH",
+   "px": 1597.61,
+   "fundbp8": 0.05,
+   "oi": "1148272841.51604248190894",
+   "spreadbp": 0.06,
+   "depthratio": 0.94
+  },
+  {
+   "sym": "SUI",
+   "px": 0.5757,
+   "fundbp8": -0.23,
+   "oi": "17024430.6298",
+   "spreadbp": 3.47,
+   "depthratio": 1.52
+  },
+  {
+   "sym": "PEPE",
+   "px": 3.8019e-06,
+   "fundbp8": -3.97,
+   "oi": "28249414.00180000265951",
+   "spreadbp": 0.53,
+   "depthratio": 0.3
+  },
+  {
+   "sym": "VVV",
+   "px": 32.24,
+   "fundbp8": 0.06,
+   "oi": "11067600.5972",
+   "spreadbp": 6.21,
+   "depthratio": 1.21
+  },
+  {
+   "sym": "TAO",
+   "px": 185.0,
+   "fundbp8": 0.7,
+   "oi": "13337727.9744",
+   "spreadbp": 2.7,
+   "depthratio": 3.73
+  },
+  {
+   "sym": "STRK",
+   "px": 0.06162,
+   "fundbp8": -1.94,
+   "oi": "17845684.89013",
+   "spreadbp": 4.87,
+   "depthratio": 0.84
+  },
+  {
+   "sym": "NEAR",
+   "px": 2.201,
+   "fundbp8": -2.25,
+   "oi": "28795128.99999998944",
+   "spreadbp": 9.08,
+   "depthratio": 0.6
+  },
+  {
+   "sym": "ALGO",
+   "px": 0.10601,
+   "fundbp8": 1.0,
+   "oi": "6140384.8323",
+   "spreadbp": 6.6,
+   "depthratio": 0.37
+  }
+ ]
+}
