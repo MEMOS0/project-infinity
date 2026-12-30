@@ -1,5 +1,5 @@
 # Learning Metrics Dashboard
-2026-12-30T13:09:36.101819+00:00
+2026-12-30T13:24:36.114139+00:00
 
 ## Prediction quality
 - Brier score: 0.2499 (usable but still small), scored n=17, open=13
@@ -8,7 +8,7 @@
 - Confidence calibration buckets: [{"confidence_bucket": 0.5, "n": 6, "empirical_hit_rate": 0.3333, "calibration_gap": -0.1667}, {"confidence_bucket": 0.6, "n": 11, "empirical_hit_rate": 0.5455, "calibration_gap": -0.0545}]
 
 ## Portfolio quality
-- Alpha vs BTC: -0.6181097867636822 USD (-0.309% of initial)
+- Alpha vs BTC: -0.18159863057704229 USD (-0.091% of initial)
 - Alpha vs CASH (honesty benchmark): -3.0956 USD — negative means doing-nothing beats the system
 - PT1 max drawdown since start: -1.548%
 
@@ -23,7 +23,7 @@
 - MFE optimization: insufficient closed high-quality samples; need at least 10 before stop/target grid claims
 
 ## Counterfactual quality
-- Approx counterfactual PnL if held: -1.8088 USD (positive means exits were costly so far; negative means exits protected capital)
+- Approx counterfactual PnL if held: -2.9 USD (positive means exits were costly so far; negative means exits protected capital)
 
 ## Rule versioning / out-of-sample
 - Rules total=25, active=7, deprecated=1, evidence-tagged=6

@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-30T13:14:10.393733+00:00",
+ "ts": "2026-12-30T13:24:38.518782+00:00",
  "missing": [
   "dec29_catalyst_capture.py"
  ],
@@ -9,8 +9,7 @@
  "stale_restarted": [
   "regime_detector.py",
   "mfe_shadow.py",
-  "funding_freshness_shadow.py",
-  "intents_spike_shadow.py"
+  "funding_freshness_shadow.py"
  ],
  "script_count": 101
 }
