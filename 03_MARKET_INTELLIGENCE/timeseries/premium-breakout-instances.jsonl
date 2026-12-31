@@ -12,3 +12,13 @@
 {"event": "mark_m20", "instance_ts": "2026-12-31 00:26:19", "premium_sign": "negative", "fwd_pct": -0.004}
 {"event": "breakout_detected", "ts": "2026-12-31 01:00:31", "ts_epoch": 1798678830.33617, "breakout_px": 51458.5, "prior_high": 51187.5, "premium_bp": -46.787295678377696, "premium_sign": "negative", "marks": {}}
 {"event": "breakout_detected", "ts": "2026-12-31 01:00:51", "ts_epoch": 1798678851.1411932, "breakout_px": 51619.3, "prior_high": 51458.5, "premium_bp": -9.871867115140986, "premium_sign": "negative", "marks": {}}
+{"event": "mark_m20", "instance_ts": "2026-12-31 01:00:31", "premium_sign": "negative", "fwd_pct": 0.211}
+{"event": "mark_m20", "instance_ts": "2026-12-31 01:00:51", "premium_sign": "negative", "fwd_pct": -0.134}
+{"event": "mark_h1", "instance_ts": "2026-12-31 00:22:35", "premium_sign": "negative", "fwd_pct": 1.969}
+{"event": "mark_h1", "instance_ts": "2026-12-31 00:26:19", "premium_sign": "negative", "fwd_pct": 1.286}
+{"event": "mark_h1", "instance_ts": "2026-12-31 01:00:31", "premium_sign": "negative", "fwd_pct": -1.197}
+{"event": "mark_h1", "instance_ts": "2026-12-31 01:00:51", "premium_sign": "negative", "fwd_pct": -1.5}
+{"event": "mark_h2", "instance_ts": "2026-12-31 00:22:35", "premium_sign": "negative", "fwd_pct": 0.829}
+{"event": "mark_h2", "instance_ts": "2026-12-31 00:26:19", "premium_sign": "negative", "fwd_pct": 0.193}
+{"event": "mark_h2", "instance_ts": "2026-12-31 01:00:31", "premium_sign": "negative", "fwd_pct": -0.946}
+{"event": "mark_h2", "instance_ts": "2026-12-31 01:00:51", "premium_sign": "negative", "fwd_pct": -1.31}

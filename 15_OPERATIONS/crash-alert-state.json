@@ -81,7 +81,7 @@
  "BANANA": false,
  "BASED": false,
  "PAXG": false,
- "CETUS": false,
+ "CETUS": true,
  "AVNT": false,
  "AVAX": false,
  "ZAMA": false,
@@ -93,5 +93,6 @@
  "MAGIC": false,
  "ENJ": false,
  "ETHFI": false,
- "ETC": false
+ "ETC": false,
+ "ICP": false
 }

@@ -70,3 +70,42 @@ Process wins today: B11 dual-writer duplication fixed at producer; sentiment hea
 4. **FOMC minutes: positioning front-ran the event.** Hawkish-tilted language but flat reaction — de-risking happened before the print, no one left to move. Pre-event flow WAS the information. P-031 vol expansion on track MISS (only -0.25% vs 1.133% threshold at halfway).
 5. **instinct tally update:** Entry-4 final 2H/2M — mechanics-informed instincts hit, macro-narrative instincts miss. instinct-6 (BTC below 48,550 post-FOMC) currently tracking HIT — BTC 48,280. instinct-5 (STRK -8% retrace) open — max retrace -6.59% so far, deadline tomorrow 14:00.
 6. **Temptation counterfactual verdict logged honestly:** chase would have won +8pp — discipline cost upside this time, but PT6 passive sleeve captured the rotation anyway (+14%). Frame refined: theme-rotation urges may be information; intraday-extension urges remain fade signals.
+
+## Dec-30/31 overnight addendum — FOMC night and the matrix confirmation wave
+
+### The mechanism of the night: positioning front-runs events
+Hawkish FOMC minutes produced zero volatility (P-031 official MISS, move -0.17% vs 1.13% threshold)
+because the de-risking wave happened BEFORE the print. Post-event: unlevered spot-driven relief rip
++3.7% that broke 50k with acceptance anatomy identical to the 48k break (first-touch rejection,
+absorption grind, acceptance). Funding stayed flat through the entire rally — no complacency built.
+Lesson: the event is not the trade; the positioning state around the event is.
+
+### Asset-regime violence matrix — strongest forward-validated structure in the project
+Tonight added 5 independent confirmation prints with zero exceptions:
+- STRK 16:00 print: h4 +1.97/+2.53xs, h8 +7.52% — full reversion
+- STRK 21:00 print (-4.41% into a market rip): h1 +4.52%, h4 +7.2% — instant reversion despite clustering
+- ALGO 19:00/21:00 prints: reverting positive at all measured horizons
+- TAO cascade prints: continued down (weak-asset violence = distribution)
+Matrix with all data: strong-asset violence mean xs positive at every horizon (h2 8/9 positive),
+weak-asset violence negative at every horizon and worsening through h8/h12 (-4.31/-4.19).
+
+### Refinements discovered
+1. B-002 clustering override applies ONLY to high-volume cascades (TAO type). Volumeless consecutive
+   prints (STRK vz 0.07) are thin-book noise regardless of count.
+2. Volume-inversion hypothesis dead — high-volume violence in STRONG assets reverts too.
+3. PT14/15 design indicted: entry filter selects exactly the population violence continues down in.
+   H-STRONGVIOLENCE (inverse: buy violence in strong assets, hold 8-12h) parked for Jan-5 quota.
+4. Discriminators mark battle zones not automatic outcomes: TAO 160 broke but shorts ADDED
+   (funding -12.8bp, OI rising) and distribution absorbed the squeeze. Positioning extreme
+   necessary but not sufficient.
+
+### Honest counterfactuals (user mandate: track losers and winners after exit)
+- TAO mechanical 12h time-stop exit at 152.87: price +4.41% above exit within 6h. The ENTRY was
+  the error (cascade clustering), but the tape-blind time-stop added cost. Improvement candidate.
+- LL4 100x liquidation: correct direction, dead in 33min to ordinary noise. Leverage transforms
+  direction-trading into path-noise-trading.
+
+### Prediction scoreboard tonight
+- P-031 MISS (FOMC vol explosion) — mechanism understood, logged
+- P-020/P-030 MISS (STRK sell-the-news) — negative funding squeezed, family now 0/2
+- instinct-6 near-certain MISS at 07:00 (price 2,000pts above line)
