@@ -136,3 +136,21 @@ weak-asset violence negative at every horizon and worsening through h8/h12 (-4.3
 **Lab honesty infrastructure:** ex-artifact equity now standard. Process-vs-outcome independence documented (chase-defect trade won maximum, does not vindicate defect).
 
 **Open for Jan-5 hypothesis window:** (1) moderate-r24 rescue-long entry rule, (2) asymmetric momentum (short-side disable in positive breadth), (3) LL2 horizon recalibration to h4-h8, (4) lab universe expansion ATOM, (5) inverted-U exhaustion overlay — ALL require the forward samples now accumulating.
+
+## Dec-31 evening addendum — the cascade stress-test day
+
+**What today tested that no other day could:** the first full beta-cascade since measurement infrastructure matured. BTC -3.5% in 4h, 12 simultaneous violence prints, everything measured forward.
+
+**Established (with forward data):**
+1. Print-reversion edge is REGIME-CONDITIONAL: rotation-churn yes (h4 +0.89/h12 +4.21), beta-cascade no at h4 (mean ~0, n=12 cross-sectional)
+2. Within cascade: extreme extension penalized (STRK r24+10.5 worst -2.93) vs moderate strong (ZEC r24+7.7 best +1.62) — inverted-U replicates cross-sectionally
+3. Rescue edge also fails in cascade (NEAR moderate-r24 rescue h4 -2.56)
+4. Momentum shorts are regime-dependent too: toxic in up-rotation, profitable in cascade — everything needs a regime gate
+5. Late-cascade prints (16:00, near exhaustion) revert on schedule (h2 +0.66/+1.15) while mid-cascade prints (14:00) fail — timing within cascade matters, volume-decay-after-peak is the candidate tell
+6. Stop-then-reenter-on-fresh-print emerged accidentally as coherent structure — beats hold-through in cascades
+7. Volume-decay backward test: reduces losses but doesn't flip sign — risk-management input not entry signal
+
+**The Jan-5 architecture is now measurement-derived, not speculative:**
+regime gate (breadth/BTC-beta state) → edge selection (momentum in cascades, reversion in churn) → entry timing (post volume-decay) → structure (stop + fresh-print re-entry)
+
+**Lab honesty tally EOD-ish:** ex-artifact ~$9,920. LL1 momentum adapting, LL5 paying tuition in cascades, LL3 carry collecting funding, LL2 waiting for setups. Nothing proven, everything measured.
