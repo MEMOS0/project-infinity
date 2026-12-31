@@ -79,9 +79,9 @@
  "MEME": false,
  "FOGO": false,
  "BANANA": false,
- "BASED": true,
+ "BASED": false,
  "PAXG": false,
- "CETUS": true,
+ "CETUS": false,
  "AVNT": false,
  "AVAX": false,
  "ZAMA": false,
@@ -91,5 +91,7 @@
  "VIRTUAL": false,
  "YB": false,
  "MAGIC": false,
- "ENJ": false
+ "ENJ": false,
+ "ETHFI": false,
+ "ETC": false
 }
