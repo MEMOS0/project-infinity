@@ -117,3 +117,22 @@ weak-asset violence negative at every horizon and worsening through h8/h12 (-4.3
 - Funding settlement v2 verified live: TAO 08:00 realized -2.28bp applied exactly. Carry edge decays as funding normalizes — carry trades have self-limiting alpha.
 - Accounting bugs found in self-audit (slippage/funding double-count at close) — conservative direction mostly, fixed with T9 cash-conservation regression.
 - Negative result: r24-slope does NOT discriminate reversion success (n=12). Sample concentration warning: 3 assets = 56% of outcome sample — matrix is regime-conditional until cross-regime replication.
+
+## Dec-31 afternoon addendum — rescue-pool discovery cycle
+
+**The discovery arc in one day (a full honest science loop):**
+1. Backward scan found rescue-pool (intrahour violence rescued before print completion, strong assets): n=7, 7/7 positive, mean +4.85 fwd4h — apparent breakthrough
+2. Forward pipeline instrumented immediately (rescue_events_logger + rescue_outcomes)
+3. First forward outcomes CONTRADICTED uniform edge: extreme-r24 rescues negative, moderate positive
+4. Wider backward test: moderate-r24 n=10 9/10 positive but extreme backward sample empty — conditional story unresolved
+5. Current honest state: moderate-extension rescue is the only version with consistent (backward-only) support; forward accumulation decides
+
+**Selection-effect quantified:** only 14-58% of intrahour violence completes as prints. Completed prints are adversely selected (rescues failed) yet strong-side still reverts — robustness evidence for print edge.
+
+**Directional asymmetry established as most replicated structure:** down-violence-in-strength reverts (h4 +0.89, h8 +1.71, h12 +4.21, n=8 monotone); up-violence is pure noise (n=15, means ≈ 0 all horizons). Unified fade-frame dead.
+
+**LL1 mechanistic unification:** momentum shorts 5/5 losing because they fight rescue-flows — the same buying that powers the rescue edge. Asymmetric regime + symmetric signal = bleed.
+
+**Lab honesty infrastructure:** ex-artifact equity now standard. Process-vs-outcome independence documented (chase-defect trade won maximum, does not vindicate defect).
+
+**Open for Jan-5 hypothesis window:** (1) moderate-r24 rescue-long entry rule, (2) asymmetric momentum (short-side disable in positive breadth), (3) LL2 horizon recalibration to h4-h8, (4) lab universe expansion ATOM, (5) inverted-U exhaustion overlay — ALL require the forward samples now accumulating.
