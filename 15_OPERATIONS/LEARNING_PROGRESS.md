@@ -154,3 +154,23 @@ weak-asset violence negative at every horizon and worsening through h8/h12 (-4.3
 regime gate (breadth/BTC-beta state) → edge selection (momentum in cascades, reversion in churn) → entry timing (post volume-decay) → structure (stop + fresh-print re-entry)
 
 **Lab honesty tally EOD-ish:** ex-artifact ~$9,920. LL1 momentum adapting, LL5 paying tuition in cascades, LL3 carry collecting funding, LL2 waiting for setups. Nothing proven, everything measured.
+
+## Dec-31 late evening — the day's master synthesis (all measurement-derived)
+
+### The Jan-5 architecture spec, finalized by measurement:
+1. **Regime gate upstream of every entry** — cascade kills h1-h4 reversion, churn allows it. Classifier live in production (cascade/churn/mixed).
+2. **Dead zone h1-h4** — flush h4 mean +0.18 vs h8 +0.62/win67. Entries must be held through the dead zone; stops inside it are guaranteed bleeding.
+3. **Edge is long-hold resumption, not bounce** — horizon curve monotone: h8 +1.9, h12 +2.15, h24 +6.63/win67. It's momentum-resumption after weak-hand flushout, not mean reversion.
+4. **Extension penalty persists at all horizons** — STRK r24+10.5 negative even at h8 while everything else reverted. Extreme extension = distribution not noise.
+5. **Volume inversion (non-extreme ranges)** — low-vol violence reverts (+2.23 h8), high-vol continues. Extreme bucket cluster-contaminated, can't isolate.
+6. **Beta problem is the root cause of unprofitability** — xs edge ±2% vs beta variance ±5-8%. Unhedged longs are beta bets. Need hedge/filter/sizing.
+7. **Tail-capture WITHOUT regime gate is suicide** — no-stop hold counterfactual on LL5 trades: -$220 vs actual -$41. Tail capture only downstream of regime gate.
+8. **Funding-flip = thesis invalidation** — carry positions need funding-flip exits, not just price/time stops.
+9. **Backward hypotheses die forward at high base rate** — momentum shorts, volume capitulation, rescue pool all forward-refuted or weakened this week. Measurement-first architecture validated as necessary.
+10. **Positioning dominates news** — TAO theft news irrelevant vs funding/short positioning.
+
+### Self-corrections logged today (methodology):
+- U-shape volume hypothesis refuted within an hour of proposal (single-specimen overfit)
+- Rescue pool downgraded after forward failure
+- Volume inversion survives only in non-extreme ranges after cluster-dedup
+- "No book positive" claim corrected same-day (LL4/LL1 positive)
