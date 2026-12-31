@@ -109,3 +109,11 @@ weak-asset violence negative at every horizon and worsening through h8/h12 (-4.3
 - P-031 MISS (FOMC vol explosion) — mechanism understood, logged
 - P-020/P-030 MISS (STRK sell-the-news) — negative funding squeezed, family now 0/2
 - instinct-6 near-certain MISS at 07:00 (price 2,000pts above line)
+
+## Dec-31 morning addendum (leverage-lab first night + matrix stress test)
+- LEVERAGE LAB night 1: equity as-recorded +0.2% but ex-artifact ~-1.1% — the gap is ONE infrastructure artifact (exit-daemon crash held LL2-1 3.5h past its tp). Lesson: in leveraged simulation, operational bugs don't just lose money — they can CREATE fake profits. Artifact registry + dual-reporting now permanent.
+- Matrix frame first positioned failure: STRK strong-side reversion stopped -3% while simultaneously instinct-5 (squeeze exhaustion) HIT. Same phenomenon two views: at r24 +26 extreme extension, violence is distribution not noise. Inverted-U hint: r24 10-20 = best reversion, 20+ = collapse. n tiny; hypothesis parked for Jan-5.
+- Symmetric violence measurement live: up-prints now logged. Early asymmetry: down-violence reverts, up-violence continues (rotation-into-strength mechanics).
+- Funding settlement v2 verified live: TAO 08:00 realized -2.28bp applied exactly. Carry edge decays as funding normalizes — carry trades have self-limiting alpha.
+- Accounting bugs found in self-audit (slippage/funding double-count at close) — conservative direction mostly, fixed with T9 cash-conservation regression.
+- Negative result: r24-slope does NOT discriminate reversion success (n=12). Sample concentration warning: 3 assets = 56% of outcome sample — matrix is regime-conditional until cross-regime replication.
