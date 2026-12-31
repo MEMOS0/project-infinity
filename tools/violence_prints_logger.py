@@ -1,4 +1,4 @@
-"""Log ALL violence prints (r1 <= -1.5% on completed hourly) with gate context,
+"""Log ALL violence prints (|r1| >= 1.5% on completed hourly, both directions since Dec-31) with gate context,
 for forward outcome measurement — whether they qualified for entry or not.
 This measures whether entry conditions are protective or costly."""
 import json, os, sys, time, statistics
@@ -28,7 +28,7 @@ def run():
             c1h = candles(s, '1h', 50)
             for comp in c1h[-8:-1]:  # recent completed candles
                 r1 = (comp['c'] / comp['o'] - 1) * 100
-                if r1 > -1.5:
+                if abs(r1) < 1.5:
                     continue
                 key = (s, comp['ts'])
                 if key in done:
@@ -45,7 +45,7 @@ def run():
                     m = statistics.mean(vols)
                     sd = statistics.stdev(vols)
                     vz = round((comp.get('vol', 0) - m) / sd, 2) if sd else 0
-                qualifies_pt14 = (r24 is not None and r24 < -5 and vz and vz > 1 and r1 < -1)
+                qualifies_pt14 = (r24 is not None and r24 < -5 and vz and vz > 1 and r1 < -1 and r1<0)
                 qualifies_pt15 = (r24 is not None and r24 <= -6 and r1 <= -2)
                 funding_ctx = {}
                 try:
@@ -66,6 +66,7 @@ def run():
                     'candle_time': time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime(comp['ts'] // 1000)),
                     'r1': round(r1, 2), 'r24': round(r24, 2) if r24 is not None else None,
                     'vz': vz, 'close': comp['c'],
+                    'direction': 'up' if r1>0 else 'down',
                     'qualifies_pt14': bool(qualifies_pt14), 'qualifies_pt15': bool(qualifies_pt15),
                     **funding_ctx,
                 }
