@@ -1,3 +1,4 @@
 {"sym": "STRK", "candle_ts": 1798696800000, "candle_time": "2026-12-31 06:00 UTC", "open": 0.08355, "low": 0.08033, "close": 0.0828, "high": 0.0836, "depth_pct": -3.85, "close_pos_in_range": 0.76, "detected_at": "2026-12-31 08:07 UTC"}
 {"sym": "STRK", "candle_ts": 1798707600000, "candle_time": "2026-12-31 09:00 UTC", "open": 0.08061, "low": 0.07641, "close": 0.07853, "high": 0.08061, "depth_pct": -5.21, "close_pos_in_range": 0.5, "detected_at": "2026-12-31 10:07 UTC"}
 {"sym": "STRK", "candle_ts": 1798714800000, "candle_time": "2026-12-31 11:00 UTC", "open": 0.08207, "low": 0.0807, "close": 0.08278, "high": 0.08396, "depth_pct": -1.67, "close_pos_in_range": 0.64, "detected_at": "2026-12-31 12:07 UTC"}
+{"sym": "TAO", "candle_ts": 1798725600000, "candle_time": "2026-12-31 14:00 UTC", "open": 158.77, "low": 155.77, "close": 157.61, "high": 159.22, "depth_pct": -1.89, "close_pos_in_range": 0.53, "detected_at": "2026-12-31 15:07 UTC"}

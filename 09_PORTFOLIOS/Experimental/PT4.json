@@ -1,7 +1,7 @@
 {
  "id": "PT4",
  "name": "breakout-rules-SUSPENDED",
- "cash": 146.97,
+ "cash": 194.662511593951,
  "positions": [
   {
    "sym": "SUI",
@@ -9,11 +9,25 @@
    "entry": 0.5753,
    "cost": 50.0,
    "opened": 1798691017.5401733,
-   "status": "open",
-   "rules_version": "pt4-v2"
+   "status": "closed",
+   "rules_version": "pt4-v2",
+   "exit": 0.5504,
+   "exit_reason": "ret-4.3%/age11h"
   }
  ],
- "trades": [],
- "realized": -3.03,
+ "trades": [
+  {
+   "sym": "SUI",
+   "qty": 86.78081001216756,
+   "entry": 0.5753,
+   "cost": 50.0,
+   "opened": 1798691017.5401733,
+   "status": "closed",
+   "rules_version": "pt4-v2",
+   "exit": 0.5504,
+   "exit_reason": "ret-4.3%/age11h"
+  }
+ ],
+ "realized": -5.33748840604901,
  "note": "RECONSTRUCTED Dec-29 06:30 after VM-restart null-byte corruption. PT4 suspended after backward validation showed negative expectancy; realized -3.03 documented in reports. Flat, no reactivation planned."
 }
