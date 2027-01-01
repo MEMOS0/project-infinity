@@ -1,7 +1,7 @@
 {
  "models": {
   "v02": {
-   "rows": 95,
+   "rows": 96,
    "fwd1h_rigorous": {
     "row_n": 38,
     "mean_row_corr": 0.078,
@@ -154,7 +154,7 @@
    }
   },
   "v03": {
-   "rows": 94,
+   "rows": 95,
    "fwd1h_rigorous": {
     "row_n": 39,
     "mean_row_corr": 0.048,
@@ -307,7 +307,7 @@
    }
   },
   "v04": {
-   "rows": 90,
+   "rows": 91,
    "fwd1h_rigorous": {
     "row_n": 38,
     "mean_row_corr": 0.013,
@@ -460,7 +460,7 @@
    }
   },
   "v05": {
-   "rows": 90,
+   "rows": 91,
    "fwd1h_rigorous": {
     "row_n": 38,
     "mean_row_corr": 0.047,

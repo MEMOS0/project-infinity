@@ -1,78 +1,40 @@
 {
- "ts": "2027-01-01T17:20:16.603703+00:00",
+ "ts": "2027-01-01T17:35:16.803383+00:00",
  "ok": false,
  "stale": [
-  "features.jsonl",
-  "derivatives.jsonl",
-  "orderflow.jsonl",
-  "multi-venue-flow.jsonl",
   "portfolio-performance.jsonl",
-  "intents-health.jsonl",
-  "intents-flow.jsonl",
-  "nearstats.jsonl",
-  "venicestats.jsonl",
   "zec-shielded.jsonl",
-  "zec-etf-flows.jsonl",
-  "thematic-categories.jsonl",
-  "vvv-fundamentals.jsonl",
-  "near-revenue.jsonl",
-  "quantum-equities.jsonl",
-  "news-heartbeat.json",
-  "structure-levels.jsonl",
-  "intuition-shadow-v02.jsonl",
-  "intuition-shadow-v03.jsonl",
-  "intuition-shadow-v04.jsonl",
-  "intuition-shadow-v05.jsonl",
-  "priced-in-labels.jsonl",
-  "regime-performance.json",
-  "mfe-shadow-events.jsonl",
-  "microstructure-validation.json",
-  "sentiment.jsonl",
-  "miner-health.jsonl",
-  "market-scanner.jsonl",
-  "highvol-dump-shadow.jsonl",
-  "severe-crash-shadow.jsonl",
-  "tao-lending.jsonl",
-  "tao-lending-flow-shadow.jsonl",
-  "eth-supply.jsonl",
-  "specialist-state.jsonl",
-  "impulse-shadow.jsonl",
-  "catalyst-health.json",
-  "lookonchain-health.json",
-  "lookonchain-outcomes.jsonl",
-  "whale-addresses.jsonl",
-  "funding-freshness.jsonl",
-  "intents-spike-shadow.jsonl"
+  "mfe-shadow-events.jsonl"
  ],
  "files": {
   "features.jsonl": {
-   "ok": false,
-   "age_min": 2230.0,
+   "ok": true,
+   "age_min": 4.5,
    "threshold_min": 25
   },
   "derivatives.jsonl": {
-   "ok": false,
-   "age_min": 849.6,
+   "ok": true,
+   "age_min": 4.5,
    "threshold_min": 25
   },
   "ticks.jsonl": {
    "ok": true,
-   "age_min": 0.0,
+   "age_min": 5.0,
    "threshold_min": 10
   },
   "orderflow.jsonl": {
-   "ok": false,
-   "age_min": 2237.6,
+   "ok": true,
+   "age_min": 14.7,
    "threshold_min": 20
   },
   "multi-venue-flow.jsonl": {
-   "ok": false,
-   "age_min": 2229.9,
+   "ok": true,
+   "age_min": 4.3,
    "threshold_min": 20
   },
   "portfolio-performance.jsonl": {
    "ok": false,
-   "age_min": 2232.5,
+   "age_min": 2247.5,
    "threshold_min": 25
   },
   "intuition-scores.jsonl": {
@@ -81,63 +43,63 @@
    "threshold_min": 25
   },
   "intents-health.jsonl": {
-   "ok": false,
-   "age_min": 2256.2,
+   "ok": true,
+   "age_min": 15.0,
    "threshold_min": 30
   },
   "intents-flow.jsonl": {
-   "ok": false,
-   "age_min": 2231.6,
+   "ok": true,
+   "age_min": 4.6,
    "threshold_min": 10
   },
   "nearstats.jsonl": {
-   "ok": false,
-   "age_min": 2230.3,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 90
   },
   "venicestats.jsonl": {
-   "ok": false,
-   "age_min": 2229.7,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 90
   },
   "zec-shielded.jsonl": {
    "ok": false,
-   "age_min": 2710.6,
+   "age_min": 2725.6,
    "threshold_min": 90
   },
   "zec-etf-flows.jsonl": {
-   "ok": false,
-   "age_min": 2230.4,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 90
   },
   "thematic-categories.jsonl": {
-   "ok": false,
-   "age_min": 2229.8,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 90
   },
   "vvv-fundamentals.jsonl": {
-   "ok": false,
-   "age_min": 2470.7,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 400
   },
   "near-revenue.jsonl": {
-   "ok": false,
-   "age_min": 2470.6,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 400
   },
   "quantum-equities.jsonl": {
-   "ok": false,
-   "age_min": 2230.5,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 90
   },
   "news-heartbeat.json": {
-   "ok": false,
-   "age_min": 2241.4,
+   "ok": true,
+   "age_min": 15.0,
    "threshold_min": 20
   },
   "structure-levels.jsonl": {
-   "ok": false,
-   "age_min": 2228.0,
+   "ok": true,
+   "age_min": 14.5,
    "threshold_min": 90
   },
   "open-position-tracking.jsonl": {
@@ -146,148 +108,148 @@
    "threshold_min": 12
   },
   "intuition-shadow-v02.jsonl": {
-   "ok": false,
-   "age_min": 2278.4,
+   "ok": true,
+   "age_min": 14.5,
    "threshold_min": 75
   },
   "intuition-shadow-v03.jsonl": {
-   "ok": false,
-   "age_min": 2228.9,
+   "ok": true,
+   "age_min": 14.4,
    "threshold_min": 75
   },
   "intuition-shadow-v04.jsonl": {
-   "ok": false,
-   "age_min": 2283.7,
+   "ok": true,
+   "age_min": 14.4,
    "threshold_min": 75
   },
   "intuition-shadow-v05.jsonl": {
-   "ok": false,
-   "age_min": 2283.7,
+   "ok": true,
+   "age_min": 14.3,
    "threshold_min": 75
   },
   "microstructure-shadow-v02.jsonl": {
    "ok": true,
-   "age_min": 0.0,
+   "age_min": 15.0,
    "threshold_min": 40
   },
   "priced-in-labels.jsonl": {
-   "ok": false,
-   "age_min": 2253.6,
+   "ok": true,
+   "age_min": 14.2,
    "threshold_min": 75
   },
   "regime-state.jsonl": {
    "ok": true,
-   "age_min": 36.6,
+   "age_min": 14.9,
    "threshold_min": 45
   },
   "regime-performance.json": {
-   "ok": false,
-   "age_min": 2229.7,
+   "ok": true,
+   "age_min": 14.3,
    "threshold_min": 40
   },
   "mfe-shadow-events.jsonl": {
    "ok": false,
-   "age_min": 7573.4,
+   "age_min": 7588.4,
    "threshold_min": 4320
   },
   "microstructure-validation.json": {
-   "ok": false,
-   "age_min": 2229.3,
+   "ok": true,
+   "age_min": 14.2,
    "threshold_min": 40
   },
   "sentiment.jsonl": {
-   "ok": false,
-   "age_min": 2470.7,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 400
   },
   "tao-burn.jsonl": {
    "ok": true,
-   "age_min": 0.0,
+   "age_min": 15.0,
    "threshold_min": 1440
   },
   "miner-health.jsonl": {
-   "ok": false,
-   "age_min": 2230.2,
+   "ok": true,
+   "age_min": 14.2,
    "threshold_min": 130
   },
   "market-scanner.jsonl": {
-   "ok": false,
-   "age_min": 2228.9,
+   "ok": true,
+   "age_min": 15.0,
    "threshold_min": 75
   },
   "highvol-dump-shadow.jsonl": {
-   "ok": false,
-   "age_min": 2233.6,
+   "ok": true,
+   "age_min": 3.2,
    "threshold_min": 75
   },
   "severe-crash-shadow.jsonl": {
-   "ok": false,
-   "age_min": 2235.4,
+   "ok": true,
+   "age_min": 3.8,
    "threshold_min": 75
   },
   "intuition-shadow-v06.jsonl": {
    "ok": true,
-   "age_min": 0.0,
+   "age_min": 15.0,
    "threshold_min": 75
   },
   "tao-lending.jsonl": {
-   "ok": false,
-   "age_min": 2236.0,
+   "ok": true,
+   "age_min": 4.0,
    "threshold_min": 30
   },
   "tao-lending-flow-shadow.jsonl": {
-   "ok": false,
-   "age_min": 2230.7,
+   "ok": true,
+   "age_min": 5.3,
    "threshold_min": 75
   },
   "eth-supply.jsonl": {
-   "ok": false,
-   "age_min": 2230.2,
+   "ok": true,
+   "age_min": 13.9,
    "threshold_min": 75
   },
   "specialist-state.jsonl": {
-   "ok": false,
-   "age_min": 2230.2,
+   "ok": true,
+   "age_min": 3.9,
    "threshold_min": 30
   },
   "impulse-shadow.jsonl": {
-   "ok": false,
-   "age_min": 2228.9,
+   "ok": true,
+   "age_min": 0.2,
    "threshold_min": 10
   },
   "coinbase-premium.jsonl": {
    "ok": true,
-   "age_min": 0.0,
+   "age_min": 0.9,
    "threshold_min": 10
   },
   "catalyst-health.json": {
-   "ok": false,
-   "age_min": 850.9,
+   "ok": true,
+   "age_min": 3.5,
    "threshold_min": 10
   },
   "lookonchain-health.json": {
-   "ok": false,
-   "age_min": 2229.3,
+   "ok": true,
+   "age_min": 3.7,
    "threshold_min": 10
   },
   "lookonchain-outcomes.jsonl": {
-   "ok": false,
-   "age_min": 2229.0,
+   "ok": true,
+   "age_min": 13.7,
    "threshold_min": 40
   },
   "whale-addresses.jsonl": {
-   "ok": false,
-   "age_min": 2228.1,
+   "ok": true,
+   "age_min": 3.4,
    "threshold_min": 10
   },
   "funding-freshness.jsonl": {
-   "ok": false,
-   "age_min": 2239.2,
+   "ok": true,
+   "age_min": 14.9,
    "threshold_min": 40
   },
   "intents-spike-shadow.jsonl": {
-   "ok": false,
-   "age_min": 3090.8,
+   "ok": true,
+   "age_min": 15.0,
    "threshold_min": 75
   }
  }

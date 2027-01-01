@@ -49,3 +49,17 @@ Compiled Dec-31/Jan-1 overnight. Every line cites measured evidence. Hypothesis 
 
 ## Jan-1 addendum — violence-regime symmetry (cleanest formulation)
 Violence in the regime direction = continuation signal. Violence against the regime = reversion signal. Both tradeable with regime gate. Evidence: up-prints continue in recovery tape (Jan-1 +2.0/+0.82/+0.49 h2s, +2.77 h8), fade in churn/cascade; down-prints revert in churn, continue in cascade. NO unconditional violence edge exists — regime is not a filter on the edge, regime IS the edge.
+
+## Jan-1 PM addendum — measurement-honesty corrections
+
+1. **Episode-dedup is the master constraint.** All backward violence-reversion evidence = ~2 independent episodes (one Dec-31 cascade dominates). Per-print win rates are cluster illusions. Validation target: 5+ independent forward episodes positive before any edge claim. Spec confidence must be labeled hypothesis-grade throughout.
+
+2. **MAE-quantified hold mechanics.** 8h MAE after down-prints: mean -3.07%, median -2.84%, worst -7.85%, 43% worse than -3%. Therefore: leverage cap 5-8x, catastrophe stop at -8%+ only (would have triggered zero times backward), time-stop primary, no stops inside dead zone. A -3% stop is a ~50% whipsaw machine — measured, not theorized.
+
+3. **Entry timing irrelevant in xs.** Entry at print close vs +1h vs +2h vs +4h: h24 xs +2.56/+2.37/+2.62/+2.19. Confirmation entries at h1-h2 cost nothing — enter after regime check, no knife-catching needed.
+
+4. **Asset selection inversion.** xs edge strongest in mid-beta liquid majors (+3.25/win100: ETH SOL NEAR ADA AVAX DOT FIL LINK), weaker in high-beta (+2.07 STRK ZEC PEPE) and low-beta (+1.03). Prefer liquid majors for the xs-capture book.
+
+5. **Meta-lesson: simplicity mandate.** Composite refinement scores FAIL backward (score>=2 +2.23 vs score<2 +2.94) — with 2 episodes all cross-sectional slicing is noise-mining. Build the SIMPLE core: regime gate + beta hedge + wide-stop/h24-hold on liquid majors. Every refinement (size, volume, r24 interactions, funding) is a forward hypothesis to measure, not a filter to apply.
+
+6. **Regime determines path, not endpoint.** Reconstructed regimes backward: cascade prints h24 +3.27/win100, churn +2.09/win93 — both positive at h24 (single-episode caveat). Regime gate's real function: avoid entries during active cascade because the dead zone is deeper/longer there (path risk at leverage), not because the endpoint differs.
