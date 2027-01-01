@@ -1,7 +1,7 @@
 {
  "tao-aggressive-reclaim": false,
  "tao-conservative-close": false,
- "zec-aggressive-break": false,
+ "zec-aggressive-break": true,
  "zec-conservative-close": true,
  "zec-value-zone": false,
  "algo-pullback-zone": false,

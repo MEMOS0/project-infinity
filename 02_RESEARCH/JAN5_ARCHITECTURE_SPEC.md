@@ -100,3 +100,7 @@ Episode-dedup deep scan of UP-violence prints (r1>=+1.5%): 891 prints / 125 epis
 - stable across halves (-0.34 / -0.62)
 
 Candidate leg-2 for the simple system: up-print -> small-slice SHORT + BTC-perp hedge (beta-neutral short), 3x, time-stop ~12h. DOUBLES the opportunity set and is directionally complementary (down-leg harvests reversion, up-leg harvests fade). Forward validation gates apply identically — no real money on either leg until 10+ independent forward episodes positive after costs.
+
+## Jan-1 night addendum 3 — hedge-ratio design resolution
+
+The backward-validated edge quantity is xs = alt_ret - btc_ret (UNWEIGHTED, 1:1 relative). Therefore the hedge that captures exactly the validated edge is a 1:1-notional BTC-perp short, NOT a beta-weighted one. Beta-weighted hedging captures ra - beta*rb — a DIFFERENT quantity that was never validated. In cascades betas spike toward 1+ anyway, making 1:1 the conservative choice. Decision for implementation: 1:1 notional hedge; record betas for risk monitoring only. Shadow portfolio measures exactly the validated quantity (its xs formula is the ratio form, beta recorded but unused in PnL — correct-by-design for validation purposes).

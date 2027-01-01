@@ -30,7 +30,7 @@
  "HYPE": false,
  "STRN": true,
  "ONDO": false,
- "TAO": false,
+ "TAO": true,
  "LIT": false,
  "CORE": true,
  "NEAR": false,
