@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T19:36:03.652286+00:00",
+ "ts": "2027-01-01T19:51:04.273646+00:00",
  "note": "tiny-sample descriptive only; liquidity/breadth unavailable retroactively, entry-regime matching still approximate",
  "regimes": {
   "structural_bear_rebound:range_lowvol": {

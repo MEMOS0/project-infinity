@@ -39,7 +39,7 @@ def run():
         except Exception:
             continue
         ct = p['candle_ts'] // 1000
-        for m in [1, 2, 4, 8, 12, 24]:
+        for m in [1, 2, 4, 8, 12, 24, 48]:
             if time.time() - ct < m * 3600:
                 continue
             key = norm_key(p['sym'], p.get('candle_ts'), p.get('candle_time'), m)
