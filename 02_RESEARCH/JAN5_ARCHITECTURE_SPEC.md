@@ -90,3 +90,13 @@ Violence in the regime direction = continuation signal. Violence against the reg
 6. Forward validation gate before any real money: 10+ independent forward episodes positive after costs
 
 Everything else — regime gates, r24, volume, size, extension — is unvalidated noise until forward data says otherwise.
+
+## Jan-1 night addendum 2 — LEG-2 CANDIDATE: up-print fade (backward, hypothesis-grade)
+
+Episode-dedup deep scan of UP-violence prints (r1>=+1.5%): 891 prints / 125 episodes.
+- h8xs episode mean **-0.48%, t=-1.98, 58% negative-rate** — up-prints FADE at h8 in xs space
+- h24xs +0.37 t=0.68 — noise; the fade lives in the h4-h12 window specifically
+- per-print h8xs +0.52 continuation is a cluster-correlation illusion — dedup flips the sign
+- stable across halves (-0.34 / -0.62)
+
+Candidate leg-2 for the simple system: up-print -> small-slice SHORT + BTC-perp hedge (beta-neutral short), 3x, time-stop ~12h. DOUBLES the opportunity set and is directionally complementary (down-leg harvests reversion, up-leg harvests fade). Forward validation gates apply identically — no real money on either leg until 10+ independent forward episodes positive after costs.

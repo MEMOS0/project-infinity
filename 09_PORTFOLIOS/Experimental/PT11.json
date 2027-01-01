@@ -1,7 +1,7 @@
 {
  "id": "PT11",
  "name": "fresh-extreme-funding-shadow",
- "cash": 185.81400867613158,
+ "cash": 194.97790030497023,
  "positions": [
   {
    "sym": "NEAR",
@@ -91,13 +91,15 @@
    "entry": 164.12,
    "cost": 10.0,
    "opened": 1798617814.1068683,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt11-fresh-extreme-funding-v0.1",
    "funding_ts": 1798617600000,
    "funding_norm_bp8": -10.11145211979,
    "entry_forecast_funding_bp8": -10.293324548102,
    "entry_premium_bp": -31.479551103655,
-   "entry_oi_usd": 11886950.358
+   "entry_oi_usd": 11886950.358,
+   "exit": 150.85,
+   "exit_reason": "funding-shadow ret-8.1%/age61.1h"
   },
   {
    "sym": "VVV",
@@ -115,7 +117,7 @@
   }
  ],
  "started": "2026-12-27T19:00Z",
- "realized": 5.814008676131573,
+ "realized": 4.977900304970229,
  "trades": [
   {
    "sym": "TAO",
@@ -198,6 +200,22 @@
    "entry_oi_usd": 14171853.09184,
    "exit": 0.0795,
    "exit_reason": "funding-shadow ret+44.4%/age97.3h"
+  },
+  {
+   "sym": "TAO",
+   "qty": 0.06083962953936145,
+   "entry": 164.12,
+   "cost": 10.0,
+   "opened": 1798617814.1068683,
+   "status": "closed",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798617600000,
+   "funding_norm_bp8": -10.11145211979,
+   "entry_forecast_funding_bp8": -10.293324548102,
+   "entry_premium_bp": -31.479551103655,
+   "entry_oi_usd": 11886950.358,
+   "exit": 150.85,
+   "exit_reason": "funding-shadow ret-8.1%/age61.1h"
   }
  ],
  "rules": "shadow only: enter $10 after a fresh transition into <=-1 bp/8h funding; max5 positions; catastrophic -8% or72h time stop; no profit target"
