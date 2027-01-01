@@ -8,3 +8,4 @@
 {"ts": "2026-12-28T04:00:20.123918+00:00", "event_candle_ts": 1798426800000, "level": 48500, "close": 48598.9, "margin_pct": 0.20391752577320066, "entry_ref": 48598.9, "status": "open-shadow"}
 {"ts": "2027-01-01T17:20:15.990362+00:00", "event_candle_ts": 1798819200000, "level": 49000, "close": 49161.4, "margin_pct": 0.32938775510205076, "entry_ref": 49161.4, "status": "open-shadow"}
 {"ts": "2027-01-01T18:00:22.295965+00:00", "event_candle_ts": 1798822800000, "level": 49000, "close": 49207.6, "margin_pct": 0.423673469387742, "entry_ref": 49207.6, "status": "open-shadow"}
+{"ts": "2027-01-01T20:00:40.402447+00:00", "event_candle_ts": 1798830000000, "level": 49000, "close": 49090.9, "margin_pct": 0.18551020408164032, "entry_ref": 49090.9, "status": "open-shadow"}

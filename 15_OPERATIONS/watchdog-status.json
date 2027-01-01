@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-01T19:56:03.677334+00:00",
+ "ts": "2027-01-01T20:31:51.765596+00:00",
  "missing": [
   "portfolio_daemon.py"
  ],
@@ -7,8 +7,7 @@
   "portfolio_daemon.py"
  ],
  "stale_restarted": [
-  "mfe_shadow.py",
-  "funding_freshness_shadow.py"
+  "mfe_shadow.py"
  ],
  "crash_loop_suspended": [],
  "script_count": 102

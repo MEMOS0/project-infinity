@@ -778,3 +778,5 @@
 {"ts": 1798819200000, "sym": "UNI", "raw_bp": 0.38896609125400006, "norm_bp8": 0.38896609125400006, "fresh": false, "chronic": false, "prev_norm_bp8": 0.374481669882}
 {"ts": 1798819200000, "sym": "BCH", "raw_bp": 0.025033988116, "norm_bp8": 0.025033988116, "fresh": false, "chronic": false, "prev_norm_bp8": 0.8868912967879999}
 {"ts": 1798819200000, "sym": "DOT", "raw_bp": 1.0, "norm_bp8": 1.0, "fresh": false, "chronic": false, "prev_norm_bp8": -0.0069050953219999996}
+{"ts": 1798833600000, "sym": "VVV", "raw_bp": 0.9040782783219999, "norm_bp8": 1.8081565566439999, "fresh": false, "chronic": false, "prev_norm_bp8": 1.0}
+{"ts": 1798833600000, "sym": "STRK", "raw_bp": 0.222685100356, "norm_bp8": 0.445370200712, "fresh": false, "chronic": false, "prev_norm_bp8": -2.4525700613379997}
