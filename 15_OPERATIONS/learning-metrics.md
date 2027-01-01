@@ -1,5 +1,5 @@
 # Learning Metrics Dashboard
-2026-12-31T04:07:01.314363+00:00
+2027-01-01T17:20:14.492731+00:00
 
 ## Prediction quality
 - Brier score: 0.2579 (usable but still small), scored n=25, open=10
@@ -8,7 +8,7 @@
 - Confidence calibration buckets: [{"confidence_bucket": 0.5, "n": 11, "empirical_hit_rate": 0.3636, "calibration_gap": -0.1364}, {"confidence_bucket": 0.6, "n": 14, "empirical_hit_rate": 0.4286, "calibration_gap": -0.1714}]
 
 ## Portfolio quality
-- Alpha vs BTC: -10.521558062625758 USD (-5.261% of initial)
+- Alpha vs BTC: -11.190117900353954 USD (-5.595% of initial)
 - Alpha vs CASH (honesty benchmark): -3.0956 USD — negative means doing-nothing beats the system
 - PT1 max drawdown since start: -1.548%
 
@@ -32,14 +32,14 @@
 ## Validation architecture
 - Hypothesis graveyard entries: 30
 - Multiple-testing strict BH q10 passes: 0 / 18 funding family tests
-- Current regime: {'btc_trend': 'up', 'vol_state': 'normal', 'dispersion_state': 'mixed', 'breadth_pos': 94, 'btc_ret28d': -14.07}
+- Current regime: mixed
 - Cash posture shadow: active; flatness is scored as an active decision at +1h/+4h/+24h
 
 ## Real-money readiness gates (computed, machine-readable — v1)
-- GATE1_forward_edge_sample: INSUFFICIENT_DATA — effective independent clusters too few (n=6)
-- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 3.21 days elapsed (<14) or insufficient closed trades (n=4)
+- GATE1_forward_edge_sample: PASS — cluster-adjusted positive rate 0.85 vs required >0.5 (n=20)
+- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 4.76 days elapsed (<14) or insufficient closed trades (n=4)
 - GATE3_net_expectancy_positive: INSUFFICIENT_DATA — n=10 (<20 required) (n=10)
 - GATE4_prediction_skill: INSUFFICIENT_DATA — n=25 (<30 required); current brier 0.2579, bss 0.0065 (n=25)
-- Verdict: 0/4 gates PASS. Overall: BLOCKED.
+- Verdict: 1/4 gates PASS. Overall: BLOCKED.
 - Policy: Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.
 - No timeline predictions: gates flip when evidence flips them, not on schedule.

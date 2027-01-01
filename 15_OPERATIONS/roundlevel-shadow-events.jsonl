@@ -6,3 +6,4 @@
 {"ts": "2026-12-27T23:00:36.664575+00:00", "event_candle_ts": 1798408800000, "level": 49500, "close": 49581.8, "margin_pct": 0.16525252525252387, "entry_ref": 49581.8, "status": "open-shadow"}
 {"ts": "2026-12-28T01:00:54.146161+00:00", "event_candle_ts": 1798416000000, "level": 49000, "close": 49217.4, "margin_pct": 0.443673469387762, "entry_ref": 49217.4, "status": "open-shadow"}
 {"ts": "2026-12-28T04:00:20.123918+00:00", "event_candle_ts": 1798426800000, "level": 48500, "close": 48598.9, "margin_pct": 0.20391752577320066, "entry_ref": 48598.9, "status": "open-shadow"}
+{"ts": "2027-01-01T17:20:15.990362+00:00", "event_candle_ts": 1798819200000, "level": 49000, "close": 49161.4, "margin_pct": 0.32938775510205076, "entry_ref": 49161.4, "status": "open-shadow"}

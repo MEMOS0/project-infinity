@@ -1,15 +1,63 @@
 {
- "ts": "2026-12-31T04:11:24.549705+00:00",
+ "ts": "2027-01-01T17:21:44.053537+00:00",
  "missing": [
-  "dec29_catalyst_capture.py"
+  "near_revenue_collector.py",
+  "post_exit_hourly.py",
+  "mompersist_loop.py",
+  "catalyst_squeeze_loop.py",
+  "violence_prints_loop.py",
+  "violence_outcomes_loop.py",
+  "tape_character_loop.py",
+  "sentiment_collector.py",
+  "portfolio_daemon.py",
+  "quantum_equity_collector.py",
+  "vvv_fundamental_collector.py",
+  "regime_flip_monitor.py"
  ],
  "restarted": [
-  "dec29_catalyst_capture.py"
+  "near_revenue_collector.py",
+  "post_exit_hourly.py",
+  "mompersist_loop.py",
+  "catalyst_squeeze_loop.py",
+  "violence_prints_loop.py",
+  "violence_outcomes_loop.py",
+  "tape_character_loop.py",
+  "sentiment_collector.py",
+  "portfolio_daemon.py",
+  "quantum_equity_collector.py",
+  "vvv_fundamental_collector.py",
+  "regime_flip_monitor.py"
  ],
  "stale_restarted": [
+  "feature_builder.py",
+  "derivatives_collector.py",
+  "flow_collector.py",
+  "multi_flow_collector.py",
+  "intents_flow_collector.py",
+  "structure_collector.py",
+  "intuition_shadow_v02.py",
+  "intuition_shadow_v03.py",
+  "intuition_shadow_v04.py",
+  "intuition_shadow_v05.py",
+  "priced_in_collector.py",
+  "regime_performance.py",
   "mfe_shadow.py",
+  "microstructure_validation.py",
+  "miner_health_collector.py",
+  "highvol_dump_shadow.py",
+  "severe_crash_shadow.py",
+  "tao_lending_collector.py",
+  "tao_lending_flow_shadow.py",
+  "eth_supply_collector.py",
+  "specialist_state_collector.py",
+  "impulse_shadow.py",
+  "catalyst_watch.py",
+  "lookonchain_collector.py",
+  "lookonchain_outcome_tracker.py",
+  "whale_tracker_collector.py",
+  "funding_freshness_shadow.py",
   "intents_spike_shadow.py"
  ],
  "crash_loop_suspended": [],
- "script_count": 101
+ "script_count": 102
 }

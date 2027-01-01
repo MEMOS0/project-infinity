@@ -1,7 +1,7 @@
 {
  "id": "PT11",
  "name": "fresh-extreme-funding-shadow",
- "cash": 161.4157252168755,
+ "cash": 185.81400867613158,
  "positions": [
   {
    "sym": "NEAR",
@@ -43,13 +43,15 @@
    "entry": 3.6953e-06,
    "cost": 10.0,
    "opened": 1798473896.5880435,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt11-fresh-extreme-funding-v0.1",
    "funding_ts": 1798473600000,
    "funding_norm_bp8": -1.2561768035729999,
    "entry_forecast_funding_bp8": -1.271653877994,
    "entry_premium_bp": -9.422300148991,
-   "entry_oi_usd": 27241406.9632
+   "entry_oi_usd": 27241406.9632,
+   "exit": 3.7055e-06,
+   "exit_reason": "funding-shadow ret+0.3%/age97.3h"
   },
   {
    "sym": "STRK",
@@ -57,13 +59,15 @@
    "entry": 0.05504,
    "cost": 10.0,
    "opened": 1798473897.1940365,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt11-fresh-extreme-funding-v0.1",
    "funding_ts": 1798473600000,
    "funding_norm_bp8": -3.8377835949679997,
    "entry_forecast_funding_bp8": -3.784878187436,
    "entry_premium_bp": -1.816530426885,
-   "entry_oi_usd": 14171853.09184
+   "entry_oi_usd": 14171853.09184,
+   "exit": 0.0795,
+   "exit_reason": "funding-shadow ret+44.4%/age97.3h"
   },
   {
    "sym": "TAO",
@@ -111,7 +115,7 @@
   }
  ],
  "started": "2026-12-27T19:00Z",
- "realized": 1.4157252168754848,
+ "realized": 5.814008676131573,
  "trades": [
   {
    "sym": "TAO",
@@ -162,6 +166,38 @@
    "entry_oi_usd": 151832645.184,
    "exit": 943.91,
    "exit_reason": "funding-shadow ret+13.9%/age72.1h"
+  },
+  {
+   "sym": "PEPE",
+   "qty": 2702081.021838552,
+   "entry": 3.6953e-06,
+   "cost": 10.0,
+   "opened": 1798473896.5880435,
+   "status": "closed",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798473600000,
+   "funding_norm_bp8": -1.2561768035729999,
+   "entry_forecast_funding_bp8": -1.271653877994,
+   "entry_premium_bp": -9.422300148991,
+   "entry_oi_usd": 27241406.9632,
+   "exit": 3.7055e-06,
+   "exit_reason": "funding-shadow ret+0.3%/age97.3h"
+  },
+  {
+   "sym": "STRK",
+   "qty": 181.41351744186048,
+   "entry": 0.05504,
+   "cost": 10.0,
+   "opened": 1798473897.1940365,
+   "status": "closed",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798473600000,
+   "funding_norm_bp8": -3.8377835949679997,
+   "entry_forecast_funding_bp8": -3.784878187436,
+   "entry_premium_bp": -1.816530426885,
+   "entry_oi_usd": 14171853.09184,
+   "exit": 0.0795,
+   "exit_reason": "funding-shadow ret+44.4%/age97.3h"
   }
  ],
  "rules": "shadow only: enter $10 after a fresh transition into <=-1 bp/8h funding; max5 positions; catastrophic -8% or72h time stop; no profit target"

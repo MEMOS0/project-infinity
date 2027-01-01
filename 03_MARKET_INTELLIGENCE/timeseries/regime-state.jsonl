@@ -259,3 +259,6 @@
 {"ts": "2027-01-01 01:11 UTC", "regime": "mixed", "btc_r4": -0.33, "disp24": 9.96, "agree": 0.75}
 {"ts": "2027-01-01 02:11 UTC", "regime": "mixed", "btc_r4": -0.78, "disp24": 10.34, "agree": 1.0}
 {"ts": "2027-01-01 03:11 UTC", "regime": "mixed", "btc_r4": -0.11, "disp24": 7.27, "agree": 0.25}
+{"ts": "2027-01-01 16:43 UTC", "regime": "mixed", "btc_r4": -0.64, "disp24": 8.48, "agree": 0.5}
+{"ts": "2027-01-01T17:20:14.932233+00:00", "btc_px": 49308.3, "btc_ret7d": -0.19, "btc_ret28d": -1.74, "factor_regime_favorable": true, "btc_ret24h": 0.32, "btc_vol24h": 0.359, "btc_vol7d": 0.483, "vol_state": "normal", "btc_trend": "chop", "alt_mean_r24": 3.03, "dispersion_pp": 2.71, "breadth_pos": 88, "leader": "NEAR", "leader_r24": 7.1, "laggard": "TAO", "laggard_r24": -1.15, "dispersion_state": "alt-strong"}
+{"ts": "2027-01-01T17:20:18.290421+00:00", "btc_px": 49308.3, "btc_ret7d": -0.19, "btc_ret28d": null, "factor_regime_favorable": false, "btc_ret24h": 0.32, "btc_vol24h": 0.359, "btc_vol7d": 0.483, "vol_state": "normal", "btc_trend": "chop", "alt_mean_r24": 3.28, "dispersion_pp": 2.96, "breadth_pos": 93, "leader": "NEAR", "leader_r24": 7.1, "laggard": "TAO", "laggard_r24": -1.15, "dispersion_state": "alt-strong"}

@@ -30,7 +30,7 @@
  "HYPE": false,
  "STRN": true,
  "ONDO": false,
- "TAO": true,
+ "TAO": false,
  "LIT": false,
  "CORE": true,
  "NEAR": false,
@@ -94,5 +94,10 @@
  "ENJ": false,
  "ETHFI": false,
  "ETC": false,
- "ICP": false
+ "ICP": false,
+ "BICO": false,
+ "ATH": false,
+ "TURBO": false,
+ "MINA": false,
+ "FLUID": false
 }

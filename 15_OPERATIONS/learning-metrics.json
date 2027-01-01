@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-31T04:07:01.314363+00:00",
+ "ts": "2027-01-01T17:20:14.492731+00:00",
  "prediction_metrics": {
   "open_predictions": 10,
   "scored_predictions": 25,
@@ -45,9 +45,9 @@
  },
  "portfolio_metrics": {
   "pt1_equity": 196.90440542621806,
-  "btc_benchmark": 207.42596348884382,
-  "alpha_vs_btc_usd": -10.521558062625758,
-  "alpha_vs_btc_pct_of_initial": -5.261,
+  "btc_benchmark": 208.09452332657202,
+  "alpha_vs_btc_usd": -11.190117900353954,
+  "alpha_vs_btc_pct_of_initial": -5.595,
   "alpha_vs_cash_usd": -3.0956,
   "pt1_max_drawdown_pct_since_inception": -1.548
  },
@@ -346,13 +346,7 @@
    "strict_bh_q10_passes": 0,
    "note": "no normal-size promotion unless batch correction passes or forward validation adds independent evidence"
   },
-  "current_regime": {
-   "btc_trend": "up",
-   "vol_state": "normal",
-   "dispersion_state": "mixed",
-   "breadth_pos": 94,
-   "btc_ret28d": -14.07
-  },
+  "current_regime": "mixed",
   "regime_performance": {
    "structural_bear_rebound:range_lowvol": {
     "n": 5,
@@ -403,27 +397,27 @@
    "GATE1_forward_edge_sample": {
     "definition": "10+ distinct violence prints with exact-time h8+ forward marks AND positive excess-return rate > 0.5",
     "measurement": {
-     "distinct_prints_measured_h8plus": 16,
-     "positive_xs_rate": 0.5,
-     "independent_clusters": 6,
-     "cluster_adjusted_positive_rate": 0.6667,
+     "distinct_prints_measured_h8plus": 87,
+     "positive_xs_rate": 0.6437,
+     "independent_clusters": 20,
+     "cluster_adjusted_positive_rate": 0.85,
      "note": "verdict uses cluster-adjusted count: same-asset prints within 24h are one regime observation"
     },
-    "effective_n": 6,
-    "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-31T04:07:01.326806+00:00",
-    "reason": "effective independent clusters too few"
+    "effective_n": 20,
+    "verdict": "PASS",
+    "evaluated_at": "2027-01-01T17:20:16.198092+00:00",
+    "reason": "cluster-adjusted positive rate 0.85 vs required >0.5"
    },
    "GATE2_shadow_portfolios_beat_btc": {
     "definition": "PT14/PT15 combined equity beats passive BTC net-of-cost over >= 14 days with >= 5 closed trades",
     "measurement": {
-     "days_since_start": 3.21,
+     "days_since_start": 4.76,
      "closed_trades": 4,
      "pt14_equity_now": 198.84,
      "pt15_equity_now": 198.67,
      "combined_return": -0.0062,
-     "btc_return_same_window": 0.0306,
-     "excess_vs_btc_pp": -3.68,
+     "btc_return_same_window": 0.0339,
+     "excess_vs_btc_pp": -4.01,
      "open_positions": {
       "pt14": [],
       "pt15": []
@@ -433,8 +427,8 @@
     },
     "effective_n": 4,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-31T04:07:01.326806+00:00",
-    "reason": "3.21 days elapsed (<14) or insufficient closed trades"
+    "evaluated_at": "2027-01-01T17:20:16.198092+00:00",
+    "reason": "4.76 days elapsed (<14) or insufficient closed trades"
    },
    "GATE3_net_expectancy_positive": {
     "definition": "mean net PnL per closed PT1 trade > 0 with n>=20",
@@ -444,7 +438,7 @@
     },
     "effective_n": 10,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-31T04:07:01.326806+00:00",
+    "evaluated_at": "2027-01-01T17:20:16.198092+00:00",
     "reason": "n=10 (<20 required)"
    },
    "GATE4_prediction_skill": {
@@ -457,14 +451,14 @@
     },
     "effective_n": 25,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2026-12-31T04:07:01.326806+00:00",
+    "evaluated_at": "2027-01-01T17:20:16.198092+00:00",
     "reason": "n=25 (<30 required); current brier 0.2579, bss 0.0065"
    }
   },
-  "n_pass": 0,
+  "n_pass": 1,
   "n_total": 4,
   "overall": "BLOCKED",
   "policy": "Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.",
-  "evaluated_at": "2026-12-31T04:07:01.326806+00:00"
+  "evaluated_at": "2027-01-01T17:20:16.198092+00:00"
  }
 }
