@@ -46,3 +46,6 @@ Compiled Dec-31/Jan-1 overnight. Every line cites measured evidence. Hypothesis 
 - Symmetric momentum any direction
 - Up-violence signals (pure noise both directions)
 - Tight stops inside dead zone
+
+## Jan-1 addendum — violence-regime symmetry (cleanest formulation)
+Violence in the regime direction = continuation signal. Violence against the regime = reversion signal. Both tradeable with regime gate. Evidence: up-prints continue in recovery tape (Jan-1 +2.0/+0.82/+0.49 h2s, +2.77 h8), fade in churn/cascade; down-prints revert in churn, continue in cascade. NO unconditional violence edge exists — regime is not a filter on the edge, regime IS the edge.
