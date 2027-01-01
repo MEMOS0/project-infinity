@@ -1,5 +1,5 @@
 # Learning Metrics Dashboard
-2027-01-01T18:20:17.197100+00:00
+2027-01-01T19:35:17.387081+00:00
 
 ## Prediction quality
 - Brier score: 0.2579 (usable but still small), scored n=25, open=10
@@ -23,7 +23,7 @@
 - MFE optimization: insufficient closed high-quality samples; need at least 10 before stop/target grid claims
 
 ## Counterfactual quality
-- Approx counterfactual PnL if held: 10.7022 USD (positive means exits were costly so far; negative means exits protected capital)
+- Approx counterfactual PnL if held: 7.9888 USD (positive means exits were costly so far; negative means exits protected capital)
 
 ## Rule versioning / out-of-sample
 - Rules total=25, active=7, deprecated=1, evidence-tagged=6
@@ -36,8 +36,8 @@
 - Cash posture shadow: active; flatness is scored as an active decision at +1h/+4h/+24h
 
 ## Real-money readiness gates (computed, machine-readable — v1)
-- GATE1_forward_edge_sample: PASS — cluster-adjusted positive rate 0.85 vs required >0.5 (n=20)
-- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 4.8 days elapsed (<14) or insufficient closed trades (n=4)
+- GATE1_forward_edge_sample: PASS — cluster-adjusted positive rate 0.8571 vs required >0.5 (n=21)
+- GATE2_shadow_portfolios_beat_btc: INSUFFICIENT_DATA — 4.86 days elapsed (<14) or insufficient closed trades (n=4)
 - GATE3_net_expectancy_positive: INSUFFICIENT_DATA — n=10 (<20 required) (n=10)
 - GATE4_prediction_skill: INSUFFICIENT_DATA — n=25 (<30 required); current brier 0.2579, bss 0.0065 (n=25)
 - Verdict: 1/4 gates PASS. Overall: BLOCKED.

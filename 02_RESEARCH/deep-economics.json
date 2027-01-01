@@ -1,0 +1,26 @@
+{
+ "no-stop": {
+  "n": 738,
+  "mean": 6.64,
+  "median": 0.22,
+  "win": 50,
+  "stopped": 0,
+  "liq": 12
+ },
+ "catstop -10": {
+  "n": 738,
+  "mean": 7.98,
+  "median": 0.22,
+  "win": 50,
+  "stopped": 61,
+  "liq": 12
+ },
+ "catstop -6": {
+  "n": 738,
+  "mean": 8.88,
+  "median": -0.64,
+  "win": 49,
+  "stopped": 143,
+  "liq": 12
+ }
+}
