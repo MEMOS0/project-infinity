@@ -258,3 +258,4 @@
 {"ts": "2027-01-01 00:11 UTC", "regime": "mixed", "btc_r4": 0.23, "disp24": 8.47, "agree": 0.0}
 {"ts": "2027-01-01 01:11 UTC", "regime": "mixed", "btc_r4": -0.33, "disp24": 9.96, "agree": 0.75}
 {"ts": "2027-01-01 02:11 UTC", "regime": "mixed", "btc_r4": -0.78, "disp24": 10.34, "agree": 1.0}
+{"ts": "2027-01-01 03:11 UTC", "regime": "mixed", "btc_r4": -0.11, "disp24": 7.27, "agree": 0.25}
