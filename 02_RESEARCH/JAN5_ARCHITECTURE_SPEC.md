@@ -63,3 +63,30 @@ Violence in the regime direction = continuation signal. Violence against the reg
 5. **Meta-lesson: simplicity mandate.** Composite refinement scores FAIL backward (score>=2 +2.23 vs score<2 +2.94) — with 2 episodes all cross-sectional slicing is noise-mining. Build the SIMPLE core: regime gate + beta hedge + wide-stop/h24-hold on liquid majors. Every refinement (size, volume, r24 interactions, funding) is a forward hypothesis to measure, not a filter to apply.
 
 6. **Regime determines path, not endpoint.** Reconstructed regimes backward: cascade prints h24 +3.27/win100, churn +2.09/win93 — both positive at h24 (single-episode caveat). Regime gate's real function: avoid entries during active cascade because the dead zone is deeper/longer there (path risk at leverage), not because the endpoint differs.
+
+## Jan-1 late-evening addendum — DEEP HISTORY REWRITE (supersedes prior filters)
+
+50-day deep-history study (738 prints, 88→38 independent episodes depending on clustering) rewrote the architecture overnight:
+
+**VALIDATED CORE (backward-significant):**
+- Universal xs reversion: h24 +1.69, h48 +2.96 — ALL 14 assets positive
+- Episode economics: 5x hedged after costs mean +8.4%/median +6.0% per episode, t=2.0
+- Time-stable: no decay older vs recent halves
+- Leverage ceiling 3-4x from xs-wick measurement (not 5-8x)
+- Optimal hold ~48h not 24h
+
+**REFUTED AT SCALE (all small-sample structure was noise):**
+- r24 matrix (weak-side actually reverts MORE +1.70 vs +1.04)
+- extension penalty (r24>10 no penalty +1.80)
+- volume inversion (lowvol weakest +0.49)
+- composite quality scores
+
+**THE SIMPLE SYSTEM (only surviving design):**
+1. Violence print detected (r1<=-1.5% hourly close, any asset in universe)
+2. Enter long small slice + short BTC-perp hedge at stress-adjusted measured beta
+3. Leverage 3x, position size small (many concurrent slices for tail diversification)
+4. Hold 48h, time-stop only, no price stops in xs space except catastrophe (-15% xs?)
+5. Exit mechanically. Most trades lose small, few win big — 8-loss streaks are NORMAL
+6. Forward validation gate before any real money: 10+ independent forward episodes positive after costs
+
+Everything else — regime gates, r24, volume, size, extension — is unvalidated noise until forward data says otherwise.
