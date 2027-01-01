@@ -12,3 +12,7 @@
 {"ts": "2026-12-31 17:02 UTC", "sym": "LTC", "candle_ts": 1798732800000, "candle_time": "2026-12-31 16:00 UTC", "excursion": 1.63, "close_r": -1.04, "r24": 0.96, "close": 40.02}
 {"ts": "2026-12-31 22:33 UTC", "sym": "ZEC", "candle_ts": 1798750800000, "candle_time": "2026-12-31 21:00 UTC", "excursion": 1.71, "close_r": -0.16, "r24": 6.74, "close": 1031.53}
 {"ts": "2026-12-31 23:04 UTC", "sym": "ZEC", "candle_ts": 1798754400000, "candle_time": "2026-12-31 22:00 UTC", "excursion": 1.82, "close_r": -1.4, "r24": 4.24, "close": 1017.35}
+{"ts": "2027-01-01 15:15 UTC", "sym": "ADA", "candle_ts": 1798812000000, "candle_time": "2027-01-01 14:00 UTC", "excursion": 2.07, "close_r": -1.15, "r24": 0.08, "close": 0.1291}
+{"ts": "2027-01-01 15:15 UTC", "sym": "AVAX", "candle_ts": 1798812000000, "candle_time": "2027-01-01 14:00 UTC", "excursion": 1.53, "close_r": -1.0, "r24": 0.52, "close": 5.635}
+{"ts": "2027-01-01 15:15 UTC", "sym": "DOT", "candle_ts": 1798812000000, "candle_time": "2027-01-01 14:00 UTC", "excursion": 1.67, "close_r": -0.79, "r24": 0.61, "close": 0.5405}
+{"ts": "2027-01-01 15:15 UTC", "sym": "NEAR", "candle_ts": 1798812000000, "candle_time": "2027-01-01 14:00 UTC", "excursion": 1.85, "close_r": -1.08, "r24": 2.26, "close": 2.667}
