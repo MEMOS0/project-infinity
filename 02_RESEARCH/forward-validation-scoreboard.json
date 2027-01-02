@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02 01:56 UTC",
+ "generated": "2027-01-02 02:29 UTC",
  "gate": "forward validation: 10+ independent episodes positive after costs",
  "episodes": [
   {
@@ -26,12 +26,13 @@
     "XRP",
     "ZEC"
    ],
-   "mean_xs24": 3.77
+   "mean_xs24": 3.77,
+   "coverage24": "1/45"
   }
  ],
- "decided_h24": 1,
- "positive_h24": 1,
+ "decided_h24": 0,
+ "positive_h24": 0,
  "decided_h48": 0,
  "positive_h48": 0,
- "verdict": "1/1 episodes positive at h24; 0/0 at h48 \u2014 gate needs 10 decided"
+ "verdict": "0/0 episodes positive at h24; 0/0 at h48 \u2014 gate needs 10 decided"
 }

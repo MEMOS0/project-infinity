@@ -51,13 +51,21 @@ def run():
             'n_prints': len(cl['prints']),
             'syms': sorted(set(p['sym'] for p in cl['prints'])),
         }
+        # episode counts as DECIDED only when every print in the cluster has xs24
+        # (partial coverage would decide episodes prematurely on the earliest prints)
+        all24 = len(cl['prints']) > 0 and all('xs24' in p for p in cl['prints'])
         if xs24:
             row['mean_xs24'] = round(sum(xs24) / len(xs24), 2)
+            row['coverage24'] = f"{len(xs24)}/{len(cl['prints'])}"
+        if all24:
             decided24 += 1
             if row['mean_xs24'] > 0:
                 pos24 += 1
+        all48 = len(cl['prints']) > 0 and all('xs48' in p for p in cl['prints'])
         if xs48:
             row['mean_xs48'] = round(sum(xs48) / len(xs48), 2)
+            row['coverage48'] = f"{len(xs48)}/{len(cl['prints'])}"
+        if all48:
             decided48 += 1
             if row['mean_xs48'] > 0:
                 pos48 += 1
