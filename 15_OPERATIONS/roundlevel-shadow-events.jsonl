@@ -11,3 +11,6 @@
 {"ts": "2027-01-01T20:00:40.402447+00:00", "event_candle_ts": 1798830000000, "level": 49000, "close": 49090.9, "margin_pct": 0.18551020408164032, "entry_ref": 49090.9, "status": "open-shadow"}
 {"ts": "2027-01-01T23:00:08.998974+00:00", "event_candle_ts": 1798840800000, "level": 47500, "close": 47573.7, "margin_pct": 0.15515789473683483, "entry_ref": 47573.7, "status": "open-shadow"}
 {"ts": "2027-01-02T02:00:36.915111+00:00", "event_candle_ts": 1798851600000, "level": 47000, "close": 47198.9, "margin_pct": 0.42319148936169615, "entry_ref": 47198.9, "status": "open-shadow"}
+{"ts": "2027-01-02T03:00:41.338259+00:00", "event_candle_ts": 1798855200000, "level": 47000, "close": 47226.3, "margin_pct": 0.4814893617021365, "entry_ref": 47226.3, "status": "open-shadow"}
+{"ts": "2027-01-02T11:00:56.680071+00:00", "event_candle_ts": 1798884000000, "level": 47000, "close": 47176.2, "margin_pct": 0.3748936170212769, "entry_ref": 47176.2, "status": "open-shadow"}
+{"ts": "2027-01-02T12:00:05.870539+00:00", "event_candle_ts": 1798887600000, "level": 47000, "close": 47178.0, "margin_pct": 0.37872340425531004, "entry_ref": 47178.0, "status": "open-shadow"}

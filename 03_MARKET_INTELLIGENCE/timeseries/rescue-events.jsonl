@@ -21,3 +21,4 @@
 {"ts": "2027-01-01 21:24 UTC", "sym": "STRK", "candle_ts": 1798833600000, "candle_time": "2027-01-01 20:00 UTC", "excursion": 2.43, "close_r": -1.5, "r24": 4.57, "close": 0.07902}
 {"ts": "2027-01-01 23:25 UTC", "sym": "NEAR", "candle_ts": 1798840800000, "candle_time": "2027-01-01 22:00 UTC", "excursion": 2.3, "close_r": -1.04, "r24": 2.02, "close": 2.579}
 {"ts": "2027-01-02 01:26 UTC", "sym": "NEAR", "candle_ts": 1798848000000, "candle_time": "2027-01-02 00:00 UTC", "excursion": 2.36, "close_r": -0.62, "r24": 2.96, "close": 2.574}
+{"ts": "2027-01-02 03:19 UTC", "sym": "NEAR", "candle_ts": 1798855200000, "candle_time": "2027-01-02 02:00 UTC", "excursion": 1.87, "close_r": -1.32, "r24": 1.36, "close": 2.536}

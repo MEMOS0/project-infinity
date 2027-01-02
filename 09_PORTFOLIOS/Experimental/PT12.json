@@ -1,7 +1,7 @@
 {
  "id": "PT12",
  "name": "chronic-extreme-funding-shadow",
- "cash": 171.39982730719035,
+ "cash": 150.54334174879384,
  "positions": [
   {
    "sym": "PEPE",
@@ -123,13 +123,15 @@
    "entry": 3.7057e-06,
    "cost": 10.0,
    "opened": 1798824017.867854,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt12-chronic-extreme-funding-v0.1",
    "funding_ts": 1798819200000,
    "funding_norm_bp8": -1.798426324901,
    "entry_forecast_funding_bp8": -4.802650976599,
    "entry_premium_bp": -16.006165646631,
-   "entry_oi_usd": 25356901.6536
+   "entry_oi_usd": 25356901.6536,
+   "exit": 3.3985e-06,
+   "exit_reason": "funding-shadow ret-8.3%/age14.3h"
   },
   {
    "sym": "STRK",
@@ -160,10 +162,52 @@
    "entry_forecast_funding_bp8": -8.432075174152,
    "entry_premium_bp": -12.939483814324001,
    "entry_oi_usd": 11937508.032
+  },
+  {
+   "sym": "PEPE",
+   "qty": 2963523.5805656966,
+   "entry": 3.3693e-06,
+   "cost": 10.0,
+   "opened": 1798876931.9322283,
+   "status": "open",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798876800000,
+   "funding_norm_bp8": -1.423591680386,
+   "entry_forecast_funding_bp8": -1.412964233594,
+   "entry_premium_bp": -4.074834584457999,
+   "entry_oi_usd": 21026279.176
+  },
+  {
+   "sym": "ALGO",
+   "qty": 95.48627713493356,
+   "entry": 0.10457,
+   "cost": 10.0,
+   "opened": 1798876932.8520157,
+   "status": "open",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798876800000,
+   "funding_norm_bp8": -1.972601372046,
+   "entry_forecast_funding_bp8": -1.954376171489,
+   "entry_premium_bp": -2.4443291143840002,
+   "entry_oi_usd": 5496698.088
+  },
+  {
+   "sym": "BCH",
+   "qty": 0.057158394870914196,
+   "entry": 174.69,
+   "cost": 10.0,
+   "opened": 1798876935.0066445,
+   "status": "open",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798876800000,
+   "funding_norm_bp8": -1.2277957788159999,
+   "entry_forecast_funding_bp8": -1.2298114563709999,
+   "entry_premium_bp": -6.89773833257,
+   "entry_oi_usd": 13512306.600399997
   }
  ],
  "started": "2026-12-27T19:00Z",
- "realized": 1.3998273071903018,
+ "realized": 0.5433417487937806,
  "trades": [
   {
    "sym": "STRK",
@@ -280,6 +324,22 @@
    "entry_oi_usd": 18998632.26144,
    "exit": 0.0728,
    "exit_reason": "funding-shadow ret-8.4%/age6.7h"
+  },
+  {
+   "sym": "PEPE",
+   "qty": 2694497.6657581567,
+   "entry": 3.7057e-06,
+   "cost": 10.0,
+   "opened": 1798824017.867854,
+   "status": "closed",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798819200000,
+   "funding_norm_bp8": -1.798426324901,
+   "entry_forecast_funding_bp8": -4.802650976599,
+   "entry_premium_bp": -16.006165646631,
+   "entry_oi_usd": 25356901.6536,
+   "exit": 3.3985e-06,
+   "exit_reason": "funding-shadow ret-8.3%/age14.3h"
   }
  ],
  "rules": "shadow only: enter $10 after a chronic continuation of <=-1 bp/8h funding; max5 positions; catastrophic -8% or72h time stop; no profit target"

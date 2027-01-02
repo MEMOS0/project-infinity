@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-02 05:43 UTC",
+ "generated": "2027-01-02 14:48 UTC",
  "gate": "forward validation: 10+ independent episodes positive after costs",
  "episodes": [
   {
    "episode_start": "2027-01-01 01:00 UTC",
-   "n_prints": 48,
+   "n_prints": 53,
    "syms": [
     "ADA",
     "ALGO",
@@ -26,8 +26,8 @@
     "XRP",
     "ZEC"
    ],
-   "mean_xs24": 2.77,
-   "coverage24": "2/48"
+   "mean_xs24": -0.49,
+   "coverage24": "9/53"
   }
  ],
  "decided_h24": 0,

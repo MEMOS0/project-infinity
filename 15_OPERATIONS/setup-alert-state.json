@@ -15,7 +15,7 @@
  "sui-pq-underrecognition-break": false,
  "strk-stoprun-reclaim": false,
  "eth-negative-funding-break": false,
- "strk-reclaim-hour": 1798848000000,
+ "strk-reclaim-hour": 1798876800000,
  "strk-reclaim-pending": false,
  "eth-break-hour": null,
  "eth-late-breakout": true,
