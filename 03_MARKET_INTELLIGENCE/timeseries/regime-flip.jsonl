@@ -17,3 +17,4 @@
 {"btc28d_now": -16.0, "sig6_slope_positive": true, "vol_ratio_dn_up": 0.98, "vol_ratios_3windows": [0.98, 0.61, 0.71], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 2, "ts": "2026-12-31T00:09:38.288750+00:00"}
 {"vol_ratio_dn_up": 1.11, "vol_ratios_3windows": [1.11, 1.13, 0.55], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2027-01-01T17:20:22.082299+00:00"}
 {"vol_ratio_dn_up": 1.11, "vol_ratios_3windows": [1.11, 1.13, 0.55], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2027-01-01T17:20:22.225604+00:00"}
+{"vol_ratio_dn_up": 1.2, "vol_ratios_3windows": [1.2, 1.13, 0.56], "sig2_accumulation": false, "sig4_rally_holding": true, "n_signals": 1, "ts": "2027-01-01T23:20:22.208790+00:00"}

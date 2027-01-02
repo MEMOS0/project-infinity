@@ -1,7 +1,7 @@
 {
  "id": "PT11",
  "name": "fresh-extreme-funding-shadow",
- "cash": 194.97790030497023,
+ "cash": 154.97790030497023,
  "positions": [
   {
    "sym": "NEAR",
@@ -114,6 +114,62 @@
    "entry_forecast_funding_bp8": 1.0,
    "entry_premium_bp": -7.235382906172,
    "entry_oi_usd": 11426372.2584
+  },
+  {
+   "sym": "ALGO",
+   "qty": 94.02071563088514,
+   "entry": 0.1062,
+   "cost": 10.0,
+   "opened": 1798848246.0522692,
+   "status": "open",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798848000000,
+   "funding_norm_bp8": -1.706297719657,
+   "entry_forecast_funding_bp8": -1.72919300269,
+   "entry_premium_bp": -14.804621573866,
+   "entry_oi_usd": 5559182.0361
+  },
+  {
+   "sym": "DOGE",
+   "qty": 227.18998862343574,
+   "entry": 0.04395,
+   "cost": 10.0,
+   "opened": 1798848247.08548,
+   "status": "open",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798848000000,
+   "funding_norm_bp8": -1.079910747158,
+   "entry_forecast_funding_bp8": -1.104742602519,
+   "entry_premium_bp": -9.090909090909,
+   "entry_oi_usd": 45609495.07309997
+  },
+  {
+   "sym": "BCH",
+   "qty": 0.05552157473309609,
+   "entry": 179.84,
+   "cost": 10.0,
+   "opened": 1798848248.9450564,
+   "status": "open",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798848000000,
+   "funding_norm_bp8": -1.327782138836,
+   "entry_forecast_funding_bp8": -1.36154996273,
+   "entry_premium_bp": -6.271069739414,
+   "entry_oi_usd": 13221939.905999996
+  },
+  {
+   "sym": "DOT",
+   "qty": 19.574593217016275,
+   "entry": 0.5101,
+   "cost": 10.0,
+   "opened": 1798848249.8653843,
+   "status": "open",
+   "rules_version": "pt11-fresh-extreme-funding-v0.1",
+   "funding_ts": 1798848000000,
+   "funding_norm_bp8": -1.094306549799,
+   "entry_forecast_funding_bp8": -1.1148439415759999,
+   "entry_premium_bp": -2.005720493919,
+   "entry_oi_usd": 5566297.8162
   }
  ],
  "started": "2026-12-27T19:00Z",

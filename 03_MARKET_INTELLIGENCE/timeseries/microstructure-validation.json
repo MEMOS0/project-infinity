@@ -1,67 +1,67 @@
 {
- "ts": "2027-01-01T22:51:20.682062+00:00",
- "overlap_n": 8007,
+ "ts": "2027-01-02T00:06:24.438704+00:00",
+ "overlap_n": 8058,
  "nonoverlap_n": 187,
  "overlap": {
   "fwd_1h_funding_bp_per8h": {
-   "n": 8007,
-   "corr": 0.0347,
-   "p": 0.00188,
-   "mean_excess_pp": 0.0857
+   "n": 8058,
+   "corr": 0.0349,
+   "p": 0.00174,
+   "mean_excess_pp": 0.0871
   },
   "fwd_1h_buy_share_100": {
-   "n": 7536,
-   "corr": -0.0462,
-   "p": 6e-05,
-   "mean_excess_pp": 0.0819
+   "n": 7584,
+   "corr": -0.0457,
+   "p": 7e-05,
+   "mean_excess_pp": 0.0834
   },
   "fwd_1h_depth50_multivenue_mean": {
-   "n": 8007,
+   "n": 8058,
    "corr": -0.0159,
-   "p": 0.15507,
-   "mean_excess_pp": 0.0857
+   "p": 0.15434,
+   "mean_excess_pp": 0.0871
   },
   "fwd_1h_depth10_multivenue_mean": {
-   "n": 8007,
-   "corr": 0.0068,
-   "p": 0.54499,
-   "mean_excess_pp": 0.0857
+   "n": 8058,
+   "corr": 0.0061,
+   "p": 0.5818,
+   "mean_excess_pp": 0.0871
   },
   "fwd_1h_rel_btc_1h": {
-   "n": 8007,
-   "corr": 0.0084,
-   "p": 0.45188,
-   "mean_excess_pp": 0.0857
+   "n": 8058,
+   "corr": 0.0078,
+   "p": 0.4812,
+   "mean_excess_pp": 0.0871
   },
   "fwd_4h_funding_bp_per8h": {
-   "n": 8007,
-   "corr": 0.0897,
+   "n": 8058,
+   "corr": 0.0892,
    "p": 0.0,
-   "mean_excess_pp": 0.5221
+   "mean_excess_pp": 0.4943
   },
   "fwd_4h_buy_share_100": {
-   "n": 7536,
-   "corr": -0.0303,
-   "p": 0.00854,
-   "mean_excess_pp": 0.5086
+   "n": 7584,
+   "corr": -0.0311,
+   "p": 0.00671,
+   "mean_excess_pp": 0.4814
   },
   "fwd_4h_depth50_multivenue_mean": {
-   "n": 8007,
-   "corr": -0.0461,
-   "p": 4e-05,
-   "mean_excess_pp": 0.5221
+   "n": 8058,
+   "corr": -0.0474,
+   "p": 2e-05,
+   "mean_excess_pp": 0.4943
   },
   "fwd_4h_depth10_multivenue_mean": {
-   "n": 8007,
-   "corr": -0.0181,
-   "p": 0.1063,
-   "mean_excess_pp": 0.5221
+   "n": 8058,
+   "corr": -0.0161,
+   "p": 0.14757,
+   "mean_excess_pp": 0.4943
   },
   "fwd_4h_rel_btc_1h": {
-   "n": 8007,
-   "corr": -0.0077,
-   "p": 0.4926,
-   "mean_excess_pp": 0.5221
+   "n": 8058,
+   "corr": -0.0036,
+   "p": 0.74536,
+   "mean_excess_pp": 0.4943
   }
  },
  "nonoverlap": {

@@ -1,7 +1,7 @@
 {
  "id": "PT12",
  "name": "chronic-extreme-funding-shadow",
- "cash": 172.27004569712744,
+ "cash": 171.39982730719035,
  "positions": [
   {
    "sym": "PEPE",
@@ -137,17 +137,33 @@
    "entry": 0.0795,
    "cost": 10.0,
    "opened": 1798824019.0360756,
-   "status": "open",
+   "status": "closed",
    "rules_version": "pt12-chronic-extreme-funding-v0.1",
    "funding_ts": 1798819200000,
    "funding_norm_bp8": -2.4525700613379997,
    "entry_forecast_funding_bp8": 1.0,
    "entry_premium_bp": -1.8402776513169998,
-   "entry_oi_usd": 18998632.26144
+   "entry_oi_usd": 18998632.26144,
+   "exit": 0.0728,
+   "exit_reason": "funding-shadow ret-8.4%/age6.7h"
+  },
+  {
+   "sym": "TAO",
+   "qty": 0.06894289857073811,
+   "entry": 144.83,
+   "cost": 10.0,
+   "opened": 1798848244.312598,
+   "status": "open",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798848000000,
+   "funding_norm_bp8": -8.324126989213,
+   "entry_forecast_funding_bp8": -8.432075174152,
+   "entry_premium_bp": -12.939483814324001,
+   "entry_oi_usd": 11937508.032
   }
  ],
  "started": "2026-12-27T19:00Z",
- "realized": 2.270045697127406,
+ "realized": 1.3998273071903018,
  "trades": [
   {
    "sym": "STRK",
@@ -248,6 +264,22 @@
    "entry_oi_usd": 11752690.5065,
    "exit": 144.43,
    "exit_reason": "funding-shadow ret-8.0%/age54.8h"
+  },
+  {
+   "sym": "STRK",
+   "qty": 125.59748427672957,
+   "entry": 0.0795,
+   "cost": 10.0,
+   "opened": 1798824019.0360756,
+   "status": "closed",
+   "rules_version": "pt12-chronic-extreme-funding-v0.1",
+   "funding_ts": 1798819200000,
+   "funding_norm_bp8": -2.4525700613379997,
+   "entry_forecast_funding_bp8": 1.0,
+   "entry_premium_bp": -1.8402776513169998,
+   "entry_oi_usd": 18998632.26144,
+   "exit": 0.0728,
+   "exit_reason": "funding-shadow ret-8.4%/age6.7h"
   }
  ],
  "rules": "shadow only: enter $10 after a chronic continuation of <=-1 bp/8h funding; max5 positions; catastrophic -8% or72h time stop; no profit target"

@@ -142,3 +142,4 @@
 {"ts": "2026-12-30T13:37:30.268735+00:00", "kind": "SETUP_TRIGGER", "msg": "STRK breakout threshold 0.0685 crossed; validate volume + no testnet delay", "data": {"strk": 0.06877}}
 {"ts": "2026-12-30T21:41:49.786035+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11507}}
 {"ts": "2026-12-30T22:01:26.628225+00:00", "kind": "SETUP_TRIGGER", "msg": "ALGO breakout threshold 0.115 crossed; validate volume + catalyst timing", "data": {"algo": 0.11505}}
+{"ts": "2027-01-02T00:00:08.912406+00:00", "kind": "PORTFOLIO_DEFENSE", "msg": "BTC 4h close 47377.0 below 48k defense trigger", "data": {"btc4_close": 47377.0}}

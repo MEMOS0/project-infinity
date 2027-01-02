@@ -242,3 +242,6 @@
 {"ts": "2027-01-01T22:48:37.885681+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.106}}
 {"ts": "2027-01-01T22:54:03.095382+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.10581}}
 {"ts": "2027-01-01T22:59:28.429153+00:00", "event": "SETUP_TRIGGER", "msg": "ZEC aggressive break trigger: >825 with depth+volume confirmation", "data": {"sym": "ZEC", "px": 997.45, "sigdepth": 0.4891250484201024, "volz": 1.268325195198134}}
+{"ts": "2027-01-01T23:00:34.331611+00:00", "event": "SETUP_RETEST_RESULT", "msg": "STRK second-hour acceptance test passed", "data": {"close1h": 0.07427, "required": 0.0645, "buy_share": 0.4743860543328857, "depth50imb": 0.4357354847146022, "volz": 1.2988674780367337}}
+{"ts": "2027-01-01T23:14:39.673482+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.106}}
+{"ts": "2027-01-01T23:16:49.578318+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.10594}}
