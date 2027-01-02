@@ -1,5 +1,5 @@
 {
- "ts": "2027-01-02T01:20:23.033690+00:00",
+ "ts": "2027-01-02T02:18:30.175720+00:00",
  "prediction_metrics": {
   "open_predictions": 10,
   "scored_predictions": 25,
@@ -96,7 +96,7 @@
   "optimization_status": "insufficient closed high-quality samples; need at least 10 before stop/target grid claims"
  },
  "counterfactual_metrics": {
-  "approx_counterfactual_pnl_usd_if_held": -5.5695,
+  "approx_counterfactual_pnl_usd_if_held": -3.7377,
   "matched_rows": 10,
   "unmatched_rows": 0,
   "note": "positive means exits were costly so far; negative means exits protected capital",
@@ -104,71 +104,71 @@
    {
     "sym": "TAO",
     "exit_px": 183.46,
-    "hold_ret_pct": -21.045,
-    "approx_counterfactual_usd": -10.369,
+    "hold_ret_pct": -19.17,
+    "approx_counterfactual_usd": -9.4452,
     "reason": "shelf-rule 30min-no-reclaim"
    },
    {
     "sym": "TAO",
     "exit_px": 181.13,
-    "hold_ret_pct": -19.997,
-    "approx_counterfactual_usd": -9.7272,
+    "hold_ret_pct": -18.131,
+    "approx_counterfactual_usd": -8.8195,
     "reason": "invalidation breach confirmed by 1m candle low 180.98 <= 181 (guardian sample missed wick; stop integrity override)"
    },
    {
     "sym": "NEAR",
     "exit_px": 2.226,
-    "hold_ret_pct": 17.071,
-    "approx_counterfactual_usd": 8.428,
+    "hold_ret_pct": 16.083,
+    "approx_counterfactual_usd": 7.9401,
     "reason": "thesis invalidation: funding edge shown beta-regime dependent; quantum info asymmetry weakened; relative weakness despite positive breadth; see near-thesis-invalidation-close.md"
    },
    {
     "sym": "STRK",
     "exit_px": 0.06539,
-    "hold_ret_pct": 10.705,
-    "approx_counterfactual_usd": 1.1014,
+    "hold_ret_pct": 10.598,
+    "approx_counterfactual_usd": 1.0904,
     "reason": "manual partial: high-volume impulse failed below 0.06676/0.06688 resistance, retraced >50% before t1, volume faded; de-risk half, runner keeps upside"
    },
    {
     "sym": "ZEC",
     "exit_px": 811.0,
-    "hold_ret_pct": 22.179,
-    "approx_counterfactual_usd": 4.44,
+    "hold_ret_pct": 21.308,
+    "approx_counterfactual_usd": 4.2657,
     "reason": "thesis downgrade: measured shielded-flow timing signal not validated; latest ZCSH flow zero, price still under resistance, funding not favorable; exit flat rather than hold narrative inertia"
    },
    {
     "sym": "STRK",
     "exit_px": 0.0636,
-    "hold_ret_pct": 13.821,
-    "approx_counterfactual_usd": 1.383,
+    "hold_ret_pct": 13.711,
+    "approx_counterfactual_usd": 1.372,
     "reason": "auto-invalidations breach: STRK 1m low 0.06339 <= 0.0636"
    },
    {
     "sym": "VVV",
     "exit_px": 32.64,
-    "hold_ret_pct": 9.559,
-    "approx_counterfactual_usd": 2.3883,
+    "hold_ret_pct": 11.949,
+    "approx_counterfactual_usd": 2.9854,
     "reason": "auto-invalidations breach: VVV 1m close 32.64 <= 32.65"
    },
    {
     "sym": "SUI",
     "exit_px": 0.572,
-    "hold_ret_pct": -7.168,
-    "approx_counterfactual_usd": -1.4225,
+    "hold_ret_pct": -7.045,
+    "approx_counterfactual_usd": -1.3982,
     "reason": "BTC acceptance failure confirmed below49.75k; SUI close at thesis-loss threshold and execution below0.572; exit per precommit"
    },
    {
     "sym": "PEPE",
     "exit_px": 3.7791e-06,
-    "hold_ret_pct": -8.581,
-    "approx_counterfactual_usd": -1.023,
+    "hold_ret_pct": -8.851,
+    "approx_counterfactual_usd": -1.0552,
     "reason": "BTC acceptance failure confirmed below49.75k; PEPE below entry at review close; exit per precommit"
    },
    {
     "sym": "ETH",
     "exit_px": 1592.83,
-    "hold_ret_pct": -3.079,
-    "approx_counterfactual_usd": -0.7685,
+    "hold_ret_pct": -2.698,
+    "approx_counterfactual_usd": -0.6733,
     "reason": "operational correction: setup_watcher used obsolete SETUP-15 original trigger; later cost-compliant probe amendments required PROBE sizing/inv1588.5/t1-1610/BTC>49.75 and funding/crowding checks. Entry invalid under current rule version"
    }
   ]
@@ -410,32 +410,32 @@
     },
     "effective_n": 21,
     "verdict": "PASS",
-    "evaluated_at": "2027-01-02T01:20:23.046769+00:00",
+    "evaluated_at": "2027-01-02T02:18:38.316579+00:00",
     "reason": "cluster-adjusted positive rate 0.7619 vs required >0.5"
    },
    "GATE2_shadow_portfolios_beat_btc": {
     "definition": "PT14/PT15 combined equity beats passive BTC net-of-cost over >= 14 days with >= 5 closed trades",
     "measurement": {
-     "days_since_start": 5.1,
-     "closed_trades": 4,
-     "pt14_equity_now": 198.11,
-     "pt15_equity_now": 198.67,
-     "combined_return": -0.008,
+     "days_since_start": 5.14,
+     "closed_trades": 3,
+     "pt14_equity_now": 198.73,
+     "pt15_equity_now": 0.0,
+     "combined_return": -0.5032,
      "btc_return_same_window": 0.0339,
-     "excess_vs_btc_pp": -4.2,
+     "excess_vs_btc_pp": -53.71,
      "open_positions": {
       "pt14": [
        {
         "sym": "TAO",
-        "value_usd": 17.68
+        "value_usd": 18.14
        },
        {
         "sym": "DOGE",
-        "value_usd": 17.93
+        "value_usd": 18.11
        },
        {
         "sym": "ALGO",
-        "value_usd": 17.71
+        "value_usd": 17.7
        }
       ],
       "pt15": []
@@ -443,10 +443,10 @@
      "note": "equity valued at current market including open positions; benchmark = BTC since inception candle",
      "btc_err": null
     },
-    "effective_n": 4,
+    "effective_n": 3,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2027-01-02T01:20:23.046769+00:00",
-    "reason": "5.1 days elapsed (<14) or insufficient closed trades"
+    "evaluated_at": "2027-01-02T02:18:38.316579+00:00",
+    "reason": "5.14 days elapsed (<14) or insufficient closed trades"
    },
    "GATE3_net_expectancy_positive": {
     "definition": "mean net PnL per closed PT1 trade > 0 with n>=20",
@@ -456,7 +456,7 @@
     },
     "effective_n": 10,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2027-01-02T01:20:23.046769+00:00",
+    "evaluated_at": "2027-01-02T02:18:38.316579+00:00",
     "reason": "n=10 (<20 required)"
    },
    "GATE4_prediction_skill": {
@@ -469,7 +469,7 @@
     },
     "effective_n": 25,
     "verdict": "INSUFFICIENT_DATA",
-    "evaluated_at": "2027-01-02T01:20:23.046769+00:00",
+    "evaluated_at": "2027-01-02T02:18:38.316579+00:00",
     "reason": "n=25 (<30 required); current brier 0.2579, bss 0.0065"
    }
   },
@@ -477,6 +477,6 @@
   "n_total": 4,
   "overall": "BLOCKED",
   "policy": "Passing research gates never automatically enables real-money trading. Real-money deployment requires owner decision; the system never approves its own deployment.",
-  "evaluated_at": "2027-01-02T01:20:23.046769+00:00"
+  "evaluated_at": "2027-01-02T02:18:38.316579+00:00"
  }
 }
