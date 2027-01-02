@@ -245,3 +245,11 @@
 {"ts": "2027-01-01T23:00:34.331611+00:00", "event": "SETUP_RETEST_RESULT", "msg": "STRK second-hour acceptance test passed", "data": {"close1h": 0.07427, "required": 0.0645, "buy_share": 0.4743860543328857, "depth50imb": 0.4357354847146022, "volz": 1.2988674780367337}}
 {"ts": "2027-01-01T23:14:39.673482+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.106}}
 {"ts": "2027-01-01T23:16:49.578318+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.10594}}
+{"ts": "2027-01-02T00:13:12.679202+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.10558}}
+{"ts": "2027-01-02T00:20:49.088101+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.10506}}
+{"ts": "2027-01-02T00:47:55.808364+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.10502}}
+{"ts": "2027-01-02T00:55:31.097231+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.105}}
+{"ts": "2027-01-02T01:00:56.508817+00:00", "event": "SETUP_TRIGGER", "msg": "STRK stop-run reclaim trigger: 1h close >0.065 with positive volume/depth", "data": {"sym": "STRK", "px": 0.07175, "close1h": 0.07157, "volz": 0.9431348649599335, "depth50imb": 0.21413479688082906}}
+{"ts": "2027-01-02T01:00:56.509438+00:00", "event": "AUTO_ENTRY_DEFERRED", "msg": "STRK stop-run reclaim is watch-only after lower-wick microtest showed no generic reversal edge; manual committee required before any re-entry", "data": {"close1h": 0.07157, "volz": 0.9431348649599335, "depth50imb": 0.21413479688082906}}
+{"ts": "2027-01-02T01:06:21.108393+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.10543}}
+{"ts": "2027-01-02T01:12:51.896812+00:00", "event": "SETUP_TRIGGER", "msg": "ALGO entered pullback watch zone 0.105-0.106", "data": {"sym": "ALGO", "px": 0.10503}}

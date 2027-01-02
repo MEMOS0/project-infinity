@@ -1,28 +1,15 @@
 {
  "models": {
   "v02": {
-   "rows": 102,
+   "rows": 104,
    "fwd1h_rigorous": {
     "row_n": 37,
-    "mean_row_corr": 0.05,
+    "mean_row_corr": 0.055,
     "median_row_corr": 0.09,
-    "positive_corr_rows": 21,
-    "mean_top2_bottom2_pp": 0.096,
-    "positive_ls_rows": 19,
+    "positive_corr_rows": 22,
+    "mean_top2_bottom2_pp": 0.089,
+    "positive_ls_rows": 18,
     "details": [
-     {
-      "ft": 1798687140,
-      "corr": 0.652,
-      "ls_pp": 1.12,
-      "top": [
-       "ALGO",
-       "STRK"
-      ],
-      "bottom": [
-       "SUI",
-       "SOL"
-      ]
-     },
      {
       "ft": 1798824025,
       "corr": -0.172,
@@ -73,6 +60,19 @@
       "bottom": [
        "SUI",
        "TAO"
+      ]
+     },
+     {
+      "ft": 1798845556,
+      "corr": 0.055,
+      "ls_pp": -0.27,
+      "top": [
+       "STRK",
+       "ZEC"
+      ],
+      "bottom": [
+       "TAO",
+       "SUI"
       ]
      }
     ]
@@ -154,28 +154,15 @@
    }
   },
   "v03": {
-   "rows": 101,
+   "rows": 103,
    "fwd1h_rigorous": {
     "row_n": 38,
-    "mean_row_corr": 0.03,
-    "median_row_corr": 0.013,
+    "mean_row_corr": 0.031,
+    "median_row_corr": 0.024,
     "positive_corr_rows": 19,
-    "mean_top2_bottom2_pp": 0.149,
-    "positive_ls_rows": 19,
+    "mean_top2_bottom2_pp": 0.142,
+    "positive_ls_rows": 18,
     "details": [
-     {
-      "ft": 1798690211,
-      "corr": 0.216,
-      "ls_pp": 1.04,
-      "top": [
-       "ZEC",
-       "VVV"
-      ],
-      "bottom": [
-       "SUI",
-       "SOL"
-      ]
-     },
      {
       "ft": 1798824025,
       "corr": -0.223,
@@ -222,6 +209,19 @@
       "top": [
        "ZEC",
        "STRK"
+      ],
+      "bottom": [
+       "SUI",
+       "TAO"
+      ]
+     },
+     {
+      "ft": 1798845556,
+      "corr": -0.005,
+      "ls_pp": -0.27,
+      "top": [
+       "STRK",
+       "ZEC"
       ],
       "bottom": [
        "SUI",
@@ -307,28 +307,15 @@
    }
   },
   "v04": {
-   "rows": 97,
+   "rows": 99,
    "fwd1h_rigorous": {
     "row_n": 37,
-    "mean_row_corr": -0.003,
+    "mean_row_corr": 0.006,
     "median_row_corr": 0.015,
     "positive_corr_rows": 19,
-    "mean_top2_bottom2_pp": 0.099,
+    "mean_top2_bottom2_pp": 0.11,
     "positive_ls_rows": 18,
     "details": [
-     {
-      "ft": 1798686833,
-      "corr": 0.838,
-      "ls_pp": 2.57,
-      "top": [
-       "ALGO",
-       "ZEC"
-      ],
-      "bottom": [
-       "SUI",
-       "SOL"
-      ]
-     },
      {
       "ft": 1798824025,
       "corr": -0.346,
@@ -379,6 +366,19 @@
       "bottom": [
        "SUI",
        "TAO"
+      ]
+     },
+     {
+      "ft": 1798845556,
+      "corr": -0.049,
+      "ls_pp": -0.27,
+      "top": [
+       "STRK",
+       "ZEC"
+      ],
+      "bottom": [
+       "TAO",
+       "SUI"
       ]
      }
     ]
@@ -460,28 +460,15 @@
    }
   },
   "v05": {
-   "rows": 97,
+   "rows": 99,
    "fwd1h_rigorous": {
     "row_n": 37,
-    "mean_row_corr": 0.023,
+    "mean_row_corr": 0.028,
     "median_row_corr": 0.027,
     "positive_corr_rows": 20,
-    "mean_top2_bottom2_pp": 0.054,
+    "mean_top2_bottom2_pp": 0.057,
     "positive_ls_rows": 19,
     "details": [
-     {
-      "ft": 1798686833,
-      "corr": 0.795,
-      "ls_pp": 1.9,
-      "top": [
-       "STRK",
-       "ZEC"
-      ],
-      "bottom": [
-       "SUI",
-       "SOL"
-      ]
-     },
      {
       "ft": 1798824025,
       "corr": -0.435,
@@ -528,6 +515,19 @@
       "top": [
        "ZEC",
        "STRK"
+      ],
+      "bottom": [
+       "SUI",
+       "TAO"
+      ]
+     },
+     {
+      "ft": 1798845556,
+      "corr": -0.047,
+      "ls_pp": -0.27,
+      "top": [
+       "STRK",
+       "ZEC"
       ],
       "bottom": [
        "SUI",
@@ -613,28 +613,15 @@
    }
   },
   "v06": {
-   "rows": 92,
+   "rows": 94,
    "fwd1h_rigorous": {
     "row_n": 38,
-    "mean_row_corr": -0.106,
-    "median_row_corr": -0.101,
-    "positive_corr_rows": 14,
-    "mean_top2_bottom2_pp": -0.261,
-    "positive_ls_rows": 15,
+    "mean_row_corr": -0.081,
+    "median_row_corr": -0.098,
+    "positive_corr_rows": 15,
+    "mean_top2_bottom2_pp": -0.215,
+    "positive_ls_rows": 16,
     "details": [
-     {
-      "ft": 1798690211,
-      "corr": 0.119,
-      "ls_pp": 0.52,
-      "top": [
-       "XRP",
-       "ETH"
-      ],
-      "bottom": [
-       "ADA",
-       "PEPE"
-      ]
-     },
      {
       "ft": 1798827407,
       "corr": -0.125,
@@ -685,6 +672,19 @@
       "bottom": [
        "VVV",
        "PEPE"
+      ]
+     },
+     {
+      "ft": 1798845556,
+      "corr": 0.192,
+      "ls_pp": 0.83,
+      "top": [
+       "ETH",
+       "BCH"
+      ],
+      "bottom": [
+       "VVV",
+       "ADA"
       ]
      }
     ]

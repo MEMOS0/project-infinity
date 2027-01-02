@@ -100,5 +100,6 @@
  "TURBO": false,
  "MINA": false,
  "FLUID": false,
- "TIA": false
+ "TIA": false,
+ "RENDER": false
 }

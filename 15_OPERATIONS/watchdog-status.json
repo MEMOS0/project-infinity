@@ -1,14 +1,16 @@
 {
- "ts": "2027-01-02T00:09:09.386900+00:00",
+ "ts": "2027-01-02T01:26:46.382023+00:00",
  "missing": [
   "portfolio_daemon.py"
  ],
- "restarted": [
+ "restarted": [],
+ "stale_restarted": [
+  "mfe_shadow.py",
+  "funding_freshness_shadow.py",
+  "intents_spike_shadow.py"
+ ],
+ "crash_loop_suspended": [
   "portfolio_daemon.py"
  ],
- "stale_restarted": [
-  "mfe_shadow.py"
- ],
- "crash_loop_suspended": [],
  "script_count": 102
 }
