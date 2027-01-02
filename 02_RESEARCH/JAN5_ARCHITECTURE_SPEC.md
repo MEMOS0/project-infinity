@@ -104,3 +104,8 @@ Candidate leg-2 for the simple system: up-print -> small-slice SHORT + BTC-perp 
 ## Jan-1 night addendum 3 â€” hedge-ratio design resolution
 
 The backward-validated edge quantity is xs = alt_ret - btc_ret (UNWEIGHTED, 1:1 relative). Therefore the hedge that captures exactly the validated edge is a 1:1-notional BTC-perp short, NOT a beta-weighted one. Beta-weighted hedging captures ra - beta*rb â€” a DIFFERENT quantity that was never validated. In cascades betas spike toward 1+ anyway, making 1:1 the conservative choice. Decision for implementation: 1:1 notional hedge; record betas for risk monitoring only. Shadow portfolio measures exactly the validated quantity (its xs formula is the ratio form, beta recorded but unused in PnL â€” correct-by-design for validation purposes).
+
+
+## Jan-2 early-morning addendum — episode-size gate candidate
+
+Backward: clusters >=8 prints (cascades) mean +0.42 xs/56% pos with -11.86 tail vs small clusters +1.79/62%. The simple system should consider reducing or skipping entries once a live episode exceeds ~15-20 concurrent prints — cascade-size is a regime variable (surviving filter class), not outcome conditioning. Forward data from the Jan-1 36-print mega-episode will be the first direct test.
